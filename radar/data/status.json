@@ -1,8 +1,8 @@
 {
   "latest_outcome": "ok",
-  "last_attempt_at": "2026-11-28T07:47:46.925464+00:00",
-  "last_success_at": "2026-11-28T07:47:46.925464+00:00",
-  "succeeded_sources": 9,
+  "last_attempt_at": "2026-11-28T20:01:15.156999+00:00",
+  "last_success_at": "2026-11-28T20:01:15.156999+00:00",
+  "succeeded_sources": 7,
   "attempted_sources": 9,
   "new_items": 0,
   "sources": {
@@ -11,8 +11,8 @@
       "matched": 0
     },
     "airwallex": {
-      "ok": true,
-      "matched": 4
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "payoneer": {
       "ok": true,
@@ -23,8 +23,8 @@
       "matched": 1
     },
     "lianlian": {
-      "ok": true,
-      "matched": 18
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "pingpong": {
       "ok": true,
