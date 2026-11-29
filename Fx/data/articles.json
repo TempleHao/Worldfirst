@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T18:04:56.775686Z",
-  "attempted_at": "2026-11-29T18:04:56.775686Z",
+  "updated_at": "2026-11-29T20:30:41.289104Z",
+  "attempted_at": "2026-11-29T20:30:41.289104Z",
   "articles": [
     {
       "id": "941937ca4cf783af",
@@ -38,6 +38,20 @@
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
       "published_at": "2026-11-27T23:28:16Z",
+      "topic": "外汇市场",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
+    {
+      "id": "9a94ba843ff88153",
+      "title": "美元本周累升約0.2% - 香港電台新聞網",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdnY3aXYzWnRsLVJ5QlY3b2xvMTRCaW03V1JmNmdQY0sxWXJIZDN5V1MwN0pkc2IwXzZvVW9OMGJvV3JLaS1tbDk0LVRvZ3RLYW5JR014X3RtUkJIN1ZSSXg0TVNMTDlCdGVTT2RxSml3WTN1a3NmNzBzdDV4aENnUDVYTk9ZTEU?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-11-27T22:17:00Z",
       "topic": "外汇市场",
       "pairs": [],
       "verification": "aggregated_unverified",
@@ -86,6 +100,20 @@
       ],
       "verification": "official",
       "time_basis": "publisher_rss",
+      "analysis_mode": "rule_index",
+      "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
+    },
+    {
+      "id": "949b722fe3625637",
+      "title": "避險買盤與美債殖利率支撐 美元盤整逼近22個月高點 - 民視財經網",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBmaWRMSTV4SVRhRGhRTU1Xdi1PaktMeXpDVkFvRGlIUDZieFBBMUdHVzh3Vm5zQkpvRW12RlBHX21EVlQ0NXBwOFlqTlo5dlhSb0RpY29KMVg1LTM5R2RDM1QzZm1BQQ?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-11-27T13:03:18Z",
+      "topic": "货币政策",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
       "analysis_mode": "rule_index",
       "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
     },
@@ -292,9 +320,9 @@
       "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
     },
     {
-      "id": "cb1528b7e9100350",
+      "id": "23e5a4fbe6c286fb",
       "title": "《匯市簡訊》美元/離岸人民幣跌勢緩和，但技術面或已受損 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPb2swQ1BFR0FCWG9LaVFEc2JXYzE1NmY5WHFOVGxFWUlUV2xZanVtVUxsaGlMQS1wLTAwS2dEdU9nbFFvNmVrUnNMdzRzakpxeVRMMWMzUjBMYnFaQ3NIZWNyYnJyU2dpRWVFUDdZTjRNWDVuazhud0ZDUnkxX3pxOW9fSF83SVhFOHc4UUROYnk4dw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1CVnRIVEczWFZscWE1V0VfRk5XY1B5WVJNdGhMR2dVcUF5RHo2LUxFVnhGQzRxTWs0Zy1VR1hYTC1MWTIyM1c5eDZ2dGxseVlsUzJFM18wMmYwVzJ3N2ZGczYySjJmVDJ2anNqSG4yNUxaa2hJMGxUUQ?oc=5",
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
       "published_at": "2026-11-27T06:33:00Z",
@@ -420,6 +448,23 @@
       "time_basis": "aggregator_listing",
       "analysis_mode": "rule_index",
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
+    {
+      "id": "090bd1de1b5198ce",
+      "title": "離岸人民幣：CNH同業拆息利率多數回落，HKMA日間回購協議流動性被用近半 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBLcGJyOXhlT0Y2S1R1REhpenVpUlk5QXBwYnRZdXU0N1hyOUZYUHI2ZGhIVlkzUTlrWjFBcjlwSFBMd1ZCNnBJdWgzM2Q1U1JuR3NMWTJsSVV1dDhrU0F4cHlLOXNweXFfVkh5SVBMUm42R0NnMDIweQ?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-11-27T03:26:00Z",
+      "topic": "货币政策",
+      "pairs": [
+        "USD/CNH",
+        "USD/HKD"
+      ],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
     },
     {
       "id": "c7a13a80671dfaa5",
@@ -623,23 +668,6 @@
       "time_basis": "aggregator_listing",
       "analysis_mode": "rule_index",
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "d28250c93bea0d38",
-      "title": "離岸人民幣：CNH同業拆息利率多數回落，HKMA日間回購協議流動性被用近半 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1aUTk1Z3JVSHpMR1A3SU1tLXJZeDlFMUJRZzVXT0lkMVdlSjBhbGJkOTA2a2t5eTZrQ2VCQkRuVndXWktwclNMLTRrTEJtU2RYNFdkM04yUmlXOS1DUU5PVVlrYzJDTTB2Rl9HLWtZemFwcm13ZTYw?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-11-26T19:26:00Z",
-      "topic": "货币政策",
-      "pairs": [
-        "USD/CNH",
-        "USD/HKD"
-      ],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
     },
     {
       "id": "bdadf25421f85c92",
@@ -979,13 +1007,13 @@
     {
       "name": "Google新闻·中文外汇聚合",
       "ok": true,
-      "count": 39,
+      "count": 40,
       "latest_item_published_at": "2026-11-28T16:54:16Z",
       "error": null
     }
   ],
   "latest_article_published_at": "2026-11-28T18:47:50Z",
-  "new_article_count": 63,
+  "new_article_count": 4,
   "analysis_mode": "rule_index",
   "window_hours": 168,
   "ai_brief": null,
