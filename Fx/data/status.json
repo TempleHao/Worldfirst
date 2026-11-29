@@ -1,67 +1,67 @@
 {
-  "attempted_at": "2026-11-19T23:41:32.615950Z",
-  "last_successful_at": "2026-11-19T23:41:32.615950Z",
+  "attempted_at": "2026-11-29T18:04:56.775686Z",
+  "last_successful_at": "2026-11-29T18:04:56.775686Z",
   "success_count": 8,
   "total_sources": 8,
   "sources": [
     {
       "name": "美联储·货币政策",
       "ok": true,
-      "count": 12,
+      "count": 11,
       "latest_item_published_at": "2026-11-18T19:00:00Z",
       "error": null
     },
     {
       "name": "美联储·讲话",
       "ok": true,
-      "count": 6,
+      "count": 5,
       "latest_item_published_at": "2026-11-19T14:25:00Z",
       "error": null
     },
     {
       "name": "欧洲央行·官方发布",
       "ok": true,
-      "count": 12,
-      "latest_item_published_at": "2026-11-18T09:00:00Z",
+      "count": 11,
+      "latest_item_published_at": "2026-11-27T14:00:00Z",
       "error": null
     },
     {
       "name": "英为财情·外汇新闻",
       "ok": true,
-      "count": 10,
-      "latest_item_published_at": "2026-11-19T11:33:25Z",
+      "count": 9,
+      "latest_item_published_at": "2026-11-28T18:47:50Z",
       "error": null
     },
     {
       "name": "英为财情·外汇分析",
       "ok": true,
       "count": 10,
-      "latest_item_published_at": "2026-11-19T01:15:00Z",
+      "latest_item_published_at": "2026-11-26T10:50:00Z",
       "error": null
     },
     {
       "name": "日本央行·官方发布",
       "ok": true,
-      "count": 16,
-      "latest_item_published_at": "2026-11-19T01:13:00Z",
+      "count": 18,
+      "latest_item_published_at": "2026-11-27T05:00:00Z",
       "error": null
     },
     {
       "name": "国际清算银行·央行讲话",
       "ok": true,
-      "count": 13,
-      "latest_item_published_at": "2026-11-19T00:00:00Z",
+      "count": 17,
+      "latest_item_published_at": "2026-11-26T00:00:00Z",
       "error": null
     },
     {
       "name": "Google新闻·中文外汇聚合",
       "ok": true,
-      "count": 49,
-      "latest_item_published_at": "2026-11-19T22:55:00Z",
+      "count": 39,
+      "latest_item_published_at": "2026-11-28T16:54:16Z",
       "error": null
     }
   ],
-  "article_count": 157,
-  "latest_article_published_at": "2026-11-19T22:55:00Z",
-  "new_article_count": 3
+  "article_count": 63,
+  "latest_article_published_at": "2026-11-28T18:47:50Z",
+  "new_article_count": 63
 }
