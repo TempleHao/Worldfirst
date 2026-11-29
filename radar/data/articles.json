@@ -81,6 +81,37 @@
       }
     },
     {
+      "id": "search-3ffad3ab11892a4377",
+      "company": "lianlian",
+      "date": "2026-11-27",
+      "title": "连连数字(02598)11月27日斥资58.44万港元回购22.75万股 - 凤凰网",
+      "summary": "连连数字(02598)11月27日斥资58.44万港元回购…",
+      "category": "市场动态",
+      "priority": "normal",
+      "source": "凤凰网",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5jeEVQWW10VjYybldtbnI4ekhkZGdaOXFYS3g0QXR0bUdRYXg0dUNNWEJweVM1TlBKclMwaUg0dVVOUTU0bjh2ZW42b3k?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-6f70c86333aa",
+        "distinct_publishers": 1,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
       "id": "search-3b5019ef0e7ebd37d6",
       "company": "lianlian",
       "date": "2026-11-26",
@@ -1224,6 +1255,68 @@
       }
     },
     {
+      "id": "search-fe2c4cc7b460938ebb",
+      "company": "lianlian",
+      "date": "2026-11-20",
+      "title": "从AI工具到AI数字员工 连连数字发布LianLian XWorker - zqrb.cn",
+      "summary": "从AI工具到AI数字员工 连连数字发布LianLian X…",
+      "category": "AI与产品",
+      "priority": "normal",
+      "source": "zqrb.cn",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhNGU0S2E0ZTlBMUFCT05CNFR4Y0xfbm8wNnJVUTMxNFZHQWtka2VqT3ZkZjZhRTNSWWk0SGZmMU9uamEydDdLTGVxeWJhZEdPaElxcjN3MnNqZE5iWDJwTUw3S29tSVctNm5sWXplOUg?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-df8e424d2204",
+        "distinct_publishers": 1,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
+      "id": "search-396947c0d53439e36a",
+      "company": "lianlian",
+      "date": "2026-11-20",
+      "title": "连连数字发布LianLian XWorker：打造面向全球商业的跨境经营合伙人 - 移动支付网",
+      "summary": "连连数字发布LianLian XWorker：打造面向全球…",
+      "category": "市场动态",
+      "priority": "normal",
+      "source": "移动支付网",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE02NUwtZm8zTFdjMEVIYmF6ak1mZGhSZnJaTkU0TjI3Ym9zTERncG55Zkl6S2dYbkxReWZvSUtDbkJrM29oODhqaGIwZ2hITGtfOUstSE9YaFBLU1lhTTNvWmV0OA?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-bdb08698b083",
+        "distinct_publishers": 2,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
       "id": "search-c4a6bc3d067839ebd4",
       "company": "lianlian",
       "date": "2026-11-19",
@@ -1435,8 +1528,8 @@
       "crisis": {
         "level": "一般",
         "score": 0,
-        "event_id": "event-f6629a6354c9",
-        "distinct_publishers": 1,
+        "event_id": "event-bdb08698b083",
+        "distinct_publishers": 2,
         "rationale": "未见标题级负面风险线索"
       }
     },
@@ -7115,37 +7208,6 @@
       }
     },
     {
-      "id": "search-481161cc6ba24bbb19",
-      "company": "lianlian",
-      "date": "2026-10-24",
-      "title": "连连数字谈AI出海支付：跨境支付从工具走向全球化智能金融新基建 - 全球定制网",
-      "summary": "连连数字谈AI出海支付：跨境支付从工具走向全球化智能金融新…",
-      "category": "AI与产品",
-      "priority": "normal",
-      "source": "全球定制网",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB3VE5ZenU5WEpfSElUcGZfeUNXRlVrSXJqZEZWMFRsbjFNaVdvNzRvaDI2V0dCTWxhb015VlJMMENWWUtCZmxRR0F4a3VMZw?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-a05d3f221f1b",
-        "distinct_publishers": 1,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
       "id": "social-curated-douyin-xtransfer-20261017",
       "company": "xtransfer",
       "date": "2026-10-17",
@@ -7185,6 +7247,6 @@
       }
     }
   ],
-  "updated_at": "2026-11-28T20:01:15.156999+00:00",
+  "updated_at": "2026-11-29T07:26:23.193886+00:00",
   "coverage_notice": "已核实的历史样本与实验性公开搜索RSS线索；不包含全量社媒数据"
 }
