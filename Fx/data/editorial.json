@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30T18:21:33.923Z",
+  "updated_at": "2026-11-30T23:22:27.554Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -521,6 +521,12 @@
       "watch": "关注12月美联储决议及其对通胀持续性的判断；若实际消费进一步走弱，紧缩预期可能回落。BEA下一次PCE报告计划12月23日发布。路透交叉报道：https://www.reuters.com/business/us-inflation-rises-further-october-2026-11-25/ 。官方核验仅覆盖PCE统计，不覆盖债券行情。",
       "status": "primary_checked",
       "evidence": "https://www.bea.gov/news/2026/personal-income-and-outlays-October-2026"
+    },
+    "2042c31b2cb9dfbc": {
+      "dek": "原RSS标题关注中国PMI；11月30日国家统计局随后公布制造业PMI为49.4%，较上月略升但仍低于50。",
+      "insight": "【F/P1】官方统计显示生产指数50.5、新订单49.4、新出口订单48.9（上月48.7）。生产恢复快于需求，出口订单仍处收缩区间。【I】若外需持续疲弱，未来出口收汇供给可能受压；但年末集中结汇与政策预期可能抵消这一影响。原报道技术信号未核实，不据此判断离岸人民币方向。",
+      "business": "出口企业应区分已确认订单与预计订单的美元回款，避免把尚未落实的销售预测当成确定外币敞口。生产恢复而订单不足时，库存占款可能延长，需将人民币采购付款与美元回款时间差纳入资金预算。",
+      "watch": "关注12月新出口订单、海关出口数据及银行结售汇。若订单回升或年末结汇集中，人民币可能不按弱需求情景运行。官方PMI原文：https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261130_1965955.html ；美联社交叉报道：https://apnews.com/article/21710f07118ff4fbe4eb261eff941948 。原RSS全文未打开，保留标题背景级别；官方PMI仅核验统计事实。"
     }
   }
 }
