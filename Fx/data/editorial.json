@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T03:28:40Z",
+  "updated_at": "2026-12-02T12:23:28Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -567,6 +567,12 @@
       "watch": "关注实际国债成交深度、银行贷款重定价和下一次日本央行政策会议；若美日利差扩大或国债供给压力上升，日元与融资成本可能出现不同方向变化。【U】调查结束于11月9日，不能证明12月1日之后的市场变化由该调查引起，未独立核验实际成交数据。",
       "status": "primary_checked",
       "evidence": "https://www.boj.or.jp/en/paym/bond/bond_list/bond2611.pdf"
+    },
+    "ce3422f114bcc40b": {
+      "dek": "12月2日欧洲央行RSS发布数字欧元进展报告；媒体转载公告及路透报道显示，技术准备继续推进，但发行仍取决于立法。",
+      "insight": "【F/P2】转载公告称试点计划于2027年下半年启动，测试版本不具法偿地位；路透报道指出最新报告未重申此前的2029年发行准备目标。【I】支付基础设施准备与正式发行是两个阶段；技术进展不能直接推导欧元汇率或货币政策变化。",
+      "business": "面向欧洲消费者的跨境商户和支付机构可关注收单接口、退款对账及支付服务商接入条件；若未来形成统一支付标准，可能降低多市场接入复杂度，但欧元收入兑换人民币的敞口仍然存在，不能提前计入手续费节省。",
+      "watch": "关注欧盟立法进度、试点商户范围、非欧元区商户资格及最终收费安排；若立法延后，技术试点不代表商业上线。【U】欧洲央行原始网页未能打开，未直接核验完整报告。转载公告：https://zpravy.kurzy.cz/884072-ecb-publishes-new-digital-euro-progress-report/ ；路透转刊：https://www.globalbankingandfinance.com/ecb-omits-2029-launch-date-digital-euro-talks-hit-snag/ 。保留非官方原文核验级别。"
     }
   }
 }
