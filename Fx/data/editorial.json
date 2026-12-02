@@ -573,6 +573,12 @@
       "insight": "【F/P2】转载公告称试点计划于2027年下半年启动，测试版本不具法偿地位；路透报道指出最新报告未重申此前的2029年发行准备目标。【I】支付基础设施准备与正式发行是两个阶段；技术进展不能直接推导欧元汇率或货币政策变化。",
       "business": "面向欧洲消费者的跨境商户和支付机构可关注收单接口、退款对账及支付服务商接入条件；若未来形成统一支付标准，可能降低多市场接入复杂度，但欧元收入兑换人民币的敞口仍然存在，不能提前计入手续费节省。",
       "watch": "关注欧盟立法进度、试点商户范围、非欧元区商户资格及最终收费安排；若立法延后，技术试点不代表商业上线。【U】欧洲央行原始网页未能打开，未直接核验完整报告。转载公告：https://zpravy.kurzy.cz/884072-ecb-publishes-new-digital-euro-progress-report/ ；路透转刊：https://www.globalbankingandfinance.com/ecb-omits-2029-launch-date-digital-euro-talks-hit-snag/ 。保留非官方原文核验级别。"
+    },
+    "d48211e7aefe7c3f": {
+      "dek": "12月2日，路透社与华尔街日报均报道日元承压，市场重新关注日本当局干预汇市的可能性。",
+      "insight": "【F/P2】路透报道日本财务大臣重申必要时采取行动的立场。【O】市场将美日政策路径差异视为日元承压因素之一。【I】若美国利率预期继续上移而日本政策调整不及预期，持有美元相对日元的利差吸引力可能延续；干预预期则可能使短期走势突然反转。",
+      "business": "对以日元收款、人民币或美元承担采购成本的企业，应区分订单确认日至回款日的汇率敞口与支付渠道费用；对以美元收入支付日元供应商的企业，日元突然反弹可能压缩此前预留的采购成本空间。",
+      "watch": "关注日本财务省实际干预记录、美联储与日本央行决议，以及美国就业数据是否削弱紧缩预期。干预警戒不等于已实施干预。【U】英为财情原文无法访问，未核验其具体报价或因果表述；日本官方讲话原文未核验。交叉报道：https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/ ；https://www.wsj.com/finance/currencies/yens-weakness-past-160-fuels-intervention-rate-hike-bets-23aaa925"
     }
   }
 }
