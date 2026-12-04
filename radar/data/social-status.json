@@ -1,12 +1,11 @@
 {
-  "generated_at": "2026-12-04T07:55:48.799897+00:00",
+  "generated_at": "2026-12-04T20:49:41.411285+00:00",
   "platforms": {
     "wechat": {
-      "index_requests_ok": 7,
-      "index_requests_failed": 2,
+      "index_requests_ok": 9,
+      "index_requests_failed": 0,
       "indexed_items": 0,
       "source_quality": "partial_public_index",
-      "last_error": "HTTP Error 429: Too Many Requests",
       "total_available_records": 0,
       "state": "connected_zero_matching_results"
     },
@@ -19,11 +18,10 @@
       "state": "connected_zero_matching_results"
     },
     "douyin": {
-      "index_requests_ok": 8,
-      "index_requests_failed": 1,
+      "index_requests_ok": 9,
+      "index_requests_failed": 0,
       "indexed_items": 0,
       "source_quality": "partial_public_index",
-      "last_error": "HTTP Error 429: Too Many Requests",
       "total_available_records": 1,
       "state": "connected_zero_matching_results"
     },

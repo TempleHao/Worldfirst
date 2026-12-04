@@ -45,7 +45,69 @@
         "level": "一般",
         "score": 0,
         "event_id": "event-161021139561",
+        "distinct_publishers": 2,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
+      "id": "search-f9122de190e879cfbf",
+      "company": "lianlian",
+      "date": "2026-12-04",
+      "title": "连连数字(02598)12月4日斥资约35.67万港元回购13.65万股_经济时评_财经 - 证券之星",
+      "summary": "连连数字(02598)12月4日斥资约35.67万港元回购…",
+      "category": "市场动态",
+      "priority": "normal",
+      "source": "证券之星",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82X2FWQVJTUXVpTEJWZHJDSGY0OHJ6T2xKczVaRFhoR2pNQ0xGR3JXRWMwRGxCR1pGc0tsalFjbURac1preW5OaTFxZ1ZIM2pZUWJsQnZpSmxvVzFITVRGRw?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-f70e9841283e",
         "distinct_publishers": 1,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
+      "id": "search-a1030bc2220be47481",
+      "company": "lianlian",
+      "date": "2026-12-04",
+      "title": "连连数字新增支持PayPal付款服务，持续拓展全球支付服务能力 - Sohu",
+      "summary": "连连数字新增支持PayPal付款服务，持续拓展全球支付服务…",
+      "category": "市场动态",
+      "priority": "normal",
+      "source": "Sohu",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNHJ2b1c0NVdLeXRxamlfbUlWbUQ4T3NQOFNZeGV4VV9kdmlNVm5malctOGNCUFlIQVk0VDRSVV8zMThnZ1Vrc1lISUhLWWVnczVORXk3QTZSajFteXVzOU52S0FnVnNSSWdpTzFjWFd5b3k3QVlzbmlZWU1oa1dteU5zZk8xS05u?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-161021139561",
+        "distinct_publishers": 2,
         "rationale": "未见标题级负面风险线索"
       }
     },
@@ -138,7 +200,7 @@
         "level": "一般",
         "score": 0,
         "event_id": "event-5b2ae08fa2e2",
-        "distinct_publishers": 1,
+        "distinct_publishers": 2,
         "rationale": "未见标题级负面风险线索"
       }
     },
@@ -201,6 +263,37 @@
         "score": 0,
         "event_id": "event-07688da9a9ee",
         "distinct_publishers": 1,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
+      "id": "search-c53517b145ce44f096",
+      "company": "airwallex",
+      "date": "2026-12-03",
+      "title": "Airwallex空中云汇任命Lance CoTingKeh为首任首席AI官 - 腾讯新闻",
+      "summary": "Airwallex空中云汇任命Lance CoTingKe…",
+      "category": "AI与产品",
+      "priority": "normal",
+      "source": "腾讯新闻",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFY2c3Q0xzTm9naEhpV3lLVkhRTEZfeXlOMDZXU0tyYkxEUHpFc3hGaDhtMUFNVDBkOC12SERaVzFnVEMwN08ybUVsalpJQUJkQ0ZVS01B?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-5b2ae08fa2e2",
+        "distinct_publishers": 2,
         "rationale": "未见标题级负面风险线索"
       }
     },
@@ -6908,6 +7001,6 @@
       }
     }
   ],
-  "updated_at": "2026-12-04T07:55:46.827381+00:00",
+  "updated_at": "2026-12-04T20:49:39.070098+00:00",
   "coverage_notice": "已核实的历史样本与实验性公开搜索RSS线索；不包含全量社媒数据"
 }
