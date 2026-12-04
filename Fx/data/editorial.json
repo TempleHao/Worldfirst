@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T14:22:22.019Z",
+  "updated_at": "2026-12-04T17:29:00Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -647,6 +647,17 @@
       "watch": "关注英国服务业新订单、就业及售价分项是否继续分化，并核对英国央行后续决议与美国就业数据。若美国利率预期回落或英国价格压力重新增强，英镑可能获得支撑。独立报道：https://live.euronext.com/en/financial-news/uk-services-firms-performed-better-thought-november-pmi-shows 。",
       "status": "secondary_checked",
       "evidence": "https://cn.investing.com/news/forex-news/article-3697699"
+    },
+    "26036eb823082936": {
+      "dek": "美国劳工统计局12月4日公布11月非农就业减少6000人，失业率为4.0%；官方将两项指标均描述为变化不大。",
+      "insight": "【F/P1】官方就业报告确认非农减少6000人、私人部门平均时薪环比增长0.2%；【F/P2】路透调查原预期新增9万人。两项就业指标来自不同调查，不能把失业率下降与岗位减少视为矛盾。【I】若就业低于预期使市场下调加息预期，美元利率优势可能减弱；但通胀压力或避险需求仍可能抵消影响。【U】聚合报道原文未取得，标题所述盘中资产价格及归因未核实。",
+      "business": "美元收款、人民币采购的出口企业可把待结算美元净额与美元广告费、物流费等自然抵销项分开，测算美元走弱时的人民币毛利；美元浮息融资企业则需区分政策预期变化与合同实际重定价日，不能把就业数据直接当作融资成本下降。",
+      "watch": "关注后续就业修订、通胀数据及美联储决议；若物价压力持续或避险需求增强，美元可能不随就业放缓而走弱。路透交叉来源：https://www.investing.com/news/economy-news/us-economy-unexpectedly-shed-jobs-in-november-unemployment-rate-falls-to-40-5067429 。",
+      "status": "primary_checked",
+      "evidence": [
+        "https://www.dol.gov/newsroom/economicdata/empsit_12042026.pdf#page=1",
+        "https://www.bls.gov/news.release/empsit.nr0.htm"
+      ]
     }
   }
 }
