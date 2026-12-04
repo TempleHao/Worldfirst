@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T05:26:15.775Z",
+  "updated_at": "2026-12-04T11:26:24Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -626,6 +626,18 @@
       "watch": "关注12月9日两家央行决议相对于原有预期的差异，以及政策公布前后美加短端利差。若油价回落或美元利率预期进一步上修，加元支撑可能减弱。报道的盘中价格及油价驱动未独立核实；不采用其市场数值。原文发布时间晚于文中所称待公布的美国ADP数据时点，故不采纳该段作为当前就业信息。官方日程：https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/ ；https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "status": "secondary_checked",
       "evidence": "https://cn.investing.com/news/forex-news/article-3696044"
+    },
+    "ae0a429c494008c9": {
+      "title_zh": "美日财长讨论日元走势，日本财务省重申密切协调外汇政策",
+      "dek": "12月3日美日财长举行线上会谈；日本财务省确认双方将继续密切协调并警惕金融市场变化，美国财政部确认讨论日元前景及汇市动态。两份公告均未宣布新的干预行动。",
+      "insight": "【F/P1】日方公告明确援引此前联合干预时的声明，美方公告强调经济基本面，但未同样明确重申干预承诺。【I】若市场提高对政策行动的预期，日元空头回补可能放大短期反向波动；若美日利差仍大且没有实际行动，政策表态的支撑可能有限。报道盘中报价与利差数值未独立核实，不作为已证实行情。",
+      "business": "日本站卖家若以日元收款、美元支付广告费或采购款，可按实际回款日测算日元净收入折美元后的利润，并单独考虑退款与平台结算延迟；美元收入、日元采购的企业则需评估日元突然反弹时的付款预算。对跨周报价，重点核对报价有效期与结算币种是否匹配。",
+      "watch": "关注日本财务省实际外汇干预记录、双方后续公告措辞及美日央行政策决定；若只有口头协调而利差未收窄，不能据此判断日元趋势反转。日方会谈时间为12月3日23时日本时间，不能用未核对时点的日度参考价证明会谈引起价格变化。",
+      "status": "primary_checked",
+      "evidence": [
+        "https://www.mof.go.jp/english/policy/international_policy/convention/bilateral_meetings_between_finance_ministers/20261203171450.html",
+        "https://home.treasury.gov/news/press-releases/sb0703/"
+      ]
     }
   }
 }
