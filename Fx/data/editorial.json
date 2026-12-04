@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T23:23:32.309Z",
+  "updated_at": "2026-12-04T05:26:15.775Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -617,6 +617,15 @@
       "watch": "关注下一期新增与存量贷款利率是否继续分化，以及银行贷款期限和客户结构变化。若新增贷款利率下降主要源于低风险客户占比提高，普通企业未必获得同等融资改善。尚未独立核验银行个别报价。",
       "status": "primary_checked",
       "evidence": "https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2610.pdf"
+    },
+    "00f94e437b7a7240": {
+      "title_zh": "油价与美元利率预期拉锯，加元据报小幅走强",
+      "dek": "12月2日英为财情报道加元相对稳定，并将其与油价回升联系；美加央行均将在12月9日公布政策决定。",
+      "insight": "【F/P2】已阅读报道全文，其市场解释尚未独立核实。【F/P0】两家央行官网日程确认12月9日均有政策决定，美联储会议为8日至9日。【I】若油价上涨改善加拿大能源出口收入预期，可能支撑加元；若美国相对加拿大的短端利率预期上升，则可能抵消这一作用。供应冲击还可能同时推高进口成本与通胀，不能仅凭油价方向判断加元。",
+      "business": "以加元收款、美元采购的企业应分别核算加元净回款和美元应付款；USD/CAD上升意味着同额加元可兑换的美元减少。若业务同时承担燃油附加费或能源采购成本，应将商品成本和汇率敞口分开测算，避免把加元走强视为利润必然改善。",
+      "watch": "关注12月9日两家央行决议相对于原有预期的差异，以及政策公布前后美加短端利差。若油价回落或美元利率预期进一步上修，加元支撑可能减弱。报道的盘中价格及油价驱动未独立核实；不采用其市场数值。原文发布时间晚于文中所称待公布的美国ADP数据时点，故不采纳该段作为当前就业信息。官方日程：https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/ ；https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "status": "secondary_checked",
+      "evidence": "https://cn.investing.com/news/forex-news/article-3696044"
     }
   }
 }
