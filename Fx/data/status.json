@@ -1,6 +1,6 @@
 {
-  "attempted_at": "2026-12-04T08:17:34.645828Z",
-  "last_successful_at": "2026-12-04T08:17:34.645828Z",
+  "attempted_at": "2026-12-04T17:15:28.635463Z",
+  "last_successful_at": "2026-12-04T17:15:28.635463Z",
   "success_count": 8,
   "total_sources": 8,
   "sources": [
@@ -22,14 +22,14 @@
       "name": "欧洲央行·官方发布",
       "ok": true,
       "count": 9,
-      "latest_item_published_at": "2026-12-04T08:15:00Z",
+      "latest_item_published_at": "2026-12-04T13:00:00Z",
       "error": null
     },
     {
       "name": "英为财情·外汇新闻",
       "ok": true,
       "count": 9,
-      "latest_item_published_at": "2026-12-04T05:10:38Z",
+      "latest_item_published_at": "2026-12-04T13:10:38Z",
       "error": null
     },
     {
@@ -49,19 +49,19 @@
     {
       "name": "国际清算银行·央行讲话",
       "ok": true,
-      "count": 13,
+      "count": 15,
       "latest_item_published_at": "2026-12-03T00:00:00Z",
       "error": null
     },
     {
       "name": "Google新闻·中文外汇聚合",
       "ok": true,
-      "count": 55,
-      "latest_item_published_at": "2026-12-04T08:03:13Z",
+      "count": 58,
+      "latest_item_published_at": "2026-12-04T13:42:00Z",
       "error": null
     }
   ],
-  "article_count": 181,
-  "latest_article_published_at": "2026-12-04T08:15:00Z",
-  "new_article_count": 3
+  "article_count": 179,
+  "latest_article_published_at": "2026-12-04T13:42:00Z",
+  "new_article_count": 11
 }
