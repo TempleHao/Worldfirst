@@ -19,6 +19,37 @@
   },
   "items": [
     {
+      "id": "search-75028604caacf1958a",
+      "company": "lianlian",
+      "date": "2026-12-04",
+      "title": "连连数字新增支持PayPal付款服务，持续拓展全球支付服务能力 - 移动支付网",
+      "summary": "连连数字新增支持PayPal付款服务，持续拓展全球支付服务…",
+      "category": "市场动态",
+      "priority": "normal",
+      "source": "移动支付网",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HY2pIS3VhVkRKaFBXWmM3RUdqeXNPaV9LY3NTczBQNDFBbFM2czJYU1luYTR3dHFxcUNjMXlGOHZ5b3FIX253OC1sc1hfUFJlOGJBMnFEbmpBeG50Zl9uWWxuSQ?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-161021139561",
+        "distinct_publishers": 1,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
       "id": "search-618f9ea58f211803ed",
       "company": "airwallex",
       "date": "2026-12-03",
@@ -76,6 +107,99 @@
         "level": "一般",
         "score": 0,
         "event_id": "event-800fd23d25a9",
+        "distinct_publishers": 1,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
+      "id": "search-0639e38e18bfaba1a3",
+      "company": "airwallex",
+      "date": "2026-12-03",
+      "title": "Airwallex空中云汇任命Lance CoTingKeh为首任首席AI官 - 凤凰网",
+      "summary": "Airwallex空中云汇任命Lance CoTingKe…",
+      "category": "AI与产品",
+      "priority": "normal",
+      "source": "凤凰网",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9iVUthTEI2aUdIRkNvNTBsVlhBVVNFRlZIMkhQNUZqQkR6eHowSE85Y3c3eFZVM1I0Z3RwbFhXTnl3U1VLaDBQRk9YYnU?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-5b2ae08fa2e2",
+        "distinct_publishers": 1,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
+      "id": "search-f6782d877a9466db90",
+      "company": "lianlian",
+      "date": "2026-12-03",
+      "title": "连连数字入选2026千峰奖“产业AI 80强”，LianLian XWorker拓展AI跨境经营应用 - Sohu",
+      "summary": "连连数字入选2026千峰奖“产业AI 80强”，LianL…",
+      "category": "AI与产品",
+      "priority": "normal",
+      "source": "Sohu",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSEo3amIwdU1TNEJPNVA1QS1CTF9WV3lPZlpwVGcxRTZsRWJvbm1vd0VmSXpZUmp6RFJ5VlJyVFFFM2tlcVV1MVpWZmVGSEUzZ0htMkU2dFJGbFlOWUhlcHhFOGlXY1BsQ2kyX2gzWXhlSTlOejV3UGtlbW1acDJ0aF9FS3FzdDB3?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-f4729e4b28c7",
+        "distinct_publishers": 1,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
+      "id": "search-661b2a78db6332c107",
+      "company": "lianlian",
+      "date": "2026-12-03",
+      "title": "连连数字科技股份有限公司（02598.HK）回购11.10万股 涉资28.90万港元-证券之星 - 证券之星",
+      "summary": "连连数字科技股份有限公司（02598.HK）回购11.10…",
+      "category": "市场动态",
+      "priority": "normal",
+      "source": "证券之星",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zVmZEazVhMzVIVEkyZTJyMThRTE1PeUdrNXo1N3dfdVZrUDlYckFGaVhsYWJqOXBrTjdLd0JGcjJxdHVTT3dJZDBkUnluQ3E1WkJORnFDTzV3aExxeWc?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-07688da9a9ee",
         "distinct_publishers": 1,
         "rationale": "未见标题级负面风险线索"
       }
@@ -200,7 +324,7 @@
         "level": "一般",
         "score": 0,
         "event_id": "event-666f3031d896",
-        "distinct_publishers": 1,
+        "distinct_publishers": 2,
         "rationale": "未见标题级负面风险线索"
       }
     },
@@ -240,6 +364,37 @@
         "score": 0,
         "event_id": "event-73b1f5a80ff7",
         "distinct_publishers": 1,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
+      "id": "search-f148841db48683b475",
+      "company": "pingpong",
+      "date": "2026-12-02",
+      "title": "跨境支付平台PingPong接入千问办公 让全球收付业务跑在 Agent上 - 驱动之家",
+      "summary": "跨境支付平台PingPong接入千问办公 让全球收付业务跑…",
+      "category": "AI与产品",
+      "priority": "normal",
+      "source": "驱动之家",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTRFMtaUYyRXFyRjVEbEl4NFRJV29BZHNOc2IyZzgzYlVNZlB2MUMwbFdCT2V6dmhGbk1jNVVhdk5OWGx6WE13cWgwVUszTW1zM0pMUF85Vjk?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-666f3031d896",
+        "distinct_publishers": 2,
         "rationale": "未见标题级负面风险线索"
       }
     },
@@ -6714,162 +6869,6 @@
       }
     },
     {
-      "id": "search-15516e3a657178d109",
-      "company": "lianlian",
-      "date": "2026-10-29",
-      "title": "连连数字：10月29日斥资31.05万港元回购9.85万股 - 东方财富",
-      "summary": "连连数字：10月29日斥资31.05万港元回购9.85万股…",
-      "category": "市场动态",
-      "priority": "normal",
-      "source": "东方财富",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE04X184ZUo4emxNSDRUbS1pVFUzeGs1OEZqUm5pbTJKQjZHRFFyc3dzNWcwTDljX1RlcmwtejlwMzZUZTdmVk43aG1kSXVmaWMwLUFlemJ1SFNub1k4N3ZHc3RPVzNDZw?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-1553797907ca",
-        "distinct_publishers": 1,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-d828ad1b46c3b20b8d",
-      "company": "lianlian",
-      "date": "2026-10-29",
-      "title": "连连数字(02598)10月29日斥资31.05万港元回购9.85万股_经济时评_财经 - 证券之星",
-      "summary": "连连数字(02598)10月29日斥资31.05万港元回购…",
-      "category": "市场动态",
-      "priority": "normal",
-      "source": "证券之星",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83RnBUcUpYeFBYWEVKaktzTDc4MGVNckVhTGpUMkdSZXlMQVNUYUg0bzlRT3lGbGRCY3I2OUJVRks3NjVfMlJvLXRSQnYtSUFMZkVkWlUxenZ3WWNhZlR6MQ?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-6417af8d74ee",
-        "distinct_publishers": 1,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-02eecea7748679535c",
-      "company": "lianlian",
-      "date": "2026-10-29",
-      "title": "连连数字(02598.HK)10月29日耗资31万港元回购9.85万股 - Moomoo",
-      "summary": "连连数字(02598.HK)10月29日耗资31万港元回购…",
-      "category": "市场动态",
-      "priority": "normal",
-      "source": "Moomoo",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZbGlRd3J3SkQ3Y1BvVC1BM0lmSjdaYlo4SzhRcndWMEpvNkZWNTB4NWl5NjM0OHFjMVN6U0xGVGdGeGNEU0tYZnVienZjckZLTTlFT2pJSkRuSGl3?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-68f8cd5f9347",
-        "distinct_publishers": 1,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-ec829f208ed5edadeb",
-      "company": "skyee",
-      "date": "2026-10-29",
-      "title": "财说| 参股五年后收购Skyee， 拉卡拉这笔交易划算吗？ - 东方财富",
-      "summary": "财说| 参股五年后收购Skyee， 拉卡拉这笔交易划算吗？…",
-      "category": "资本并购",
-      "priority": "normal",
-      "source": "东方财富",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9EV0diNThCWDJ5bWdVd3ZBQm5GcnFQNWtPcklCZVBxMU5IWV82SjcyMXVYc3h4ZHRkdlVnMkpHcXppQ2RpUHFRTG02OGZ2MmYtSk5RYlBZQV84SUhxLXkyM0Z2OA?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题含疑问或未经证实表述",
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-fdc6b5c69dc8",
-        "distinct_publishers": 1,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-6a222aa430cd6c87b5",
-      "company": "lianlian",
-      "date": "2026-10-29",
-      "title": "连连数字：10月29日斥资31.05万港元回购9.85万股 - 东方财富",
-      "summary": "连连数字：10月29日斥资31.05万港元回购9.85万股…",
-      "category": "市场动态",
-      "priority": "normal",
-      "source": "东方财富",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KeXZMNV84dDhueE1heEtoZ2FzZUh1S1d6Qi1USlk2SEc4U3hFQS1RUEktRWxwb2MxUW84OGY3ak5SZTVjck9hRktaTWdYTENCT3hGUjlibnUtSnVPal9FMQ?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-1553797907ca",
-        "distinct_publishers": 1,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
       "id": "social-curated-douyin-xtransfer-20261017",
       "company": "xtransfer",
       "date": "2026-10-17",
@@ -6909,6 +6908,6 @@
       }
     }
   ],
-  "updated_at": "2026-12-03T07:17:34.865879+00:00",
+  "updated_at": "2026-12-04T07:55:46.827381+00:00",
   "coverage_notice": "已核实的历史样本与实验性公开搜索RSS线索；不包含全量社媒数据"
 }
