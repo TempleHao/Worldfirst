@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T11:26:24Z",
+  "updated_at": "2026-12-04T14:22:22.019Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -638,6 +638,15 @@
         "https://www.mof.go.jp/english/policy/international_policy/convention/bilateral_meetings_between_finance_ministers/20261203171450.html",
         "https://home.treasury.gov/news/press-releases/sb0703/"
       ]
+    },
+    "626eac95742eb172": {
+      "title_zh": "英国服务业调查终值上修，英镑据报仍承压",
+      "dek": "12月3日英国11月服务业PMI终值高于初值，但媒体报道英镑走弱；调查改善与汇率表现并不必然同步。",
+      "insight": "【F/P2】英为财情与路透社均报道服务业PMI终值为53.3，高于10月52.8及初值52.0；就业仍收缩，投入价格涨势放缓。尚未取得调查发布方终值原件。【I】活动改善可能降低英国经济急剧放缓的风险，但价格压力缓和可能限制英国利率预期上修；美元端利率预期也可能抵消英镑支撑。盘中低点与具体价格归因未独立核实。",
+      "business": "英国站卖家不宜把服务业扩张直接等同于零售需求改善：技术服务需求与居民消费可能分化。以英镑收款、美元支付广告或采购的企业，可按实际回款账期分别测算销售量变化及GBP/USD下行对美元毛利的影响；英国本地英镑费用可抵减部分净敞口。",
+      "watch": "关注英国服务业新订单、就业及售价分项是否继续分化，并核对英国央行后续决议与美国就业数据。若美国利率预期回落或英国价格压力重新增强，英镑可能获得支撑。独立报道：https://live.euronext.com/en/financial-news/uk-services-firms-performed-better-thought-november-pmi-shows 。",
+      "status": "secondary_checked",
+      "evidence": "https://cn.investing.com/news/forex-news/article-3697699"
     }
   }
 }
