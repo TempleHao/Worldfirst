@@ -1,12 +1,40 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T16:37:43.054840Z",
-  "attempted_at": "2026-12-05T16:37:43.054840Z",
+  "updated_at": "2026-12-05T20:29:09.680879Z",
+  "attempted_at": "2026-12-05T20:29:09.680879Z",
   "articles": [
+    {
+      "id": "23013603071c5688",
+      "title": "聯準會立場鷹派美元指數短線保持強勢- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE01UkNNNVI3aUQ5bWttSUlkZDJzdEJCQVhaTkJPZzg0Wi1zNUI2b3c2dVBGZTRkWG95T0I5NDhRdU05MzBpV3VGQVNXc1cwbnc0UktpaWNFakI?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-05T14:29:55Z",
+      "topic": "外汇市场",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
     {
       "id": "99b4a0e57626c0d2",
       "title": "聯準會立場鷹派 美元指數短線保持強勢 | 外匯市場 | 金融 - 經濟日報",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONkRPNjVLZnlrS0pmbnRpclR2LXNXNXhYbjRkLTBzREtJcklGYTZ3dy1ZZjY0RTNzeDZlMkp1QUUxQjluTFg3d09aX3YybmZYdWVCZ0JNVy1vRWNxWDJyQl9jSEQteEszd3hmLXR6Rmp0SWszN3h2OXU2dUJubFJ6S1BjNng?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-05T14:24:06Z",
+      "topic": "外汇市场",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
+    {
+      "id": "777bc19a5dca8ec2",
+      "title": "聯準會立場鷹派 美元指數短線保持強勢 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wY19IVHoyd1hIbFI2UWlHcks3ZmpWRXJhQ3laWWlmenoxSVVYSEdCeXFtUnVvYmtjdnk0dVNyR0RVdlQ2M3NYZFYtZzduTVBmaVc4QXBvMUI1d9IBX0FVX3lxTE1VSi1wM1J0Z3Q2cDBBeVZkNVJSOUoycWp5LS03X3ZSa3hmREJLRHZjRTNYQzNCSVdQbmpFaVpycFNpb2RJdGs4NGs2X1pQby13WXQtVVkwU0Y5UWs0VktV?oc=5",
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
       "published_at": "2026-12-05T14:24:06Z",
@@ -3153,48 +3181,6 @@
       "time_basis": "aggregator_listing",
       "analysis_mode": "rule_index",
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "941937ca4cf783af",
-      "title": "伊朗里亚尔跌至接近300万比1美元，制裁与封锁压力持续加剧",
-      "url": "https://cn.investing.com/news/forex-news/article-3689927",
-      "source": "英为财情·外汇新闻",
-      "source_url": "https://cn.investing.com/rss/news_1.rss",
-      "published_at": "2026-11-28T18:47:50Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "single_source",
-      "time_basis": "publisher_rss",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "fb57bdbe3c7af5b1",
-      "title": "美元指數短線強勢未變 震盪機率較大 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9yOVZpMF9XOVNJNlVQUTdiR1VUVkV0RmlJY0tPOVNnYVFHUFJGZ2FMcHJsYjFMUWRIRlJoZXM1WXNwTXkyTjYyWmdNdkJ2YXRVWTFwVm5LNURlQdIBX0FVX3lxTE9oU2xXTk1uZWFseXd4bmNBb0thWXpGd0IwWjcyd2paTnFlcnBzTHJVSnF0OHJnOTBzZlctbXppZmx6ekZHTUtHb29XVUtRVTJQeFMzbFZLazB3eWVhS3NF?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-11-28T16:54:16Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "5e0c433e19f53dbe",
-      "title": "美元指數短線強勢未變 震盪機率較大 | 外匯市場 | 金融 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9yOVZpMF9XOVNJNlVQUTdiR1VUVkV0RmlJY0tPOVNnYVFHUFJGZ2FMcHJsYjFMUWRIRlJoZXM1WXNwTXkyTjYyWmdNdkJ2YXRVWTFwVm5LNURlQQ?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-11-28T16:54:16Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     }
   ],
   "sources": [
@@ -3250,13 +3236,13 @@
     {
       "name": "Google新闻·中文外汇聚合",
       "ok": true,
-      "count": 86,
-      "latest_item_published_at": "2026-12-05T14:24:06Z",
+      "count": 85,
+      "latest_item_published_at": "2026-12-05T14:29:55Z",
       "error": null
     }
   ],
-  "latest_article_published_at": "2026-12-05T14:24:06Z",
-  "new_article_count": 7,
+  "latest_article_published_at": "2026-12-05T14:29:55Z",
+  "new_article_count": 2,
   "analysis_mode": "rule_index",
   "window_hours": 168,
   "ai_brief": null,
