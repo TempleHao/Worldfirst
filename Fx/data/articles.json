@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T07:34:29.241249Z",
-  "attempted_at": "2026-12-05T07:34:29.241249Z",
+  "updated_at": "2026-12-05T07:45:05.294156Z",
+  "attempted_at": "2026-12-05T07:45:05.294156Z",
   "articles": [
     {
       "id": "abcf7ea0f3489853",
@@ -10,6 +10,20 @@
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
       "published_at": "2026-12-05T03:01:57Z",
+      "topic": "外汇市场",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
+    {
+      "id": "05c3de31b15d42db",
+      "title": "SGX美元/離岸人民幣跨期2701/2801 (UC2701-UC2801) 期貨 - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1hZGl0R01aSjczbDNDTGlOamplZjR2SGpOaHJtd2dMMXN6aXA5NG8teXhlSnlNZDAwMUhacWFxNEttMlVGYWxiZ0NxV3VvQzZOVm5BdUtDQVpJcTBRenc0dTBB?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-05T01:54:39Z",
       "topic": "外汇市场",
       "pairs": [],
       "verification": "aggregated_unverified",
@@ -66,6 +80,20 @@
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
       "published_at": "2026-12-04T23:14:00Z",
+      "topic": "外汇市场",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
+    {
+      "id": "634a1171e04592da",
+      "title": "討論牆 | 《貴金屬》美元指數上漲 COMEX黃金下跌0.7% - LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1OTTRCcVF6RFJDcW9TNkpGTlJSUUZMZzZVN3U5T0N0RDQzczByeE5qV1BJSnhZZ2c1Um1hWVRGWXZvdEtGWFZzU3RHX010SjFjRVVEbF9QamZKQ3FFNVVteC1OUlE?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-04T23:09:45Z",
       "topic": "外汇市场",
       "pairs": [],
       "verification": "aggregated_unverified",
@@ -3152,13 +3180,13 @@
     {
       "name": "Google新闻·中文外汇聚合",
       "ok": true,
-      "count": 89,
+      "count": 90,
       "latest_item_published_at": "2026-12-05T03:01:57Z",
       "error": null
     }
   ],
   "latest_article_published_at": "2026-12-05T03:01:57Z",
-  "new_article_count": 9,
+  "new_article_count": 2,
   "analysis_mode": "rule_index",
   "window_hours": 168,
   "ai_brief": null,
