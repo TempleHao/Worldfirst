@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T20:29:09.680879Z",
-  "attempted_at": "2026-12-05T20:29:09.680879Z",
+  "updated_at": "2026-12-05T22:52:15.137966Z",
+  "attempted_at": "2026-12-05T22:52:15.137966Z",
   "articles": [
     {
       "id": "23013603071c5688",
@@ -38,6 +38,20 @@
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
       "published_at": "2026-12-05T14:24:06Z",
+      "topic": "外汇市场",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
+    {
+      "id": "f3adecfea0590324",
+      "title": "美元指數(USDindex)匯率, 走勢圖, 即時行情 - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2ZW1nZWtwLXBpenN2YTAyeXdvcWV5OVVTX1A1LWMtWXhLX1JNcVIxUW5HMWxPdFBfbW5OZGRKc2xXN3Mxd1FYM3FsajRaQkk2NmJOMmUweXBvVlk2?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-05T14:19:56Z",
       "topic": "外汇市场",
       "pairs": [],
       "verification": "aggregated_unverified",
@@ -402,20 +416,6 @@
       "summary": "涉及经济指标；需先核对统计口径、实际值、预期值及前值。"
     },
     {
-      "id": "fba5a1c46933b909",
-      "title": "美元指數(USDindex)匯率, 走勢圖, 即時行情 - Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxPMEVIS3BtdUxvYWtwcUNBelB2QVBHLXoybnFIc01WdWxNSlFuUHN4N3lxZEllY3JjRFJGT1hBd29WdDJzNE11X0xBb0Zhc25iX2MzcURGZ0ZMWjRlLTNXT3VudnB3U01Ld1hxWTJ0bmN1RUFCWUFFYzk2R1pYVHpOek5Ba3ZqS3lGVnBYUjg1aXdfNzlabVZxbHR4Sl9DVXhrbDlyR1gyX1RXbFFIak9hSVo5ckQyb2tfSWtxR0NTRHctMXFDczRhbjZSTHF1V094LWJXNFh0NDNXUkpFNlBYNnZyQUtwcDRlaEJQMFltZnRYVUJ2bmx1NWRNRlVkU1o4X01CNmJXRktSdmViX0gyS2FyRlljZHdybnowWDRDREZUQy1xazlidS02elJDbGNmcmpVLTlYRG0xekJIbXZTSGRTNlkzVVZLUl9odkZKV1lOdHRrb2l6TVYyMnkxSGZtY2ZoQklkNllTUHI4Z19wdzVPS2hVQ3BDaTMtMTgtcWRCS0dK?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-04T09:15:02Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
       "id": "5b9eb1d5e59a6f6f",
       "title": "非农就业意外萎缩，美国国债收益率大幅回落",
       "url": "https://cn.investing.com/news/forex-news/article-3699844",
@@ -650,25 +650,6 @@
       "time_basis": "aggregator_listing",
       "analysis_mode": "rule_index",
       "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
-    },
-    {
-      "id": "2485e273b418d0db",
-      "title": "現貨黃金、美元指數、歐元美元、美元日元、英鎊美元、美元加元、澳元美元、美元瑞郎、紐元美元支撐阻力位作者FX168 - Investing.com 香港 - 股市報價& 財經新聞",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02MFQ4eEFEbDdXWFd5NnppdDM5VEx5UTNqTWxjQ3hHRDlyT3JwQjAxVDRQVHpjV3hZb3AxRmRQdURnYmg2ZVZxN0tuaGpYaG0wQWpvVy1CRVQxYll3Zl9IM1NNVFlTOUU?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-04T02:32:05Z",
-      "topic": "外汇市场",
-      "pairs": [
-        "USD/JPY",
-        "AUD/USD",
-        "USD/CAD",
-        "USD/CHF"
-      ],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     },
     {
       "id": "321e4f6d15db7786",
@@ -1225,6 +1206,25 @@
       "published_at": "2026-12-03T06:17:23Z",
       "topic": "外汇市场",
       "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
+    {
+      "id": "ece8d5e35ac08568",
+      "title": "現貨黃金、美元指數、歐元美元、美元日元、英鎊美元、美元加元、澳元美元、美元瑞郎、紐元美元支撐阻力位作者FX168 - Investing.com 香港 - 股市報價& 財經新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xTGpTaTNwSjNMdmY2dUFhbXNnU3ZzdmNoalVZUE1PWExqdFJ2QXNNMkQ4R0pzTWFsY1lUb29ZUzhGZHlQdEc1MGdIM1ctdm5CeEQ2SGJMcWxoY2p6dXFEbXJDNEFPdWM?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-03T05:49:57Z",
+      "topic": "外汇市场",
+      "pairs": [
+        "USD/JPY",
+        "AUD/USD",
+        "USD/CAD",
+        "USD/CHF"
+      ],
       "verification": "aggregated_unverified",
       "time_basis": "aggregator_listing",
       "analysis_mode": "rule_index",
@@ -3236,7 +3236,7 @@
     {
       "name": "Google新闻·中文外汇聚合",
       "ok": true,
-      "count": 85,
+      "count": 83,
       "latest_item_published_at": "2026-12-05T14:29:55Z",
       "error": null
     }

@@ -1,6 +1,6 @@
 {
-  "attempted_at": "2026-12-05T20:29:09.680879Z",
-  "last_successful_at": "2026-12-05T20:29:09.680879Z",
+  "attempted_at": "2026-12-05T22:52:15.137966Z",
+  "last_successful_at": "2026-12-05T22:52:15.137966Z",
   "success_count": 8,
   "total_sources": 8,
   "sources": [
@@ -56,7 +56,7 @@
     {
       "name": "Google新闻·中文外汇聚合",
       "ok": true,
-      "count": 85,
+      "count": 83,
       "latest_item_published_at": "2026-12-05T14:29:55Z",
       "error": null
     }
