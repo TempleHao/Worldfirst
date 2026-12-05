@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T07:44:37.235107+00:00",
+  "generated_at": "2026-12-05T20:28:40.697444+00:00",
   "platforms": {
     "wechat": {
       "index_requests_ok": 9,
@@ -30,7 +30,7 @@
       "index_requests_failed": 0,
       "indexed_items": 1,
       "source_quality": "partial_public_index",
-      "total_available_records": 6,
+      "total_available_records": 7,
       "state": "public_index_leads_only"
     }
   },

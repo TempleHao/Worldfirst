@@ -112,6 +112,37 @@
       }
     },
     {
+      "id": "search-fe7fd5a633d577688a",
+      "company": "airwallex",
+      "date": "2026-12-04",
+      "title": "AI企业商业化的“算账”难题：空中云汇以灵活计费与智能金融运营破局 - 新浪财经",
+      "summary": "AI企业商业化的“算账”难题：空中云汇以灵活计费与智能金融…",
+      "category": "AI与产品",
+      "priority": "normal",
+      "source": "新浪财经",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Hamc3NWJZWUt3S21qUk96UHBTZFFWMm04S0pyelItSnpwaW1UVzgzUWgzQm45QXBmZnhuWDQwSjFjQk9YNlRwRzc5OEg1LVhoX0ZHOHpSaGJmeUxzTFEwZlpWaVp6TWs3RGEzVEsybDBMTGdRX1B3?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-50f73c2fcba8",
+        "distinct_publishers": 1,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
       "id": "search-618f9ea58f211803ed",
       "company": "airwallex",
       "date": "2026-12-03",
@@ -230,8 +261,8 @@
       "crisis": {
         "level": "一般",
         "score": 0,
-        "event_id": "event-f4729e4b28c7",
-        "distinct_publishers": 1,
+        "event_id": "event-73c385fb9176",
+        "distinct_publishers": 2,
         "rationale": "未见标题级负面风险线索"
       }
     },
@@ -293,6 +324,37 @@
         "level": "一般",
         "score": 0,
         "event_id": "event-5b2ae08fa2e2",
+        "distinct_publishers": 2,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
+      "id": "search-b75418d2a50f1f6610",
+      "company": "lianlian",
+      "date": "2026-12-03",
+      "title": "连连数字入选2026千峰奖“产业AI 80强”，LianLian XWorker拓展AI跨境经营应用 - www.icloudnews.net",
+      "summary": "连连数字入选2026千峰奖“产业AI 80强”，LianL…",
+      "category": "AI与产品",
+      "priority": "normal",
+      "source": "www.icloudnews.net",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KNWtkanhfLXU2T3F1NkJ5M0d0OUtld0lDWW5yZkZMZkl6VWM2a1lFb2oxcjBQWFpLYnh4Uk5JdlN4LW9jNk5CVnhqWHZSZXRlYmc?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-73c385fb9176",
         "distinct_publishers": 2,
         "rationale": "未见标题级负面风险线索"
       }
@@ -455,7 +517,7 @@
       "crisis": {
         "level": "一般",
         "score": 0,
-        "event_id": "event-73b1f5a80ff7",
+        "event_id": "event-57f7545ce442",
         "distinct_publishers": 1,
         "rationale": "未见标题级负面风险线索"
       }
@@ -488,6 +550,45 @@
         "score": 0,
         "event_id": "event-666f3031d896",
         "distinct_publishers": 2,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
+      "id": "social-index-51cf00c07ce31ec9f8c0",
+      "company": "airwallex",
+      "date": "2026-12-02",
+      "date_basis": "publication_index",
+      "title": "Airwallex 播客 | 云汇 FM - 知乎",
+      "summary": "Airwallex 播客 | 云汇 FM - 知乎",
+      "category": "社交讨论",
+      "priority": "normal",
+      "source": "知乎",
+      "source_type": "search",
+      "channel": "zhihu",
+      "platform": "zhihu",
+      "discovery_method": "public_news_index",
+      "link_origin": "google-news-indirect",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aYUFfNzJKVGhmazN6SlctclltSGlack9tOFVEekQ3Yjc5RDZWQlBTYzU5TmtHSEhEMElINEI1SEhXWGIwMkpKQ0hQSjBjVzQwMXpfNXZ3WUtjVGI1dGJFc2tkVHQtaEFF?oc=5",
+      "status": "unverified",
+      "rights": "index_snippet_only",
+      "coverage": "partial_index_only",
+      "metrics": null,
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-57f7545ce442",
+        "distinct_publishers": 1,
         "rationale": "未见标题级负面风险线索"
       }
     },
@@ -6714,6 +6815,6 @@
       }
     }
   ],
-  "updated_at": "2026-12-05T07:44:35.230583+00:00",
+  "updated_at": "2026-12-05T20:28:38.915669+00:00",
   "coverage_notice": "已核实的历史样本与实验性公开搜索RSS线索；不包含全量社媒数据"
 }

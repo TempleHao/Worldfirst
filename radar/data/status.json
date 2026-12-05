@@ -1,10 +1,10 @@
 {
   "latest_outcome": "ok",
-  "last_attempt_at": "2026-12-05T07:44:35.230583+00:00",
-  "last_success_at": "2026-12-05T07:44:35.230583+00:00",
+  "last_attempt_at": "2026-12-05T20:28:38.915669+00:00",
+  "last_success_at": "2026-12-05T20:28:38.915669+00:00",
   "succeeded_sources": 9,
   "attempted_sources": 9,
-  "new_items": 0,
+  "new_items": 2,
   "sources": {
     "worldfirst": {
       "ok": true,
@@ -12,7 +12,7 @@
     },
     "airwallex": {
       "ok": true,
-      "matched": 3
+      "matched": 4
     },
     "payoneer": {
       "ok": true,
