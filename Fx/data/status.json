@@ -1,6 +1,6 @@
 {
-  "attempted_at": "2026-12-05T07:45:05.294156Z",
-  "last_successful_at": "2026-12-05T07:45:05.294156Z",
+  "attempted_at": "2026-12-05T16:37:43.054840Z",
+  "last_successful_at": "2026-12-05T16:37:43.054840Z",
   "success_count": 8,
   "total_sources": 8,
   "sources": [
@@ -49,19 +49,19 @@
     {
       "name": "国际清算银行·央行讲话",
       "ok": true,
-      "count": 13,
+      "count": 14,
       "latest_item_published_at": "2026-12-03T00:00:00Z",
       "error": null
     },
     {
       "name": "Google新闻·中文外汇聚合",
       "ok": true,
-      "count": 90,
-      "latest_item_published_at": "2026-12-05T03:01:57Z",
+      "count": 86,
+      "latest_item_published_at": "2026-12-05T14:24:06Z",
       "error": null
     }
   ],
-  "article_count": 216,
-  "latest_article_published_at": "2026-12-05T03:01:57Z",
-  "new_article_count": 2
+  "article_count": 221,
+  "latest_article_published_at": "2026-12-05T14:24:06Z",
+  "new_article_count": 7
 }
