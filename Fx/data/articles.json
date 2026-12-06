@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T20:30:28.545358Z",
-  "attempted_at": "2026-12-06T20:30:28.545358Z",
+  "updated_at": "2026-12-06T20:58:11.212536Z",
+  "attempted_at": "2026-12-06T20:58:11.212536Z",
   "articles": [
     {
       "id": "a4564db9a7b1a70a",
@@ -488,6 +488,20 @@
       "time_basis": "aggregator_listing",
       "analysis_mode": "rule_index",
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
+    {
+      "id": "8c5b28fb2eec8679",
+      "title": "央行將上調金融機構外匯存款準備金率 - TDM",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMS15ODRRV0pDMW95eHdpd1dzb0VUR2ZKWlRGOXNQRnItN3l5RnNoMGd2Z28wLWdkVzloZGs0NGNlU2RJSVlNdWZ1ckJOTFNsNmlZaWJGM0dTZmpJVkNXX1daZ1hQUmFIamV6U1ROeS1WRVM0VURMTzZMV0pfLWs2RXZINUJVb0hF?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-04T08:00:00Z",
+      "topic": "货币政策",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
     },
     {
       "id": "72618544b0b339f8",
@@ -3254,7 +3268,7 @@
     {
       "name": "国际清算银行·央行讲话",
       "ok": true,
-      "count": 13,
+      "count": 14,
       "latest_item_published_at": "2026-12-03T00:00:00Z",
       "error": null
     },
