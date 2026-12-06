@@ -2,10 +2,12 @@
 
 搜索线索未经人工核验。此数据不等于全网舆情覆盖。
 
+- **2026-12-05｜空中云汇** 代币化金融产品结算网络Metal完成种子轮融资，Airwa… [原文](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FWTlYRFN3eUhQcWZaNTJVVlV3MF9RX1dHNXB4bkVYb2JvTHVWbmtGdnRSVU00Zk4wRTZCQzdqeGJGYkFoTU5Yb2RPckhvOHhIZjgxVktPcC1PbmtrdERpYl9ta3BvUQ?oc=5)（unverified）
 - **2026-12-04｜连连国际** 连连数字新增支持PayPal付款服务，持续拓展全球支付服务… [原文](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HY2pIS3VhVkRKaFBXWmM3RUdqeXNPaV9LY3NTczBQNDFBbFM2czJYU1luYTR3dHFxcUNjMXlGOHZ5b3FIX253OC1sc1hfUFJlOGJBMnFEbmpBeG50Zl9uWWxuSQ?oc=5)（unverified）
 - **2026-12-04｜连连国际** 连连数字(02598)12月4日斥资约35.67万港元回购… [原文](https://news.google.com/rss/articles/CBMiYEFVX3lxTE82X2FWQVJTUXVpTEJWZHJDSGY0OHJ6T2xKczVaRFhoR2pNQ0xGR3JXRWMwRGxCR1pGc0tsalFjbURac1preW5OaTFxZ1ZIM2pZUWJsQnZpSmxvVzFITVRGRw?oc=5)（unverified）
 - **2026-12-04｜连连国际** 连连数字新增支持PayPal付款服务，持续拓展全球支付服务… [原文](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNHJ2b1c0NVdLeXRxamlfbUlWbUQ4T3NQOFNZeGV4VV9kdmlNVm5malctOGNCUFlIQVk0VDRSVV8zMThnZ1Vrc1lISUhLWWVnczVORXk3QTZSajFteXVzOU52S0FnVnNSSWdpTzFjWFd5b3k3QVlzbmlZWU1oa1dteU5zZk8xS05u?oc=5)（unverified）
 - **2026-12-04｜空中云汇** AI企业商业化的“算账”难题：空中云汇以灵活计费与智能金融… [原文](https://news.google.com/rss/articles/CBMid0FVX3lxTE5Hamc3NWJZWUt3S21qUk96UHBTZFFWMm04S0pyelItSnpwaW1UVzgzUWgzQm45QXBmZnhuWDQwSjFjQk9YNlRwRzc5OEg1LVhoX0ZHOHpSaGJmeUxzTFEwZlpWaVp6TWs3RGEzVEsybDBMTGdRX1B3?oc=5)（unverified）
+- **2026-12-04｜连连国际** 连连数字新增支持PayPal付款服务，持续拓展全球支付服务… [原文](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zLTdSSnFsTkVfWDFrR3RNM0F5X19qcUVod1c1ZVd0ZXpEcDh0UnZSRExlVEltdHJ6cHNaU0ZxZU56MngxOERxa2VLRXNmdjhhaXp4ZW50ellaT0lC?oc=5)（unverified）
 - **2026-12-03｜空中云汇** Airwallex官宣首任首席AI官 - 新浪网 [原文](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5aa2RDU21DYll2TVJiT3Iya1hxR0J3eWgzWXVyRmNPNUNmdE0tU202MDFMallFVWFMSVVCUUVLTzd5YTA1cFJ0NlQwMA?oc=5)（unverified）
 - **2026-12-03｜空中云汇** Airwallex空中云汇设立首席人工智能官职位 - 移动… [原文](https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5bG5MdVBoOWp1QXc4LWVwcXRibjNwYUExWXhlSUpiWFpHcmVJU2VBakFXUHdCR3NIajZWZklZaG14blNiS2NUSkxrQ09TMFROOTJOcExXLVZuZ183SVlPNXJKbw?oc=5)（unverified）
 - **2026-12-03｜空中云汇** Airwallex空中云汇任命Lance CoTingKe… [原文](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9iVUthTEI2aUdIRkNvNTBsVlhBVVNFRlZIMkhQNUZqQkR6eHowSE85Y3c3eFZVM1I0Z3RwbFhXTnl3U1VLaDBQRk9YYnU?oc=5)（unverified）
@@ -28,6 +30,7 @@
 - **2026-11-30｜连连国际** 连连数字(02598.HK)11月30日耗资15.27万港… [原文](https://news.google.com/rss/articles/CBMiXkFVX3lxTFAyaU5YNlplUXZ0dTlkYUJfUU43QUZjbWk2azFmWW1Nemh1SkhfV3gzWVVNWHhaQWJCMTZpUEg4cTRSdWNsdjNQMkZjc04zV2w0WkFvcllRR1A4aVRrR2c?oc=5)（unverified）
 - **2026-11-30｜连连国际** 连连数字(02598)11月30日斥资15.27万港元回购… [原文](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWbmV3emJ0UTZncHFRWjlwSGdaWXlRZ0lJcFBFY0J6R3pyLXVJTDZzbHhDRGRqaGprc29zWFdRYVliWDdpZ1FQZWNmaldmeDFvMF9ZXzlhZU56VTUzZEE?oc=5)（unverified）
 - **2026-11-30｜连连国际** 连连数字(02598)11月30日斥资15.27万港元回购… [原文](https://news.google.com/rss/articles/CBMiTEFVX3lxTE8yQTJEU2tyNERCUnEwQW9uV2szSUFmOTlCMlVWLXlrRGdVMWZxVzEyZ2UyN2JnQjhZTVkzanlIb0NwaGIzdHFIYjFTcWs?oc=5)（unverified）
+- **2026-11-30｜连连国际** 连连数字LianLian XWorker荣获新快报“年度最… [原文](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1oYU9peXhPN0tuVW0xMmJQeFBRSl8zX0o4SWRsSGloSTk3TEZNMUU3eWVxTDFkUnB6czFHbUdOOE1xS0o5dHNUNDdvSVl5SkdESW5Z?oc=5)（unverified）
 - **2026-11-28｜连连国际** 连连数字(02598)股票股价_股价行情_讨论_资讯_财报… [原文](https://news.google.com/rss/articles/CBMiP0FVX3lxTE5xRGFJZUU3TVFHRklpdGRjRC04dm9iRzNVMWxqQTdJSS1FSUoyVHNTaUhreEFCNTY2MVBiNjBlTQ?oc=5)（unverified）
 - **2026-11-27｜空中云汇** Airwallex空中云汇启动AI Revenue Lab… [原文](https://news.google.com/rss/articles/CBMiY0FVX3lxTE50VmlmMmpRV3NXblN1M0JmRVRILUtXZWxXelZwN0RqR3FaR3prM1NRLW5uRUM5YVlDNV9GeF9LQWstZzNZd3ZCRzBIY2c4b1JKdmg4TUx6YlMzWldNNmFGWE9wVQ?oc=5)（unverified）
 - **2026-11-27｜连连国际** 连连数字发布面向出海企业的AI商务卡LianLian XC… [原文](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBiSWNza0dDS2hfWVFXZEJ2SFNSLTVnYjFrWUxucVNlNVZnelBvNXRmV3kydU04ZDJBQzl0NG1ZMU04ckFkRTUzaXFzdDZ3bC1rakVSNGxUUlB6V1Njb3dKVFdmSQ?oc=5)（unverified）
@@ -119,6 +122,3 @@
 - **2026-11-13｜连连国际** 连连数字：11月13日斥资101.24万港元回购34.25… [原文](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5uVWZrdExsYU50RXZSUExuMllSeFZCQkUyOXJ0djBEaHVtdEhGc0NqaHJVT2dLdjJYR1Q5Z25GOE1aUTVWeWF3eEU5aVZFbFhQclZrel9lUjBMcjVDb1pTYkNMWQ?oc=5)（unverified）
 - **2026-11-13｜连连国际** 连连数字(02598.HK)11月13日耗资101.24万… [原文](https://news.google.com/rss/articles/CBMia0FVX3lxTE1MWEl1WVJ6bkIyTmdaeVQtRWlpZEtIZXE4NG5tbm1vSktaS3BqZUljZEg2VTh1bTdyZkFtRXJUeTZ5Vm5sNlVPNGQ3VklwU1VabGJ5ZTdEZENSTVM3cklFd3VMclNjY0RsZ2Fj?oc=5)（unverified）
 - **2026-11-13｜空中云汇** 打不过就加入？Airwallex 老板造链，在布什么局 -… [原文](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTeGd3YlVYbUdoRjdmNmJRd3h2VWg5UkZsZGpIREdaSE5BLWh5NjFwaDZzQkJuSlJyZHRRU1hucHRGM29KcHB5a3RPLU5VNnRBZDhwUjFxY204LUk?oc=5)（unverified）
-- **2026-11-12｜PingPong** 跨境支付平台推荐，PingPong保障资金高效流转 - 新… [原文](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GbEJad3RxSENZYW40N1dScW9wTmdMcmNnWFk2Zk9BYTRVeWV6Qkd2OFJ3TUFWaUh0aGpvbDdsc1lCdTZLNDlGUm5yVFF5NmhCSDl0QlVNdG1lTU45MHc?oc=5)（unverified）
-- **2026-11-12｜连连国际** 连连数字(02598)11月12日斥资36.14万港元回购… [原文](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5iWGFRY3EwVVVhakVCNGlaRXRSUDVaMGw2UjVFRXBvWWNTVklfZVp5S1JzLXNvWnlCYm4wR0hWMjlXT2h2VklmUG5OLVZwTFlDODV2aGNQZjNyRDdmRnJmNA?oc=5)（unverified）
-- **2026-11-12｜连连国际** 连连数字(02598)11月12日斥资36.14万港元回购… [原文](https://news.google.com/rss/articles/CBMicEFVX3lxTFBHQ1VoaXlOX0N2YndKUmo1S3hwVWxRd0hwd1RKcHdaclNwbHVvRDdpaUdVSGI4alNWOVNWajEwcmdmY0x6ekp5eXZPd0lMYjNPb1FWYUdKbGxxSWpmc25neEFFS0U3dFQ0VHRiVzlyU0Y?oc=5)（unverified）
