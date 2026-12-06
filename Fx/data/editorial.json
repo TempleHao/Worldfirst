@@ -685,6 +685,15 @@
       "watch": "关注日本财务省后续公布的外汇干预实绩、美日正式政策声明及利差变化。若只有口头协调而无实际操作，日元反弹可能不持续。独立报道：https://www.investing.com/news/economy-news/japans-katayama-us-treasurys-bessent-to-hold-online-meeting-on-thursday-source-says-5062989 。",
       "status": "primary_checked",
       "evidence": "https://www.mof.go.jp/english/policy/international_policy/convention/bilateral_meetings_between_finance_ministers/20261203171450.html"
+    },
+    "5b9eb1d5e59a6f6f": {
+      "title_zh": "美国11月非农就业意外减少，美债收益率回落",
+      "dek": "美国劳工统计局12月4日公布，11月非农就业减少6000人，失业率为4.0%，9月和10月新增就业合计下修7.8万人。",
+      "insight": "【F/P1】官方就业报告与路透报道一致；非农与失业率来自不同调查，不能把失业率下降直接视为招聘改善。【O】原报道及路透均描述美债收益率回落，但本文不独立确认盘中价格。【I】就业弱于预期可能压低后续紧缩预期，但若通胀仍有韧性，近期加息预期未必逆转；避险美元需求也可能抵消利差影响。",
+      "business": "美元收款企业应分别测试美元折算收入下降和美国客户订单放缓两种风险；美元浮息融资企业需区分下一次利率重定价日与当前债市波动，不能将国债收益率回落直接当作贷款利率下降。",
+      "watch": "关注12月8日至9日美联储会议及12月10日美国CPI；若通胀仍偏强或就业数据后续上修，美元利率预期可能重新上行。独立报道：https://www.reuters.com/world/us/us-economy-unexpectedly-shed-jobs-november-unemployment-rate-falls-40-2026-12-04/ 。",
+      "status": "primary_checked",
+      "evidence": "https://www.bls.gov/news.release/archives/empsit_12042026.pdf"
     }
   }
 }
