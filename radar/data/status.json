@@ -1,10 +1,10 @@
 {
   "latest_outcome": "ok",
-  "last_attempt_at": "2026-12-06T07:30:28.419713+00:00",
-  "last_success_at": "2026-12-06T07:30:28.419713+00:00",
+  "last_attempt_at": "2026-12-06T20:29:57.578066+00:00",
+  "last_success_at": "2026-12-06T20:29:57.578066+00:00",
   "succeeded_sources": 9,
   "attempted_sources": 9,
-  "new_items": 3,
+  "new_items": 1,
   "sources": {
     "worldfirst": {
       "ok": true,
@@ -24,7 +24,7 @@
     },
     "lianlian": {
       "ok": true,
-      "matched": 12
+      "matched": 10
     },
     "pingpong": {
       "ok": true,
