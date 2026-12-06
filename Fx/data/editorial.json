@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T07:20:47Z",
+  "updated_at": "2026-12-06T18:26:52Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -694,6 +694,15 @@
       "watch": "关注12月8日至9日美联储会议及12月10日美国CPI；若通胀仍偏强或就业数据后续上修，美元利率预期可能重新上行。独立报道：https://www.reuters.com/world/us/us-economy-unexpectedly-shed-jobs-november-unemployment-rate-falls-40-2026-12-04/ 。",
       "status": "primary_checked",
       "evidence": "https://www.bls.gov/news.release/archives/empsit_12042026.pdf"
+    },
+    "9e39bc78d0feabf4": {
+      "title_zh": "中银香港通过mBridge完成离岸人民币兑港元即期交易",
+      "dek": "12月1日，中银香港宣布与中国银行及中银澳门完成货币桥银行间外汇交易及同步交收验证。",
+      "insight": "【F/P2】文汇报与香港中通社报道一致，中银香港官方新闻稿目录亦确认该事件。【I】同步交收使两种货币的交付相互关联，有助于降低一方先付款而另一方未交付的本金风险；若银行间流程进一步普及，可能减少资金在途占用，但不意味着离岸人民币升值或买卖价差必然缩小。",
+      "business": "跨境支付机构可分别比较银行间交收耗时与商户实际到账耗时，并核对换汇点差、预存资金要求及服务覆盖范围；银行间流程改善并不自动改变企业端报价或资金可用时间。",
+      "watch": "关注参与银行扩容、实际交收时长、费用及企业端产品开放条件。两家媒体均援引银行公告，不能视为独立交易审计；官方完整新闻稿尚未取得，不标记官方原文已复核。报道：https://www.wenweipo.com/a/202612/01/AP6b0ec7b0e4b028ec01965e44.html ；https://www.hkcna.hk/cn/content/s6b0ecc77e4b0f1a1d8db0091.html 。",
+      "status": "headline_context",
+      "evidence": "https://bochk.com/m/sc/aboutus/pressrelease.html"
     }
   }
 }
