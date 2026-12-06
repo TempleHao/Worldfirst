@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T15:28:02Z",
+  "updated_at": "2026-12-06T07:20:47Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -676,6 +676,15 @@
       "watch": "关注日本内阁府消费者信心调查、实际工资及日本央行正式政策声明。若居民价格感知上升但实际消费转弱，政策传导可能受限；新闻数量代理指标也不等于实际物价或居民真实经历。本轮未独立复现论文模型。",
       "status": "primary_checked",
       "evidence": "https://www.boj.or.jp/en/research/wps_rev/wps_2026/data/wp26e15.pdf"
+    },
+    "cc9ba1a2689963a6": {
+      "title_zh": "美日财长重申外汇市场协调，日元干预风险受到关注",
+      "dek": "12月3日，日本财务大臣片山皋月与美国财政部长贝森特举行视频会谈，双方重申密切协调并高度关注外汇市场动态。",
+      "insight": "【F/P1】日本财务省确认会谈于日本时间12月3日23时举行，双方延续此前联合干预时的声明立场；路透报道亦确认双方重申协调。【I】若市场提高对实际干预的预期，日元可能出现快速反弹，即USD/JPY下降；但美日利差仍可能抵消口头警示的作用。【U】本次会谈并未宣布新的实际干预，原报道页面发布时间早于会谈时点，可能存在后续更新，不能据此确定盘中行情因果。",
+      "business": "以日元向日本供应商付款、以美元收款的企业，应把日元突然升值导致的美元采购成本增加纳入订单毛利压力测试；日元收入企业则需区分已到账余额和未来应收款，评估两者不同的折算风险。跨周末或议息日的固定报价还应考虑报价有效期与实际结算时差。",
+      "watch": "关注日本财务省后续公布的外汇干预实绩、美日正式政策声明及利差变化。若只有口头协调而无实际操作，日元反弹可能不持续。独立报道：https://www.investing.com/news/economy-news/japans-katayama-us-treasurys-bessent-to-hold-online-meeting-on-thursday-source-says-5062989 。",
+      "status": "primary_checked",
+      "evidence": "https://www.mof.go.jp/english/policy/international_policy/convention/bilateral_meetings_between_finance_ministers/20261203171450.html"
     }
   }
 }
