@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T01:22:40Z",
+  "updated_at": "2026-12-07T08:29:27Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -712,6 +712,15 @@
       "watch": "关注韩国主管部门的登记名单、报送实施细则及支付机构实际开通的业务范围。若银行合作、身份核验或系统接入成本较高，新增业务资格未必立即降低商户费用或到账时间。尚无实际费率、交易量或汇率影响证据。",
       "status": "primary_checked",
       "evidence": "https://english.mofe.go.kr/pc/selectTbPressCenterDtl.do?boardCd=N0001&seq=6550"
+    },
+    "110e2a6593ddd061": {
+      "title_zh": "香港金管局推出七天离岸人民币流动资金投标安排",
+      "dek": "12月7日金管局公布新增短期人民币资金渠道，总额度100亿元人民币，12月23日起原则上每周竞价投标。",
+      "insight": "【F/P1】金管局官方公告确认，符合资格的银行通过债券回购取得七天人民币资金，使用额度不占各银行原有人民币业务资金安排配额。【X】部分转述将额度写成1000亿元人民币，与官方英文公告的100亿元不符，以官方为准。【I】新增备用渠道有望缓解银行短期人民币资金错配，但竞价成本、抵押品和参与资格限制其传导，不能据此判断CNH升贬方向。",
+      "business": "香港跨境支付机构可向合作银行了解年末人民币付款的预存要求、短期融资报价及额度可用性。企业端无法直接参加银行投标；若银行获得资金后仍受授信或合规限制，商户到账速度和换汇点差未必改善。",
+      "watch": "关注12月23日首次投标的实际分配、资金成本和后续使用情况；若年末资金需求增长超过新增供给，短期融资压力仍可能持续。路透标题佐证机制推出：https://www.marketscreener.com/news/hkma-introduces-offshore-yuan-7-day-liquidity-tender-facility-ce7851d3d889f727 。额度冲突来源：https://www.gate.com/news/detail/hong-kong-monetary-authority-launches-100-billion-yuan-7-day-offshore-rmb-26125970 。尚未取得AAstocks全文。",
+      "status": "primary_checked",
+      "evidence": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261207-3/"
     }
   }
 }
