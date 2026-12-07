@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T08:29:27Z",
+  "updated_at": "2026-12-07T11:28:56Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -721,6 +721,14 @@
       "watch": "关注12月23日首次投标的实际分配、资金成本和后续使用情况；若年末资金需求增长超过新增供给，短期融资压力仍可能持续。路透标题佐证机制推出：https://www.marketscreener.com/news/hkma-introduces-offshore-yuan-7-day-liquidity-tender-facility-ce7851d3d889f727 。额度冲突来源：https://www.gate.com/news/detail/hong-kong-monetary-authority-launches-100-billion-yuan-7-day-offshore-rmb-26125970 。尚未取得AAstocks全文。",
       "status": "primary_checked",
       "evidence": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261207-3/"
+    },
+    "05caf186a9f748ea": {
+      "dek": "12月7日政治局会议部署2027年经济工作，强调扩大内需、就业和稳定房地产，延续适度宽松的货币政策。",
+      "insight": "【F/P1】新华社会议通稿确认上述政策方向，未公布具体降息幅度或财政规模；路透同日报道亦确认政策部署。【I】若内需改善带动增长预期及资金流入，人民币可能获得支撑；若货币宽松使中美利差进一步不利于人民币，或进口需求增加带动购汇，影响可能相反。【U】未取得关联汇市简讯全文，不能确认其盘中CNH报价或将汇率变化归因于会议。",
+      "business": "以美元收款、人民币支付供应商的出口企业，可分别测算人民币融资成本变化与美元收入折算变化，避免把国内宽松直接等同于出口利润增加。进口企业可将国内订单恢复带来的新增美元付款需求纳入现金流预算，并区分境内与离岸资金账户。",
+      "watch": "关注中央经济工作会议的具体财政安排、人民银行实际操作及美联储决议。若政策规模低于市场预期，或外需走弱，增长预期改善未必持续。独立报道：https://www.reuters.com/world/chinas-politburo-pledges-proactive-fiscal-policy-2027-2026-12-07/ 。",
+      "status": "primary_checked",
+      "evidence": "https://www.news.cn/politics/leaders/20261207/23bb94c77d7d4d9ab041722328efad32/c.html"
     }
   }
 }
