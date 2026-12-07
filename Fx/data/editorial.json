@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T18:26:52Z",
+  "updated_at": "2026-12-07T01:22:40Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -703,6 +703,15 @@
       "watch": "关注参与银行扩容、实际交收时长、费用及企业端产品开放条件。两家媒体均援引银行公告，不能视为独立交易审计；官方完整新闻稿尚未取得，不标记官方原文已复核。报道：https://www.wenweipo.com/a/202612/01/AP6b0ec7b0e4b028ec01965e44.html ；https://www.hkcna.hk/cn/content/s6b0ecc77e4b0f1a1d8db0091.html 。",
       "status": "headline_context",
       "evidence": "https://bochk.com/m/sc/aboutus/pressrelease.html"
+    },
+    "3f7bb08a594bbe61": {
+      "title_zh": "韩国外汇交易法修正案生效，跨境虚拟资产转移纳入登记与报告体系",
+      "dek": "韩国财政经济部12月3日确认新规生效，同时扩大金融科技企业跨境支付结算业务范围。",
+      "insight": "【F/P1】韩国财政经济部12月3日公告确认，跨境虚拟资产转移服务商须事先登记并向韩国央行报送转移记录；新规同时将电子支付托管、电子账单呈递及支付纳入金融科技外汇服务范围。韩联社同日报道与公告一致（https://en.yna.co.kr/view/AEN20261203001700320）。【I】监管加强可能提高相关渠道的合规成本，而合法支付服务范围扩大可能增加部分细分场景的竞争；两者对韩元净需求的影响尚无证据。",
+      "business": "服务韩国市场的支付企业应区分法币收付与虚拟资产转移业务，核查合作方登记范围、报送责任及资金链路。教育缴费场景新增合规支付渠道，但须能以账单等材料验证用途、最终收款人及金额；不能据此推定普通贸易付款也获得同等放宽。",
+      "watch": "关注韩国主管部门的登记名单、报送实施细则及支付机构实际开通的业务范围。若银行合作、身份核验或系统接入成本较高，新增业务资格未必立即降低商户费用或到账时间。尚无实际费率、交易量或汇率影响证据。",
+      "status": "primary_checked",
+      "evidence": "https://english.mofe.go.kr/pc/selectTbPressCenterDtl.do?boardCd=N0001&seq=6550"
     }
   }
 }
