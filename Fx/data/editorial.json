@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T11:28:56Z",
+  "updated_at": "2026-12-07T19:26:35Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -729,6 +729,14 @@
       "watch": "关注中央经济工作会议的具体财政安排、人民银行实际操作及美联储决议。若政策规模低于市场预期，或外需走弱，增长预期改善未必持续。独立报道：https://www.reuters.com/world/chinas-politburo-pledges-proactive-fiscal-policy-2027-2026-12-07/ 。",
       "status": "primary_checked",
       "evidence": "https://www.news.cn/politics/leaders/20261207/23bb94c77d7d4d9ab041722328efad32/c.html"
+    },
+    "0fb0120e0f51c8fb": {
+      "dek": "美联储官方日历确认12月8日至9日议息并发布经济预测；路透12月7日报道市场普遍预期加息25个基点，决议尚未公布。",
+      "insight": "【F/P1】美联储官方会议日历确认会议及经济预测安排。【O/P2】路透12月7日报道，较弱的就业数据令市场降低对更大幅度加息的预期；25个基点是市场预期而非政策事实。【I】若实际加息符合预期但未来利率路径低于市场定价，美元仍可能承压；反之，持续紧缩信号可能支撑美元。未取得英为财情全文，不确认标题所述盘中高位。",
+      "business": "美元浮息借款企业应区分本次利率调整与下一次合同重定价日期；美元收款、人民币付款企业则应分别评估融资支出与收入折算，避免将美元利率上升直接视为汇兑收益。跨币种远期报价还受两端利率和基差影响。",
+      "watch": "关注12月9日决议、经济预测中的政策利率路径及记者会；若通胀数据改变预期，会议后的市场反应可能逆转。路透独立报道：https://www.reuters.com/world/africa/dollar-stands-tall-traders-turn-fed-2026-12-07/ 。原始聚合报道全文未取得，官方核验仅限会议安排。",
+      "status": "primary_checked",
+      "evidence": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
     }
   }
 }
