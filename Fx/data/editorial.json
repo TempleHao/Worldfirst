@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T19:26:35Z",
+  "updated_at": "2026-12-07T22:20:54Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -737,6 +737,13 @@
       "watch": "关注12月9日决议、经济预测中的政策利率路径及记者会；若通胀数据改变预期，会议后的市场反应可能逆转。路透独立报道：https://www.reuters.com/world/africa/dollar-stands-tall-traders-turn-fed-2026-12-07/ 。原始聚合报道全文未取得，官方核验仅限会议安排。",
       "status": "primary_checked",
       "evidence": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    "b09dc66a14b554bb": {
+      "dek": "12月7日聚合标题称离岸人民币同业拆息多数持稳、隔夜回升；其他媒体对隔夜变化方向的描述存在冲突，暂不确认实际涨跌。",
+      "insight": "【X/P2】金十转述与汇通财经、FX168所列隔夜利率并不一致，尚未取得同日官方定盘序列及原报道全文。【I】隔夜资金紧张若未延伸至跨周期限，可能主要反映短期头寸调配，而非持续性人民币资金短缺。香港金管局新七天投标安排尚未开始，不能将当天拆息变化归因于该工具。",
+      "business": "香港人民币付款业务可区分当天垫资与跨周预存资金需求，向合作银行核对对应期限的实际融资报价及额度。隔夜同业基准变化不等于商户换汇点差或付款费用同步变化。",
+      "watch": "核对财资市场公会同日及前一公布日CNH HIBOR定盘，确认隔夜与一周期限的变化是否一致；若仅隔夜波动，跨周融资成本未必受影响。冲突来源：https://www.gate.com/news/detail/overnight-cnh-hibor-rises-3-basis-points-to-131364-on-december-7-26121668 ；https://www.fx678.com/C/20261207/202612070923092285.html ；https://hk.investing.com/news/forex-news/article-1793382 。未核实具体数值。",
+      "status": "headline_context"
     }
   }
 }
