@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T05:19:51Z",
+  "updated_at": "2026-12-08T08:20:57.472Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -760,6 +760,14 @@
       "business": "出口企业可将已报关未收款、已到账未结汇和美元应付款分开统计，按实际回款周期估算净敞口。兼有进口采购的企业应先核对同币种收付款能否在时间上匹配，避免将出口额增长直接视为可结汇资金增长。",
       "watch": "关注后续银行代客结售汇及跨境收付款统计，检验贸易顺差是否转化为实际外汇供给；若进口付款集中或出口商延迟结汇，人民币未必随出口增长而走强。独立报道：https://news.rthk.hk/rthk/ch/component/k2/1880702-20261208.htm ；https://www.reuters.com/world/chinas-november-exports-grow-302-yy-trade-surplus-hits-116-trillion-2026-12-08/ 。关联简讯标题：https://tw.tradingview.com/news/reuters.com%2C2026%3Anewsml_L6T47I1B4%3A0/ 。",
       "status": "headline_context"
+    },
+    "fff85c1cc4fe04d4": {
+      "dek": "12月7日英为财情报道，美国债市同时面临美联储决议和新债发行考验；官方日程确认本次会议附带经济预测。",
+      "insight": "【F/P1】美联储官方日程确认12月8—9日召开会议，并发布经济预测摘要。【O/P2】英为财情原文与华尔街日报12月7日报道均指出市场关注加息及国债拍卖；政策结果尚未公布。【I】若未来政策路径较预期更紧，短期美元融资基准可能承压上行；若长债需求不足，长期融资成本也可能独立上升。两种传导不能混同，避险买债也可能抵消供给压力。",
+      "business": "使用浮息美元授信垫付货款的企业，可区分贷款重定价日与客户回款日；计划发行长期美元债或续作固定利率贷款的企业，则需单独评估长端基准和信用利差。外汇远期报价还取决于两币种利差及基差，不宜直接用美国十年期国债走势推算。",
+      "watch": "观察12月9日政策声明与经济预测、后续国债拍卖需求及企业银行实际报价。若拍卖需求强劲或政策路径低于预期，长期利率可能回落。官方核验限会议日程；财政部拍卖页面未返回具体明细，未确认发行规模或盘中报价。独立报道：https://www.wsj.com/finance/u-s-10-year-treasury-yield-range-seen-in-tight-range-around-5-6e8cda64",
+      "status": "primary_checked",
+      "evidence": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
     }
   }
 }
