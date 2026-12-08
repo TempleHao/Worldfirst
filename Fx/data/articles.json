@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T01:52:56.311846Z",
-  "attempted_at": "2026-12-08T01:52:56.311846Z",
+  "updated_at": "2026-12-08T01:59:35.853632Z",
+  "attempted_at": "2026-12-08T01:59:35.853632Z",
   "articles": [
+    {
+      "id": "5577700d9774220d",
+      "title": "美元跌了！但台股無力 新台幣再貶向33元 - LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95OTBSZGtjS3FlVmNnbDNhaXJRbzJkQ25QZnd0YmtDdHRwTkVqcUEyN3JzT202WG9XcWVOamV2NTdfS0FOUUNQbmcwZlBZVXgycVlJQ1Zn?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-08T01:50:01Z",
+      "topic": "外汇市场",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
     {
       "id": "7bb577d7436b760e",
       "title": "現貨黃金、美元指數、歐元美元、美元日元、英鎊美元、美元加元、澳元美元、美元瑞郎、紐元美元支撐阻力位作者FX168 - Investing.com 香港 - 股市報價& 財經新聞",
@@ -3026,20 +3040,6 @@
       "time_basis": "aggregator_listing",
       "analysis_mode": "rule_index",
       "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
-    },
-    {
-      "id": "6fd35821440d6dd4",
-      "title": "央行澄清新台幣貶值非台美利差所致 今年對美元貶4.55%、美元指數升5.52% - 蕃新聞",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93OWVaSktXTW9MRWt1dl96TElrdzJFQmJsM1lLY3BLeXJlM2hhVHM3N3JodVN4OWZydlZQNVRzU0Y2dWlJNVN0QjJsRkc3eG1kUFE?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-01T01:57:08Z",
-      "topic": "货币政策",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
     }
   ],
   "sources": [
@@ -3088,20 +3088,20 @@
     {
       "name": "国际清算银行·央行讲话",
       "ok": true,
-      "count": 14,
+      "count": 15,
       "latest_item_published_at": "2026-12-03T00:00:00Z",
       "error": null
     },
     {
       "name": "Google新闻·中文外汇聚合",
       "ok": true,
-      "count": 38,
-      "latest_item_published_at": "2026-12-08T01:13:05Z",
+      "count": 35,
+      "latest_item_published_at": "2026-12-08T01:50:01Z",
       "error": null
     }
   ],
-  "latest_article_published_at": "2026-12-08T01:13:05Z",
-  "new_article_count": 18,
+  "latest_article_published_at": "2026-12-08T01:50:01Z",
+  "new_article_count": 1,
   "analysis_mode": "rule_index",
   "window_hours": 168,
   "ai_brief": null,
