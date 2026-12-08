@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T22:20:54Z",
+  "updated_at": "2026-12-08T01:29:33Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -744,6 +744,15 @@
       "business": "香港人民币付款业务可区分当天垫资与跨周预存资金需求，向合作银行核对对应期限的实际融资报价及额度。隔夜同业基准变化不等于商户换汇点差或付款费用同步变化。",
       "watch": "核对财资市场公会同日及前一公布日CNH HIBOR定盘，确认隔夜与一周期限的变化是否一致；若仅隔夜波动，跨周融资成本未必受影响。冲突来源：https://www.gate.com/news/detail/overnight-cnh-hibor-rises-3-basis-points-to-131364-on-december-7-26121668 ；https://www.fx678.com/C/20261207/202612070923092285.html ；https://hk.investing.com/news/forex-news/article-1793382 。未核实具体数值。",
       "status": "headline_context"
+    },
+    "aa59de7b657a9925": {
+      "title_zh": "瑞郎据报兑美元走弱，市场关注美联储与瑞士央行决议",
+      "dek": "12月7日FXStreet报道瑞郎承压；瑞士央行官方日程确认12月10日公布政策评估，利率结果仍待公布。",
+      "insight": "【F/P1】瑞士央行官方日程列明12月10日当地时间9:30发布政策评估、10:00举行记者会。【O/P2】FXStreet原文（https://www.fxstreet.com/news/swiss-franc-weakens-against-us-dollar-focus-is-on-fed-snb-policy-202612070711）转述野村预计瑞士央行维持利率不变，认为能源推动的通胀未必需要立即紧缩；12月4日英为财情转述瑞银亦预期维持利率。两家机构观点并非正式决议。【I】若瑞士央行更重视能源通胀的持续性，瑞郎可能获得支持，即使当次利率不变。未独立核实盘中汇率或利差定价，不确认报道所述因果。",
+      "business": "瑞郎计价的设备、精密零件采购合同若在两场央行会议之间到期，美元预算可能面临两次不同的重新定价。美元收入与瑞郎付款的企业可分别列出两次事件前后到期的应付款，避免将瑞郎融资成本变化与采购折算损益混为一谈。",
+      "watch": "关注瑞士央行对能源价格向核心通胀传导的判断，以及政策评估后的汇率反应；若全球避险需求突然上升，瑞郎可能在低利率环境下仍然走强。官方核验仅覆盖会议安排，未核验盘中报价或机构原始研报。",
+      "status": "primary_checked",
+      "evidence": "https://www.snb.ch/en/services-events/digital-services/event-schedule"
     }
   }
 }
