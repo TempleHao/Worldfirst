@@ -1,8 +1,24 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T12:26:15.830923Z",
-  "attempted_at": "2026-12-08T12:26:15.830923Z",
+  "updated_at": "2026-12-08T18:24:12.220521Z",
+  "attempted_at": "2026-12-08T18:24:12.220521Z",
   "articles": [
+    {
+      "id": "24bec708b4c7faa3",
+      "title": "加元企稳，油价施压，交易员静待央行利率决议",
+      "url": "https://cn.investing.com/news/forex-news/article-3704875",
+      "source": "英为财情·外汇新闻",
+      "source_url": "https://cn.investing.com/rss/news_1.rss",
+      "published_at": "2026-12-08T14:04:08Z",
+      "topic": "货币政策",
+      "pairs": [
+        "USD/CAD"
+      ],
+      "verification": "single_source",
+      "time_basis": "publisher_rss",
+      "analysis_mode": "rule_index",
+      "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
+    },
     {
       "id": "e034f4846c27b9c5",
       "title": "英镑今日走势：英镑持稳，美元在美联储决议前获支撑",
@@ -37,15 +53,13 @@
     },
     {
       "id": "539aaf041fd2c018",
-      "title": "全球债券齐涨：澳洲联储暂停加息、科技股承压，市场静待美联储决议",
+      "title": "美国国债收益率小幅走高，市场静待国债拍卖与美联储决议",
       "url": "https://cn.investing.com/news/forex-news/article-3704257",
       "source": "英为财情·外汇新闻",
       "source_url": "https://cn.investing.com/rss/news_1.rss",
       "published_at": "2026-12-08T09:54:56Z",
       "topic": "货币政策",
-      "pairs": [
-        "AUD/USD"
-      ],
+      "pairs": [],
       "verification": "single_source",
       "time_basis": "publisher_rss",
       "analysis_mode": "rule_index",
@@ -64,6 +78,20 @@
       "time_basis": "aggregator_listing",
       "analysis_mode": "rule_index",
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
+    {
+      "id": "7c27022cd7ed8696",
+      "title": "美元指數高位震盪，市場屏息等待 FOMC 決議 - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTW1oWGpxczhSbC1RT3RWQk8zQkV0NWVkZjdrdFdTdi00a3JmeV9IaG8wb3ZwV0gyWDZmV3FZMW1IanFjblBKU3JQbXdBVGRoLV8xYndITlpLcUxfZF9jQ1poYVFQWFp3OTNxOV9oTkk2eEw2QUg3c0tHVmJjTVhKelktd2lsSnczbUY0QXF0Zl9kcWIwR0dnRExmREJhaVZMQVZVdmpHRl9YNnZVNnc?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-08T08:39:43Z",
+      "topic": "货币政策",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
     },
     {
       "id": "0fe73019462887f2",
@@ -154,6 +182,20 @@
       "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
     },
     {
+      "id": "2de04329641ea655",
+      "title": "中国汇市：路透测算的人民币中间价料升至6.6635元附近，上日美元指数震荡回落 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBlaXNmV2dJbkVQSjlneWNWeHI4ZUpjQjZCQ1YtODg0NTF5d19KNVZ5TnY0d25HbHF6VUM0a25uWWRUSmp3VGJXY2JWdjVxd3N2a205ckpqbEdjbEFOZjl2bDh5LWZhLUFMbGswdkhuVUpYc0NZdzFR?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-08T04:44:58Z",
+      "topic": "人民币",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及人民币；应区分中间价、在岸与离岸汇率及新闻时点。"
+    },
+    {
       "id": "b0aedd97b46c1505",
       "title": "【即時新聞】美元指數(DXY)連六週上漲突破104，強勁經濟數據推升聯準會緊縮預期 - CMoney",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vYWxWOExqbjFLV1hiWHZuQU5Hanh3MkFINEtDb29uOG5kWnlhNEJwaS1LUFJiajRtNDVyb2JpdlVjZTZmNjBRNzhKSExTclJIU3BwUXEtTkExOW1CeW1uQjRfcWo1RXc?oc=5",
@@ -194,6 +236,20 @@
       ],
       "verification": "single_source",
       "time_basis": "publisher_rss",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
+    {
+      "id": "216d3329f222f920",
+      "title": "《匯市簡訊》中國貿易順差不及預期，美元兌離岸人民幣小幅走高 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iVmlicnFMdUJycHRBSjlqWG9MWUNBRmRkdnFrM1JyVHZ5UDlmNmlpMDktcmJhMWlrdjJobjB4dDh1M0hGRUl0aWZwUjBseDVsczhxbHVPNFREUHFBdGE0ODRTcnNid0VTam1lX2JFN3RXeEJGTjlz?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-08T02:56:04Z",
+      "topic": "外汇市场",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
       "analysis_mode": "rule_index",
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     },
@@ -299,6 +355,22 @@
       "time_basis": "aggregator_listing",
       "analysis_mode": "rule_index",
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
+    {
+      "id": "8498aa5557dbfc75",
+      "title": "《汇市简讯》美元兑离岸人民币下行压力显现，中国出口数据即将出炉 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pdklRMDEzaHhoRHZyNlg5dml0SDRvYXhsRTZjbXlkc3dYM2pOeTBhWXNhaUZGRzhndEEydUdZSW9fbTBnemFXOWJlNUNYNDJ3Q0FaQjF5SkRZWHVvck9PNXhWTVM5UXA3eUlqakhWM1VydU1ibTFV?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-07T23:55:52Z",
+      "topic": "人民币",
+      "pairs": [
+        "USD/CNH"
+      ],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及人民币；应区分中间价、在岸与离岸汇率及新闻时点。"
     },
     {
       "id": "6ebf82e71ce825c8",
@@ -3095,22 +3167,6 @@
       "time_basis": "aggregator_listing",
       "analysis_mode": "rule_index",
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "9e39bc78d0feabf4",
-      "title": "中銀香港透過mBridge完成離岸人民幣兌港元即期交易- 數字經濟 - 香港文匯報",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBscWJjN00yR3RvSVo4YXRnd2xXLTdiMzNVSHBtWEdTSUtOaWFwX2IxV2JtaE1rQVhpbTBtM2NsTGZYSUJrV0JfZUx0VnA1ckhGdUozN1ZwZVl6YjRwai15UnhEenhSRmF5dTJVV1d6YndyNncwMnVB?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-01T13:12:14Z",
-      "topic": "港币机制",
-      "pairs": [
-        "USD/HKD"
-      ],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及港元；需结合金管局官方数据与联系汇率制度审视。"
     }
   ],
   "sources": [
@@ -3139,7 +3195,7 @@
       "name": "英为财情·外汇新闻",
       "ok": true,
       "count": 10,
-      "latest_item_published_at": "2026-12-08T11:20:10Z",
+      "latest_item_published_at": "2026-12-08T14:04:08Z",
       "error": null
     },
     {
@@ -3159,20 +3215,20 @@
     {
       "name": "国际清算银行·央行讲话",
       "ok": true,
-      "count": 13,
+      "count": 11,
       "latest_item_published_at": "2026-12-03T00:00:00Z",
       "error": null
     },
     {
       "name": "Google新闻·中文外汇聚合",
       "ok": true,
-      "count": 46,
+      "count": 51,
       "latest_item_published_at": "2026-12-08T08:54:48Z",
       "error": null
     }
   ],
-  "latest_article_published_at": "2026-12-08T11:20:10Z",
-  "new_article_count": 21,
+  "latest_article_published_at": "2026-12-08T14:04:08Z",
+  "new_article_count": 5,
   "analysis_mode": "rule_index",
   "window_hours": 168,
   "ai_brief": null,
