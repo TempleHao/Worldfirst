@@ -2,6 +2,8 @@
 
 搜索线索未经人工核验。此数据不等于全网舆情覆盖。
 
+- **2026-12-07｜连连国际** 连连数字(02598)12月7日斥资58.35万港元回购2… [原文](https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxdF9kdGhQcG5IY1Y4a0NEOGF6NFh4SUotM3FOT1VSeTczRzlkcTFXWGxrUGV6blR4U1U5THVrQWlYMkp4aHRHY3RMSEpvSGxxZ01ZaUd5NWJmdUlTYUdObw?oc=5)（unverified）
+- **2026-12-07｜连连国际** 连连数字(02598.HK)12月7日耗资58.35万港元… [原文](https://news.google.com/rss/articles/CBMia0FVX3lxTE9GQnhROTMzUE10Mm9GNzRYMWxEdnA1X2dMSFQ3d1dUcVhaSVhzMXZQWHRpZWFHbk5PVG9pSlc4QUlJNU5ESlUweW82ZGs2NXVhTDdOTFZrcEZwdjltZ2RMelllM29rd0FZdGtZ?oc=5)（unverified）
 - **2026-12-05｜空中云汇** 代币化金融产品结算网络Metal完成种子轮融资，Airwa… [原文](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FWTlYRFN3eUhQcWZaNTJVVlV3MF9RX1dHNXB4bkVYb2JvTHVWbmtGdnRSVU00Zk4wRTZCQzdqeGJGYkFoTU5Yb2RPckhvOHhIZjgxVktPcC1PbmtrdERpYl9ta3BvUQ?oc=5)（unverified）
 - **2026-12-04｜连连国际** 连连数字新增支持PayPal付款服务，持续拓展全球支付服务… [原文](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HY2pIS3VhVkRKaFBXWmM3RUdqeXNPaV9LY3NTczBQNDFBbFM2czJYU1luYTR3dHFxcUNjMXlGOHZ5b3FIX253OC1sc1hfUFJlOGJBMnFEbmpBeG50Zl9uWWxuSQ?oc=5)（unverified）
 - **2026-12-04｜连连国际** 连连数字(02598)12月4日斥资约35.67万港元回购… [原文](https://news.google.com/rss/articles/CBMiYEFVX3lxTE82X2FWQVJTUXVpTEJWZHJDSGY0OHJ6T2xKczVaRFhoR2pNQ0xGR3JXRWMwRGxCR1pGc0tsalFjbURac1preW5OaTFxZ1ZIM2pZUWJsQnZpSmxvVzFITVRGRw?oc=5)（unverified）
@@ -23,6 +25,7 @@
 - **2026-12-02｜空中云汇** Airwallex 播客 | 云汇 FM - 知乎 [原文](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHYkdyWU1fNUIxeXh4THVEWnlZYVMxSlROTVlsVWJjM0JULVZJeHlQRXZjU01TZFExR2V3LWtkV1VtdC0wLUlfV1JHd0VkTUdGVEQ2YlpBYWJJMWtFWVIzWlNRWnc1U0ty?oc=5)（unverified）
 - **2026-12-02｜PingPong** 跨境支付平台PingPong接入千问办公 让全球收付业务跑… [原文](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTRFMtaUYyRXFyRjVEbEl4NFRJV29BZHNOc2IyZzgzYlVNZlB2MUMwbFdCT2V6dmhGbk1jNVVhdk5OWGx6WE13cWgwVUszTW1zM0pMUF85Vjk?oc=5)（unverified）
 - **2026-12-02｜空中云汇** Airwallex 播客 | 云汇 FM - 知乎 [原文](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aYUFfNzJKVGhmazN6SlctclltSGlack9tOFVEekQ3Yjc5RDZWQlBTYzU5TmtHSEhEMElINEI1SEhXWGIwMkpKQ0hQSjBjVzQwMXpfNXZ3WUtjVGI1dGJFc2tkVHQtaEFF?oc=5)（unverified）
+- **2026-12-02｜连连国际** 连连数字(2598.HK)推出LianLian XWork… [原文](https://news.google.com/rss/articles/CBMiakFVX3lxTE1pZWVIS1dEZTBBYmVIWTFOU2ZkQmFmeGE1aGxRLTQwVzJCSzdIR2tzZTZ6U3hOSU9DN1AxNGhxWUNfZ2tDTFU4Q01WSXNYT1lLV3psYVRQcWJ0SGgwM1lyV1BNeGo3SVVZWUE?oc=5)（unverified）
 - **2026-12-01｜空中云汇** Airwallex空中云汇启动AI Revenue Lab… [原文](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CTlNWcWg2TzFqNG1MalNmVDZaVXA3UDFHTGpsUlFEZENUbzU2dzFzZ3dvVGYwSGhvZzBJeUMzVE02b1F5VTlMeGdURG9fTEhFQ19pcjJR?oc=5)（unverified）
 - **2026-12-01｜派安盈** Impactus律师事务所，“对于进入美国市场而言，企业结… [原文](https://news.google.com/rss/articles/CBMiU0FVX3lxTE44bGJqZzdEYXlKUFRmbktRd0FwTUdqMjZOQXplMWpEVjNzemI3R1VhZDQxX040eGZURDl3V1N2dTNmWVVwVjVZclFmY3F1Q1U3UE1B?oc=5)（unverified）
 - **2026-12-01｜连连国际** 连连数字(02598)12月1日斥资约25.17万港元回购… [原文](https://news.google.com/rss/articles/CBMitAFBVV95cUxNSXdXMDNtZDE1YW5YakRWaGJ2NW1NRVNzR0FGOWZkenJyTmE3N2FSSGRrd19IVG5qUkJtZXR4Wk56WmFFRk5OV3lKdEEzNktZRmxaRXdqOENNUFgwUVJfeFBqVEJUNnJUcnR4UzA2NDViZmdMWlMyRHNPOE9yLUZ5UGcyN1VfeUNBTFFFdFFzTHJJc1RqRWhTSUdYTW1BbHo3NjJ0bV9rampVWXBPSnB3bzE5SF8?oc=5)（unverified）
@@ -119,6 +122,3 @@
 - **2026-11-13｜XTransfer** XTransfer荣获证券之星第十四届“资本力量”卓越金融… [原文](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rSmgyN0tvZ3hJc09LVkpKWG9jSmZnOWhRN3Z4Z2RfOWNIOHA2d1BlRjhiZ1RrRTNGUzdtaFVWMThZdVg4SDRaOXRQckl4d2ZxeThBUDBhX3R0eWRFOVNUMw?oc=5)（unverified）
 - **2026-11-13｜连连国际** 连连数字(02598)11月13日斥资101.24万港元回… [原文](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1BZlhGcUJjYlhURGxYVHQxeHV4TEUxMzFHQ2lJYzNPX3BnLTY1N1oyaEtXb0QzakM3WVV1ZU9jckNnSXBtS0hydTh1TGM?oc=5)（unverified）
 - **2026-11-13｜连连国际** 连连数字(02598.HK)11月13日耗资101.24万… [原文](https://news.google.com/rss/articles/CBMiakFVX3lxTE5KazlNREhUS3Y3SUlYTEotZmFuOWIzeDE3TzQ1VFBnVEUxekg2TDlYdXBsTFVxZnF3b3RpcFhoSzNnOG5DcExZSkhlSEZHMm1iR284YmJrWEV4WExVRndQZVlhRURZVDhNQ0E?oc=5)（unverified）
-- **2026-11-13｜空中云汇** 从痛批稳定币到入局造 L1：空中云汇张硕不是 “真香”，是… [原文](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1INXFYcDQ3TnRrSzZQb1BQdDBaSTFrUFVWRGdLY0NUZkxRR2JiM2N4VmJ1Nk9OQ3h2azNtanctTkRlS0JTWm8tY2RFUEhuQXV1a0MxU2JoMA?oc=5)（unverified）
-- **2026-11-13｜连连国际** 连连数字：11月13日斥资101.24万港元回购34.25… [原文](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5uVWZrdExsYU50RXZSUExuMllSeFZCQkUyOXJ0djBEaHVtdEhGc0NqaHJVT2dLdjJYR1Q5Z25GOE1aUTVWeWF3eEU5aVZFbFhQclZrel9lUjBMcjVDb1pTYkNMWQ?oc=5)（unverified）
-- **2026-11-13｜连连国际** 连连数字(02598.HK)11月13日耗资101.24万… [原文](https://news.google.com/rss/articles/CBMia0FVX3lxTE1MWEl1WVJ6bkIyTmdaeVQtRWlpZEtIZXE4NG5tbm1vSktaS3BqZUljZEg2VTh1bTdyZkFtRXJUeTZ5Vm5sNlVPNGQ3VklwU1VabGJ5ZTdEZENSTVM3cklFd3VMclNjY0RsZ2Fj?oc=5)（unverified）

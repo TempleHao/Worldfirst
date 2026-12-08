@@ -1,10 +1,10 @@
 {
   "latest_outcome": "ok",
-  "last_attempt_at": "2026-12-07T08:08:04.467787+00:00",
-  "last_success_at": "2026-12-07T08:08:04.467787+00:00",
-  "succeeded_sources": 8,
+  "last_attempt_at": "2026-12-08T01:58:59.997229+00:00",
+  "last_success_at": "2026-12-08T01:58:59.997229+00:00",
+  "succeeded_sources": 9,
   "attempted_sources": 9,
-  "new_items": 0,
+  "new_items": 3,
   "sources": {
     "worldfirst": {
       "ok": true,
@@ -12,11 +12,11 @@
     },
     "airwallex": {
       "ok": true,
-      "matched": 5
+      "matched": 3
     },
     "payoneer": {
-      "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "matched": 0
     },
     "xtransfer": {
       "ok": true,
@@ -24,7 +24,7 @@
     },
     "lianlian": {
       "ok": true,
-      "matched": 10
+      "matched": 12
     },
     "pingpong": {
       "ok": true,
