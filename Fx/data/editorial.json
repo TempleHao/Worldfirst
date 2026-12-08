@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T08:20:57.472Z",
+  "updated_at": "2026-12-08T13:20:26.584Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -768,6 +768,14 @@
       "watch": "观察12月9日政策声明与经济预测、后续国债拍卖需求及企业银行实际报价。若拍卖需求强劲或政策路径低于预期，长期利率可能回落。官方核验限会议日程；财政部拍卖页面未返回具体明细，未确认发行规模或盘中报价。独立报道：https://www.wsj.com/finance/u-s-10-year-treasury-yield-range-seen-in-tight-range-around-5-6e8cda64",
       "status": "primary_checked",
       "evidence": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    "5e8defd0d665bf0f": {
+      "dek": "12月8日澳大利亚央行一致决定维持现金利率目标4.85%，符合路透调查预期；官方仍认为金融条件需要保持限制性。",
+      "insight": "【F/P1】澳洲联储决议指出通胀压力仍广泛存在，劳动力需求继续降温，预计2027年末通胀回到目标区间上沿。【O/P2】路透报道市场将降息预期提前；这并非央行承诺。【I】若就业与住房继续走弱，未来澳元利差支持可能减弱；若燃料及国内成本持续传导，宽松预期可能逆转。未核验原报道所述澳元低位或澳新银行原始研报。",
+      "business": "面向澳大利亚消费者的卖家可把澳元销售折算风险与当地需求风险分开测算：高利率可能压缩可选消费，而未来降息预期可能影响澳元收入折算。以澳元支付本地仓储和广告费用的企业，可按实际到账与付款日期计算净澳元敞口。",
+      "watch": "关注澳洲就业、住房及核心通胀，尤其是成本压力是否随需求降温而减弱；美联储政策变化亦可能改变澳美利差。独立报道：https://www.reuters.com/world/asia-pacific/australias-central-bank-holds-rates-policy-stay-restrictive-2026-12-08/ ；https://www.abc.net.au/news/2026-12-08/reserve-bank-december-interest-rates-on-hold/107474602 。关联英为财情全文未取得，官方核验仅覆盖决议及其表述。",
+      "status": "primary_checked",
+      "evidence": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html"
     }
   }
 }
