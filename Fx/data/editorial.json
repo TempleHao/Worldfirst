@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T01:29:33Z",
+  "updated_at": "2026-12-08T05:19:51Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -753,6 +753,13 @@
       "watch": "关注瑞士央行对能源价格向核心通胀传导的判断，以及政策评估后的汇率反应；若全球避险需求突然上升，瑞郎可能在低利率环境下仍然走强。官方核验仅覆盖会议安排，未核验盘中报价或机构原始研报。",
       "status": "primary_checked",
       "evidence": "https://www.snb.ch/en/services-events/digital-services/event-schedule"
+    },
+    "6ebf82e71ce825c8": {
+      "dek": "12月8日中国11月贸易数据公布后，媒体报道美元计价出口同比增长30.2%、进口增长41.8%，出口略低于预期而进口高于预期。",
+      "insight": "【F/P2】香港电台12月8日10:54报道与路透当日报道一致；尚未取得海关总署原始统计表。【I】出口增长可能增加外币收款，但进口增长也可能增加购汇需求；贸易顺差与实际结汇并不同步，企业留存外币、账期及美元利率均会改变传导。【U】关联路透汇市简讯仅取得标题，不能确认盘中CNH方向或因果；该简讯早于贸易数据公布。",
+      "business": "出口企业可将已报关未收款、已到账未结汇和美元应付款分开统计，按实际回款周期估算净敞口。兼有进口采购的企业应先核对同币种收付款能否在时间上匹配，避免将出口额增长直接视为可结汇资金增长。",
+      "watch": "关注后续银行代客结售汇及跨境收付款统计，检验贸易顺差是否转化为实际外汇供给；若进口付款集中或出口商延迟结汇，人民币未必随出口增长而走强。独立报道：https://news.rthk.hk/rthk/ch/component/k2/1880702-20261208.htm ；https://www.reuters.com/world/chinas-november-exports-grow-302-yy-trade-surplus-hits-116-trillion-2026-12-08/ 。关联简讯标题：https://tw.tradingview.com/news/reuters.com%2C2026%3Anewsml_L6T47I1B4%3A0/ 。",
+      "status": "headline_context"
     }
   }
 }
