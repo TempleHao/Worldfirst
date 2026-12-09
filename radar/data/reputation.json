@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "model_version": "reputation-v1.1",
-  "generated_at": "2026-12-08T18:23:46.313144+00:00",
+  "generated_at": "2026-12-09T11:20:27.721073+00:00",
   "scope": "九家跨境支付公司，收录新闻和有限公开社交线索；不是平台全量覆盖",
   "limitations": [
     "当前仅分析标题和摘要，缺少正文、评论、浏览量和真实互动数据",
@@ -12,23 +12,23 @@
     "没有历史完整覆盖基线，不计算可信的同比/暴增百分比"
   ],
   "overview": {
-    "articles": 211,
-    "events": 135,
+    "articles": 204,
+    "events": 130,
     "sentiment": {
-      "中性": 211
+      "中性": 204
     },
     "crisis": {
-      "一般": 135
+      "一般": 130
     },
     "needs_review": 0,
     "high_risk_verified_events": 0
   },
   "events": [
     {
-      "id": "event-fb4f6f479a2c",
-      "company": "airwallex",
-      "headline": "Visa、Airwallex与NAP合作推动货运代理支付数字化 - 新闻和统计 - IndexBox",
-      "date": "2026-12-08",
+      "id": "event-7b0d155cb920",
+      "company": "worldfirst",
+      "headline": "【券商聚焦】万里汇：中国鞋服出口转向品牌出海与柔性快反-证券之星 - 证券之星",
+      "date": "2026-12-09",
       "risk_level": "一般",
       "risk_score": 0,
       "materiality": 0,
@@ -50,7 +50,36 @@
         "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
       ],
       "items": [
-        "search-ada3c4f1c22e01cb5b"
+        "search-1a0ba39320e0414028"
+      ]
+    },
+    {
+      "id": "event-edd6a27c9160",
+      "company": "lianlian",
+      "headline": "连连数字(02598)12月9日斥资30万港元回购12.5万股_经济时评_财经 - 证券之星",
+      "date": "2026-12-09",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-82a5940c2873f9ac85"
       ]
     },
     {
@@ -81,6 +110,64 @@
       "items": [
         "search-61501a5ba5f04f3937",
         "search-54ab1beead545974f9"
+      ]
+    },
+    {
+      "id": "event-46463cfb7af5",
+      "company": "lianlian",
+      "headline": "连连数字（02598.HK）回购28.10万股 - Moomoo",
+      "date": "2026-12-08",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-b220092fa9f30e4145"
+      ]
+    },
+    {
+      "id": "event-fb4f6f479a2c",
+      "company": "airwallex",
+      "headline": "Visa、Airwallex与NAP合作推动货运代理支付数字化 - 新闻和统计 - IndexBox",
+      "date": "2026-12-08",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-ada3c4f1c22e01cb5b"
       ]
     },
     {
@@ -144,36 +231,6 @@
       ]
     },
     {
-      "id": "event-f27447de5501",
-      "company": "airwallex",
-      "headline": "AI企业商业化的“算账”难题：空中云汇以灵活计费与智能金融运营破局 - 新浪财经",
-      "date": "2026-12-04",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 2,
-      "publisher_count": 2,
-      "official_sources": 0,
-      "mention_count": 2,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-fe7fd5a633d577688a",
-        "search-783139f56f28fb8a79"
-      ]
-    },
-    {
       "id": "event-161021139561",
       "company": "lianlian",
       "headline": "连连数字新增支持PayPal付款服务，持续拓展全球支付服务能力 - Moomoo",
@@ -231,6 +288,95 @@
       ],
       "items": [
         "search-f9122de190e879cfbf"
+      ]
+    },
+    {
+      "id": "event-f27447de5501",
+      "company": "airwallex",
+      "headline": "AI企业商业化的“算账”难题：空中云汇以灵活计费与智能金融运营破局 - 新浪财经",
+      "date": "2026-12-04",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 2,
+      "publisher_count": 2,
+      "official_sources": 0,
+      "mention_count": 2,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-fe7fd5a633d577688a",
+        "search-783139f56f28fb8a79"
+      ]
+    },
+    {
+      "id": "event-73c385fb9176",
+      "company": "lianlian",
+      "headline": "连连数字入选2026千峰奖“产业AI 80强”，LianLian XWorker拓展AI跨境经营应用 - www.icloudnews.net",
+      "date": "2026-12-03",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 2,
+      "publisher_count": 2,
+      "official_sources": 0,
+      "mention_count": 2,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-f6782d877a9466db90",
+        "search-b75418d2a50f1f6610"
+      ]
+    },
+    {
+      "id": "event-07688da9a9ee",
+      "company": "lianlian",
+      "headline": "连连数字科技股份有限公司（02598.HK）回购11.10万股 涉资28.90万港元-证券之星 - 证券之星",
+      "date": "2026-12-03",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-661b2a78db6332c107"
       ]
     },
     {
@@ -319,95 +465,6 @@
       "items": [
         "search-0639e38e18bfaba1a3",
         "search-c53517b145ce44f096"
-      ]
-    },
-    {
-      "id": "event-73c385fb9176",
-      "company": "lianlian",
-      "headline": "连连数字入选2026千峰奖“产业AI 80强”，LianLian XWorker拓展AI跨境经营应用 - www.icloudnews.net",
-      "date": "2026-12-03",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 2,
-      "publisher_count": 2,
-      "official_sources": 0,
-      "mention_count": 2,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-f6782d877a9466db90",
-        "search-b75418d2a50f1f6610"
-      ]
-    },
-    {
-      "id": "event-07688da9a9ee",
-      "company": "lianlian",
-      "headline": "连连数字科技股份有限公司（02598.HK）回购11.10万股 涉资28.90万港元-证券之星 - 证券之星",
-      "date": "2026-12-03",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-661b2a78db6332c107"
-      ]
-    },
-    {
-      "id": "event-57f7545ce442",
-      "company": "airwallex",
-      "headline": "Airwallex 播客 | 云汇 FM - 知乎",
-      "date": "2026-12-02",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 2,
-      "source_platforms_observed": [
-        "zhihu"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "social-index-978fa3f04234f86ec3da",
-        "social-index-51cf00c07ce31ec9f8c0"
       ]
     },
     {
@@ -500,6 +557,36 @@
       ]
     },
     {
+      "id": "event-57f7545ce442",
+      "company": "airwallex",
+      "headline": "Airwallex 播客 | 云汇 FM - 知乎",
+      "date": "2026-12-02",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 2,
+      "source_platforms_observed": [
+        "zhihu"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "social-index-978fa3f04234f86ec3da",
+        "social-index-51cf00c07ce31ec9f8c0"
+      ]
+    },
+    {
       "id": "event-666f3031d896",
       "company": "pingpong",
       "headline": "跨境支付平台PingPong接入千问办公，让全球收付业务跑在Agent上 - 经济观察网",
@@ -530,35 +617,6 @@
       ]
     },
     {
-      "id": "event-9725bf5df3c6",
-      "company": "airwallex",
-      "headline": "Airwallex空中云汇启动AI Revenue Lab城市巡回，以智能全球企业账户赋能AI商业化 - 投资界",
-      "date": "2026-12-01",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-f904f43e0fb135059d"
-      ]
-    },
-    {
       "id": "event-95ed8ae0bf46",
       "company": "lianlian",
       "headline": "连连数字(02598)12月1日斥资约25.17万港元回购9.8万股 - Moomoo",
@@ -586,6 +644,35 @@
       "items": [
         "search-371a8d9b60b4eb1aa3",
         "search-e4445448f2dc63c377"
+      ]
+    },
+    {
+      "id": "event-9725bf5df3c6",
+      "company": "airwallex",
+      "headline": "Airwallex空中云汇启动AI Revenue Lab城市巡回，以智能全球企业账户赋能AI商业化 - 投资界",
+      "date": "2026-12-01",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-f904f43e0fb135059d"
       ]
     },
     {
@@ -708,36 +795,6 @@
       ]
     },
     {
-      "id": "event-f376774c6cd2",
-      "company": "airwallex",
-      "headline": "Airwallex 空中云汇启动AI Revenue Lab城市巡回，以智能全球企业账户赋能AI商业化_行业新闻 - 证券之星",
-      "date": "2026-11-27",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 2,
-      "publisher_count": 2,
-      "official_sources": 0,
-      "mention_count": 2,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-38ef5a85223e40b199",
-        "search-45e470387788e28bad"
-      ]
-    },
-    {
       "id": "event-df3a4c8908b5",
       "company": "lianlian",
       "headline": "连连数字发布面向出海企业的AI商务卡LianLian XCard - 移动支付网",
@@ -797,6 +854,36 @@
       ]
     },
     {
+      "id": "event-f376774c6cd2",
+      "company": "airwallex",
+      "headline": "Airwallex 空中云汇启动AI Revenue Lab城市巡回，以智能全球企业账户赋能AI商业化_行业新闻 - 证券之星",
+      "date": "2026-11-27",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 2,
+      "publisher_count": 2,
+      "official_sources": 0,
+      "mention_count": 2,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-38ef5a85223e40b199",
+        "search-45e470387788e28bad"
+      ]
+    },
+    {
       "id": "event-194cbc86789f",
       "company": "lianlian",
       "headline": "连连数字(02598)11月26日斥资约49.95万港元回购20.4万股 - 凤凰网",
@@ -823,65 +910,6 @@
       ],
       "items": [
         "search-3b5019ef0e7ebd37d6"
-      ]
-    },
-    {
-      "id": "event-7ae6a6506876",
-      "company": "airwallex",
-      "headline": "Airwallex 全新发布了支持一键结账、适配智能体商业的专属电子钱包——Airi，它不只能解决当下的结账摩擦… - 知乎",
-      "date": "2026-11-25",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "zhihu"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "social-index-174f5f04ebbe548fcfd9"
-      ]
-    },
-    {
-      "id": "event-6933c2c39a84",
-      "company": "airwallex",
-      "headline": "Airwallex 播客 | 云汇 FM - 知乎",
-      "date": "2026-11-25",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 2,
-      "source_platforms_observed": [
-        "zhihu"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "social-index-07ae6c448a69c21aea11",
-        "social-index-3176555d541c8a4df37b"
       ]
     },
     {
@@ -1059,10 +1087,10 @@
       ]
     },
     {
-      "id": "event-2616f644869a",
+      "id": "event-7ae6a6506876",
       "company": "airwallex",
-      "headline": "专访空中云汇联合创始人刘月婷：中企出海需要长出哪些核心能力？ - 21财经",
-      "date": "2026-11-24",
+      "headline": "Airwallex 全新发布了支持一键结账、适配智能体商业的专属电子钱包——Airi，它不只能解决当下的结账摩擦… - 知乎",
+      "date": "2026-11-25",
       "risk_level": "一般",
       "risk_score": 0,
       "materiality": 0,
@@ -1071,7 +1099,7 @@
       "official_sources": 0,
       "mention_count": 1,
       "source_platforms_observed": [
-        "news_web"
+        "zhihu"
       ],
       "confirmed_direct_social_platforms": [],
       "confirmed_cross_platform_bonus": 0,
@@ -1084,23 +1112,23 @@
         "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
       ],
       "items": [
-        "search-54944cec7ca55c2a40"
+        "social-index-174f5f04ebbe548fcfd9"
       ]
     },
     {
-      "id": "event-00964cfe398f",
+      "id": "event-6933c2c39a84",
       "company": "airwallex",
-      "headline": "21专访丨空中云汇联合创始人刘月婷：中企出海需要长出哪些核心能力？ - 21财经",
-      "date": "2026-11-24",
+      "headline": "Airwallex 播客 | 云汇 FM - 知乎",
+      "date": "2026-11-25",
       "risk_level": "一般",
       "risk_score": 0,
       "materiality": 0,
       "independent_publishers": 1,
       "publisher_count": 1,
       "official_sources": 0,
-      "mention_count": 1,
+      "mention_count": 2,
       "source_platforms_observed": [
-        "news_web"
+        "zhihu"
       ],
       "confirmed_direct_social_platforms": [],
       "confirmed_cross_platform_bonus": 0,
@@ -1113,7 +1141,8 @@
         "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
       ],
       "items": [
-        "search-2e72400634bb90b615"
+        "social-index-07ae6c448a69c21aea11",
+        "social-index-3176555d541c8a4df37b"
       ]
     },
     {
@@ -1176,6 +1205,64 @@
       ]
     },
     {
+      "id": "event-2616f644869a",
+      "company": "airwallex",
+      "headline": "专访空中云汇联合创始人刘月婷：中企出海需要长出哪些核心能力？ - 21财经",
+      "date": "2026-11-24",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-54944cec7ca55c2a40"
+      ]
+    },
+    {
+      "id": "event-00964cfe398f",
+      "company": "airwallex",
+      "headline": "21专访丨空中云汇联合创始人刘月婷：中企出海需要长出哪些核心能力？ - 21财经",
+      "date": "2026-11-24",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-2e72400634bb90b615"
+      ]
+    },
+    {
       "id": "event-1c0dad51b0b0",
       "company": "payoneer",
       "headline": "Payoneer派安盈将设立PAYO数字信托银行，推美元稳定币PAYO-USD - 移动支付网",
@@ -1231,35 +1318,6 @@
       ],
       "items": [
         "search-867675706a5ad6d502"
-      ]
-    },
-    {
-      "id": "event-7dbb2e9ff542",
-      "company": "airwallex",
-      "headline": "Airwallex 空中云汇入选2026福布斯中国全球化物流行业30&30评选 - 泰山财经",
-      "date": "2026-11-23",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-89ed06b2b50178b22f"
       ]
     },
     {
@@ -1352,17 +1410,17 @@
       ]
     },
     {
-      "id": "event-7968ea84ab28",
+      "id": "event-7dbb2e9ff542",
       "company": "airwallex",
-      "headline": "Airwallex 空中云汇新加坡金融科技节发布《AI 重塑金融科技》白皮书： 以智能全球企业账户推动智能体金融规模化落地 - 36氪出海",
-      "date": "2026-11-20",
+      "headline": "Airwallex 空中云汇入选2026福布斯中国全球化物流行业30&30评选 - 泰山财经",
+      "date": "2026-11-23",
       "risk_level": "一般",
       "risk_score": 0,
       "materiality": 0,
-      "independent_publishers": 3,
-      "publisher_count": 3,
+      "independent_publishers": 1,
+      "publisher_count": 1,
       "official_sources": 0,
-      "mention_count": 3,
+      "mention_count": 1,
       "source_platforms_observed": [
         "news_web"
       ],
@@ -1377,9 +1435,7 @@
         "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
       ],
       "items": [
-        "search-f11caeaf7cc64a680f",
-        "search-8cdd72f12014ab9190",
-        "search-c4c2c14c2d57642be5"
+        "search-89ed06b2b50178b22f"
       ]
     },
     {
@@ -1564,6 +1620,37 @@
       "items": [
         "search-396947c0d53439e36a",
         "search-df59036e4d1781d3cd"
+      ]
+    },
+    {
+      "id": "event-7968ea84ab28",
+      "company": "airwallex",
+      "headline": "Airwallex 空中云汇新加坡金融科技节发布《AI 重塑金融科技》白皮书： 以智能全球企业账户推动智能体金融规模化落地 - 36氪出海",
+      "date": "2026-11-20",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 3,
+      "publisher_count": 3,
+      "official_sources": 0,
+      "mention_count": 3,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-f11caeaf7cc64a680f",
+        "search-8cdd72f12014ab9190",
+        "search-c4c2c14c2d57642be5"
       ]
     },
     {
@@ -1830,35 +1917,6 @@
       ]
     },
     {
-      "id": "event-7b34c4f64cea",
-      "company": "airwallex",
-      "headline": "Airwallex：融资轮次与投资情况 - CryptoRank",
-      "date": "2026-11-18",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-1dfd35a13faf3289e1"
-      ]
-    },
-    {
       "id": "event-d241d655bad0",
       "company": "lianlian",
       "headline": "连连数字荣膺福布斯中国“全球化物流行业服务商”荣誉_滚动新闻_财经 - 证券之星",
@@ -1975,6 +2033,35 @@
       ],
       "items": [
         "search-5b38c74a10b26a52c4"
+      ]
+    },
+    {
+      "id": "event-7b34c4f64cea",
+      "company": "airwallex",
+      "headline": "Airwallex：融资轮次与投资情况 - CryptoRank",
+      "date": "2026-11-18",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-1dfd35a13faf3289e1"
       ]
     },
     {
@@ -2357,35 +2444,6 @@
       ]
     },
     {
-      "id": "event-b6b11af625ed",
-      "company": "airwallex",
-      "headline": "打不过就加入？Airwallex 老板造链，在布什么局 - ForesightNews",
-      "date": "2026-11-13",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-4a5362931d6bafeacf"
-      ]
-    },
-    {
       "id": "event-817a94711c3c",
       "company": "lianlian",
       "headline": "连连数字：11月13日斥资101.24万港元回购34.25万股 - 东方财富",
@@ -2448,6 +2506,35 @@
       ]
     },
     {
+      "id": "event-b6b11af625ed",
+      "company": "airwallex",
+      "headline": "打不过就加入？Airwallex 老板造链，在布什么局 - ForesightNews",
+      "date": "2026-11-13",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-4a5362931d6bafeacf"
+      ]
+    },
+    {
       "id": "event-efe907f7d203",
       "company": "xtransfer",
       "headline": "XTransfer荣获证券之星第十四届“资本力量”卓越金融科技领航奖_公司新闻_财经 - 证券之星",
@@ -2475,35 +2562,6 @@
       "items": [
         "search-07c35962a9cf20c8e2",
         "search-804ad3089f5af6f8f9"
-      ]
-    },
-    {
-      "id": "event-f1608b81d7a5",
-      "company": "airwallex",
-      "headline": "空中云汇Airwallex参与L1网络Alta搭建，深度布局稳定币结算 - 移动支付网",
-      "date": "2026-11-12",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-b9b5216624a8899574"
       ]
     },
     {
@@ -2538,6 +2596,35 @@
         "search-0bcfdbf49a4ff78749",
         "search-f8b934152bd9952e10",
         "search-bdaf859485853a67d7"
+      ]
+    },
+    {
+      "id": "event-f1608b81d7a5",
+      "company": "airwallex",
+      "headline": "空中云汇Airwallex参与L1网络Alta搭建，深度布局稳定币结算 - 移动支付网",
+      "date": "2026-11-12",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-b9b5216624a8899574"
       ]
     },
     {
@@ -2596,6 +2683,36 @@
       ],
       "items": [
         "search-6c57e63165abbc233d"
+      ]
+    },
+    {
+      "id": "event-aeeadcaaecce",
+      "company": "lianlian",
+      "headline": "连连数字(02598)11月11日耗资约33.82万港元回购10.9万股_经济时评_财经 - 证券之星",
+      "date": "2026-11-11",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 2,
+      "publisher_count": 2,
+      "official_sources": 0,
+      "mention_count": 2,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-0f22b699a9a1b86389",
+        "search-e8aafcc9b05ac92b04"
       ]
     },
     {
@@ -2716,65 +2833,6 @@
       ]
     },
     {
-      "id": "event-aeeadcaaecce",
-      "company": "lianlian",
-      "headline": "连连数字(02598)11月11日耗资约33.82万港元回购10.9万股_经济时评_财经 - 证券之星",
-      "date": "2026-11-11",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 2,
-      "publisher_count": 2,
-      "official_sources": 0,
-      "mention_count": 2,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-0f22b699a9a1b86389",
-        "search-e8aafcc9b05ac92b04"
-      ]
-    },
-    {
-      "id": "event-bf3ad5b0830d",
-      "company": "airwallex",
-      "headline": "从唱空稳定币到亲手造链：空中云汇创始人张硕的转向与支付结算层之争 - ChainCatcher",
-      "date": "2026-11-10",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-79db47d396bd77ab0e"
-      ]
-    },
-    {
       "id": "event-11a153423552",
       "company": "lianlian",
       "headline": "连连数字：11月10日斥资17.91万港元回购5.8万股 - 东方财富",
@@ -2835,9 +2893,38 @@
       ]
     },
     {
-      "id": "event-8080c096e477",
+      "id": "event-bf3ad5b0830d",
       "company": "airwallex",
-      "headline": "独立站收款平台：三类方案、五类痛点与Airwallex空中云汇的能力边界 - 新浪网",
+      "headline": "从唱空稳定币到亲手造链：空中云汇创始人张硕的转向与支付结算层之争 - ChainCatcher",
+      "date": "2026-11-10",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-79db47d396bd77ab0e"
+      ]
+    },
+    {
+      "id": "event-60a88de68847",
+      "company": "worldfirst",
+      "headline": "双11不只是买买买，也是把心意“寄回家”的好时机🏠在新加坡赚新币，想转给爸妈、还国内账单、给孩子交学费——以前最怕：汇率看不懂、排队久、到账慢、私下换汇不踏实⚠️——📱万事通亲测超安全跨境汇款App：万里汇WorldFirst​✅️蚂蚁国际旗下，和支付宝同属✅️ - 新浪网",
       "date": "2026-11-09",
       "risk_level": "一般",
       "risk_score": 0,
@@ -2860,7 +2947,7 @@
         "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
       ],
       "items": [
-        "search-a9698acc2e4de63753"
+        "search-8b704246651f1814cc"
       ]
     },
     {
@@ -2890,6 +2977,35 @@
       ],
       "items": [
         "search-2b4e936abe2de45f36"
+      ]
+    },
+    {
+      "id": "event-8080c096e477",
+      "company": "airwallex",
+      "headline": "独立站收款平台：三类方案、五类痛点与Airwallex空中云汇的能力边界 - 新浪网",
+      "date": "2026-11-09",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-a9698acc2e4de63753"
       ]
     },
     {
@@ -2948,35 +3064,6 @@
       ],
       "items": [
         "search-9a16ef2282e3b5382f"
-      ]
-    },
-    {
-      "id": "event-60a88de68847",
-      "company": "worldfirst",
-      "headline": "双11不只是买买买，也是把心意“寄回家”的好时机🏠在新加坡赚新币，想转给爸妈、还国内账单、给孩子交学费——以前最怕：汇率看不懂、排队久、到账慢、私下换汇不踏实⚠️——📱万事通亲测超安全跨境汇款App：万里汇WorldFirst​✅️蚂蚁国际旗下，和支付宝同属✅️ - 新浪网",
-      "date": "2026-11-09",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-8b704246651f1814cc"
       ]
     },
     {
@@ -3343,64 +3430,6 @@
       ]
     },
     {
-      "id": "event-bd47769b897d",
-      "company": "airwallex",
-      "headline": "AI 走进广交会，外贸收款平台Airwallex 空中云汇如何跟上外贸增长新节奏 - 衡阳新闻网",
-      "date": "2026-11-05",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-a5c409873908197057"
-      ]
-    },
-    {
-      "id": "event-4fec35e054ad",
-      "company": "airwallex",
-      "headline": "广交会境外采购商云集，外贸收款平台Airwallex 空中云汇助力商家锁定订单利润 - 知乎专栏",
-      "date": "2026-11-05",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "zhihu"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "social-index-1e5f4f7b37e5e777a77c"
-      ]
-    },
-    {
       "id": "event-e8466bee1706",
       "company": "lianlian",
       "headline": "连连数字(02598)11月5日耗资约106.11万港元回购33.65万股 - Moomoo",
@@ -3486,6 +3515,64 @@
       ],
       "items": [
         "search-f97912c3db199b3f42"
+      ]
+    },
+    {
+      "id": "event-bd47769b897d",
+      "company": "airwallex",
+      "headline": "AI 走进广交会，外贸收款平台Airwallex 空中云汇如何跟上外贸增长新节奏 - 衡阳新闻网",
+      "date": "2026-11-05",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-a5c409873908197057"
+      ]
+    },
+    {
+      "id": "event-4fec35e054ad",
+      "company": "airwallex",
+      "headline": "广交会境外采购商云集，外贸收款平台Airwallex 空中云汇助力商家锁定订单利润 - 知乎专栏",
+      "date": "2026-11-05",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "zhihu"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "social-index-1e5f4f7b37e5e777a77c"
       ]
     },
     {
@@ -3663,35 +3750,6 @@
       ]
     },
     {
-      "id": "event-686eeb1e1373",
-      "company": "airwallex",
-      "headline": "2026亚马逊卖家回款怎么选？从多站点资金管理看Airwallex空中云汇的核心能力_行业新闻 - 证券之星",
-      "date": "2026-11-04",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-900be1ccb4cb8ba680"
-      ]
-    },
-    {
       "id": "event-7ff579d0d228",
       "company": "lianlian",
       "headline": "连连数字(02598.HK)11月4日耗资41.02万港元回购13.45万股 - TradingView",
@@ -3753,40 +3811,10 @@
       ]
     },
     {
-      "id": "event-3bcbce4f6c9e",
-      "company": "lianlian",
-      "headline": "连连数字：11月3日斥资21.44万港元回购6.95万股 - 东方财富",
-      "date": "2026-11-03",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 2,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-a904c3f1ffb3336007",
-        "search-6889606de35bde49cf"
-      ]
-    },
-    {
-      "id": "event-5e15789e888d",
-      "company": "lianlian",
-      "headline": "连连数字（02598.HK）回购69,500股-焦点信息 - 硬派网",
-      "date": "2026-11-03",
+      "id": "event-686eeb1e1373",
+      "company": "airwallex",
+      "headline": "2026亚马逊卖家回款怎么选？从多站点资金管理看Airwallex空中云汇的核心能力_行业新闻 - 证券之星",
+      "date": "2026-11-04",
       "risk_level": "一般",
       "risk_score": 0,
       "materiality": 0,
@@ -3808,182 +3836,7 @@
         "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
       ],
       "items": [
-        "search-f5f5609b452877475b"
-      ]
-    },
-    {
-      "id": "event-1010dcc6973e",
-      "company": "lianlian",
-      "headline": "连连数字：11月2日斥资16.63万港元回购5.3万股 - 东方财富",
-      "date": "2026-11-03",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-2ac7b16cfdd7ca3e2b"
-      ]
-    },
-    {
-      "id": "event-61e4c8be6783",
-      "company": "lianlian",
-      "headline": "连连数字(02598.HK)11月3日耗资21.4万港元回购6.95万股 - TradingView",
-      "date": "2026-11-03",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 2,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-e89fbb24787e97ab8a",
-        "search-8e375baff351430415"
-      ]
-    },
-    {
-      "id": "event-7e58abac82dd",
-      "company": "lianlian",
-      "headline": "连连数字(02598)11月3日斥资21.44万港元回购6.95万股 - 凤凰网",
-      "date": "2026-11-03",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-3943584a6936429766"
-      ]
-    },
-    {
-      "id": "event-2c8077f5b9fa",
-      "company": "lianlian",
-      "headline": "连连数字亮相2026香港金融科技周，联合Cobre共建中拉直连跨境支付走廊 - 中国报业网",
-      "date": "2026-11-03",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-2ccf417ff443d64671"
-      ]
-    },
-    {
-      "id": "event-c0f96b39d809",
-      "company": "pingpong",
-      "headline": "跨境电商收款平台推荐，PingPong与中国外贸同频 - 新讯网",
-      "date": "2026-11-03",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-4c592a500b3e5f0557"
-      ]
-    },
-    {
-      "id": "event-49910232fa13",
-      "company": "xtransfer",
-      "headline": "XTransfer倪一雄：AI时代跨境支付新基建 三层风控+动态适配全球监管 - 新浪财经",
-      "date": "2026-11-03",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-3543033b4c9d5b93c6"
+        "search-900be1ccb4cb8ba680"
       ]
     },
     {

@@ -2,9 +2,12 @@
 
 搜索线索未经人工核验。此数据不等于全网舆情覆盖。
 
+- **2026-12-09｜万里汇** 【券商聚焦】万里汇：中国鞋服出口转向品牌出海与柔性快反-证… [原文](https://news.google.com/rss/articles/CBMiXkFVX3lxTE05QmhOQXMwV2lLS20zUHQ0eVVheHVDMk9INkE2WWx3bFVjcTNBbW5rVHA4Sm5NTTJGUTNhM2pxVHJfdE1xMGZXZW1sU3k1NTRSTFB6cV9BVjV1TDhhV0E?oc=5)（unverified）
+- **2026-12-09｜连连国际** 连连数字(02598)12月9日斥资30万港元回购12.5… [原文](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CU1N5cWtub2hJdmlKSnkxREpOUFB6MWdQZjAxQUJGWnZLaWVsM2ZhX2lEekRXdG5WNy14OUJYV1RZdkVqMmFMVzNzai1kRUhOaGtKWHNCemdFZkRqVVMwZg?oc=5)（unverified）
 - **2026-12-08｜空中云汇** Visa、Airwallex与NAP合作推动货运代理支付数… [原文](https://news.google.com/rss/articles/CBMisAFBVV95cUxNV3JlTGdUYXBXWmdxTWZOa3FqSGs4OE13MVVEVjRfSUZnU095V0txOEphYjctc2owSi1wMDZtMWpoOG50bmZ2VzVwTkVBb0NMR0c4WEFNcXNtQ0FWWEswZG9GMU1uUWZXUkJrNkNnZTRvZ2VySkZScmlQbmFOOFkyRXpZcnFDR3RTWFVlajdPTURoWHJFeU1KNng3a0NPeHplQ09KNDdPd2pLWGVKbUFaZg?oc=5)（unverified）
 - **2026-12-08｜连连国际** 连连数字(02598)12月8日斥资71万港元回购28.1… [原文](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pRVh2Q19MNmNhbVVRc2x6TUliRVAwdW5DTDBST2xUcEk2d0xwc01PMXZMc1dCV0lfbjZ4eDlEMTZiSm41SWI4WTV6X0p4Nm9PTjdQNllyTV9GU0pGVkpLTg?oc=5)（unverified）
 - **2026-12-08｜连连国际** 连连数字(02598.HK)12月8日耗资71万港元回购2… [原文](https://news.google.com/rss/articles/CBMia0FVX3lxTFAtSnk1R1V2aUhpbG4xMDJqbWJoaU9jZ3picnRSYkNJYnpKY3lHTW9JU0U0UmU3dzQtVkdZaVRmT3FtSUg5U0RkUmJRU0x4aWx5LXVrTVlISWRZX1ByeUlyckZocXdId3JvTUt3?oc=5)（unverified）
+- **2026-12-08｜连连国际** 连连数字（02598.HK）回购28.10万股 - Moo… [原文](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTGI2aVBjMlRRSlpZaVhxMVZlcXJqM0VpUjhmd21Zd1Q4X3l5Mmt5cFM2MVlpT3Q4ZV9RYWtVZEI2bndIYVF4eElOLUFZWG44bHFZQVFvSEM0NzRrblVRbGtzWExvVC1McXRUc2hzNmNaeFRBTkw0V01jMEZxYXpsZUNNUXkxYl9iaVF4NW5qUGdtOVJ2dFRxUmtOMTItQ3JfVVFv?oc=5)（unverified）
 - **2026-12-07｜连连国际** 连连数字(02598)12月7日斥资58.35万港元回购2… [原文](https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxdF9kdGhQcG5IY1Y4a0NEOGF6NFh4SUotM3FOT1VSeTczRzlkcTFXWGxrUGV6blR4U1U5THVrQWlYMkp4aHRHY3RMSEpvSGxxZ01ZaUd5NWJmdUlTYUdObw?oc=5)（unverified）
 - **2026-12-07｜连连国际** 连连数字(02598.HK)12月7日耗资58.35万港元… [原文](https://news.google.com/rss/articles/CBMia0FVX3lxTE9GQnhROTMzUE10Mm9GNzRYMWxEdnA1X2dMSFQ3d1dUcVhaSVhzMXZQWHRpZWFHbk5PVG9pSlc4QUlJNU5ESlUweW82ZGs2NXVhTDdOTFZrcEZwdjltZ2RMelllM29rd0FZdGtZ?oc=5)（unverified）
 - **2026-12-07｜连连国际** 连连数字(02598)12月7日斥资58.35万港元回购2… [原文](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9aYldSWHk4WWZBb1YzUF9SMDZfd1ZoVmtwenRxUWR0Vzl1WGlLQTVncmIxVWVsMkFrREQ3QnJ3ZzdLOTJoSFBpRHFKRko?oc=5)（unverified）
@@ -119,6 +122,3 @@
 - **2026-11-16｜连连国际** 连连数字(02598)11月16日斥资51.02万港元回购… [原文](https://news.google.com/rss/articles/CBMicEFVX3lxTE9sQ1ZXTlY3dVRWNzd4MUdSNDIxVVcwT1l6dFZKMzhXbWNyYVVTdVFkVk1XR3E0MU91NkR2eGZXbkNsT0JlQkFEVDRJTlo3Z2lqRGlFN3AwZENqZlhyb1hZc3dTSWQtaktaNGpfbFRBLUE?oc=5)（unverified）
 - **2026-11-16｜连连国际** 连连数字（02598.HK）回购18万股 耗资51.02万… [原文](https://news.google.com/rss/articles/CBMiXkFVX3lxTFAtQkhPMnFTYmZFVFRCdEtuWll6RE5teGxma0Eydlc1Z0xGSXcxdkVvYS1OR2xqX2NCY1ViaVVkSGxhSFk1UTVyMkNfNDZwZENlc1BIUFZCQWg0YmhfbGc?oc=5)（unverified）
 - **2026-11-16｜连连国际** 连连数字（02598.HK）披露11月13日股份购回情况，… [原文](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ZME83d2JRaXhnR3RkNXg1ejR2SUhWbV90NXdJNVFZaW1qTkdKZEptTTI3QUhyQ1RGcUx6ekpDN3hwMWpTQjdMYXVqdVZ6RFZBX3FmRGFaZHJWNUFqcExJblVn?oc=5)（unverified）
-- **2026-11-16｜连连国际** 连连数字：11月16日斥资51.02万港元回购18万股 -… [原文](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlTGxSTDlqcDVmVkFHbGRxWGJyZmRtZ2gzUjBRNl9mTVF5dG04bW55ZzliYWFPTHJTNG96SXJ2Z0J0OEgyVm5wdDZ3NElTdFdmYk0zeDYxVFRpSHpUNXAzbg?oc=5)（unverified）
-- **2026-11-14｜空中云汇** 从痛批稳定币到入局造 L1：空中云汇张硕不是 “真香”，是… [原文](https://news.google.com/rss/articles/CBMiSkFVX3lxTE5MR21MeTFBSXlyS0YwLWU4ZUtlUFdYUjFObTdnRWc4c3JEMXJHTGxFOTVrTm9vVXJTQTlQTjhubWxOMkFxeTc2aG9n?oc=5)（unverified）
-- **2026-11-13｜XTransfer** XTransfer荣获证券之星第十四届“资本力量”卓越金融… [原文](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9naGNXc1VqOGxYR2tnUTd3aGFrc252T1pCWUJsRTd3QkFOYkNOcTNHeWJHdnc5TWVXeGZ1bzZsbUYtOWNXV2M4QzhqZmdLNllxWi1uUkk1anhncHM1NTVkRHdnczY?oc=5)（unverified）
