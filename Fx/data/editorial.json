@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T04:26:42.131Z",
+  "updated_at": "2026-12-09T12:23:50.345Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -792,6 +792,15 @@
       "watch": "关注12月17日英国央行投票分布及后续工资、服务通胀；若就业转弱或紧缩已充分计价，英镑未必上涨。官方核验仅覆盖会议日程，野村研究原件未取得；独立背景：https://www.reuters.com/markets/europe/sterling-mixed-investors-assess-boe-rate-outlook-2026-12-08/ 。",
       "status": "primary_checked",
       "evidence": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+    },
+    "ed6dd6a86e059595": {
+      "title_zh": "花旗：若日元继续走弱，日本或在美元兑日元触及前期高点前干预",
+      "dek": "12月8日英为财情中英文正文均转述花旗对买入日元干预时机的预测，原中文标题的“跌破”容易误导报价方向。",
+      "insight": "【O/P2】花旗预计日本可能在美元兑日元触及前期高点之前买入日元；这不是政府公布的触发线。路透同日采访日本央行前委员白井早由里，她认为单边干预效果可能有限。【I】买入日元通常使USD/JPY下行，但若美日利差继续扩大，初期反弹可能难以维持。",
+      "business": "日本站卖家若以日元收款、美元采购，日元突然升值可改善未兑换回款的美元折算，但已锁定的远期回款不会同步受益；反之，以美元收款、日元支付供应商的企业可能面临采购成本突然上升。应按合同币种和到期日分别测算净敞口。",
+      "watch": "关注日本财务省实际干预披露及美日央行政策差异；若美元整体回落，日元也可能在没有干预时升值。花旗原始研报未取得，未确认实际干预或盘中价格。英文正文：https://in.investing.com/news/stock-market-news/citi-sees-usdjpy-intervention-likely-below-164-level-93CH-5745579",
+      "status": "secondary_checked",
+      "evidence": "https://www.reuters.com/markets/asia/japan-may-intervene-alone-if-yen-sinks-well-beyond-160-ex-bojs-shirai-says-2026-12-08/"
     }
   }
 }
