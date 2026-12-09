@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T12:23:50.345Z",
+  "updated_at": "2026-12-09T15:26:54.986Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -716,9 +716,9 @@
     "110e2a6593ddd061": {
       "title_zh": "香港金管局推出七天离岸人民币流动资金投标安排",
       "dek": "12月7日金管局公布新增短期人民币资金渠道，总额度100亿元人民币，12月23日起原则上每周竞价投标。",
-      "insight": "【F/P1】金管局官方公告确认，符合资格的银行通过债券回购取得七天人民币资金，使用额度不占各银行原有人民币业务资金安排配额。【X】部分转述将额度写成1000亿元人民币，与官方英文公告的100亿元不符，以官方为准。【I】新增备用渠道有望缓解银行短期人民币资金错配，但竞价成本、抵押品和参与资格限制其传导，不能据此判断CNH升贬方向。",
-      "business": "香港跨境支付机构可向合作银行了解年末人民币付款的预存要求、短期融资报价及额度可用性。企业端无法直接参加银行投标；若银行获得资金后仍受授信或合规限制，商户到账速度和换汇点差未必改善。",
-      "watch": "关注12月23日首次投标的实际分配、资金成本和后续使用情况；若年末资金需求增长超过新增供给，短期融资压力仍可能持续。路透标题佐证机制推出：https://www.marketscreener.com/news/hkma-introduces-offshore-yuan-7-day-liquidity-tender-facility-ce7851d3d889f727 。额度冲突来源：https://www.gate.com/news/detail/hong-kong-monetary-authority-launches-100-billion-yuan-7-day-offshore-rmb-26125970 。尚未取得AAstocks全文。",
+      "insight": "【F/P1】金管局官方公告确认，符合资格的银行通过债券回购取得七天人民币资金，使用额度不占各银行原有人民币业务资金安排配额。【X】部分转述将额度写成1000亿元人民币，与官方英文公告的100亿元不符，以官方为准。【I】新增备用渠道有望缓解银行短期人民币资金错配，但竞价成本、抵押品和参与资格限制其传导，不能据此判断CNH升贬方向。【F/P1】官方操作条款进一步明确，最低投标利率为人民银行隔夜逆回购利率加15个基点，最低投标金额1亿元人民币；实际中标利率由竞争决定。",
+      "business": "香港跨境支付机构可向合作银行了解年末人民币付款的预存要求、短期融资报价及额度可用性。企业端无法直接参加银行投标；若银行获得资金后仍受授信或合规限制，商户到账速度和换汇点差未必改善。 对跨年付款，应区分银行取得七天资金的成本与企业跨月授信的实际期限及加价；最低投标利率不是商户融资利率。",
+      "watch": "关注12月23日首次投标的实际分配、资金成本和后续使用情况；若年末资金需求增长超过新增供给，短期融资压力仍可能持续。路透标题佐证机制推出：https://www.marketscreener.com/news/hkma-introduces-offshore-yuan-7-day-liquidity-tender-facility-ce7851d3d889f727 。额度冲突来源：https://www.gate.com/news/detail/hong-kong-monetary-authority-launches-100-billion-yuan-7-day-offshore-rmb-26125970 。尚未取得AAstocks全文。 官方操作条款：https://brdr.hkma.gov.hk/eng/doc-ldg/current/20261202-2-EN ；新华社独立报道：https://www.xinhuanet.com/20261207/e8c9c7d0f61443f2aa2c3fa2fa0b9105/c.html 。",
       "status": "primary_checked",
       "evidence": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261207-3/"
     },
