@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T13:20:26.584Z",
+  "updated_at": "2026-12-09T04:26:42.131Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -784,6 +784,14 @@
       "watch": "关注加拿大央行记者会对后续紧缩的表述，以及同日美联储决议；若加拿大央行指引偏软或美国政策超预期收紧，加元可能承压。关联英为财情全文未取得，未核实其盘中行情及油价因果。独立报道：https://ca.marketscreener.com/news/bank-of-canada-to-raise-interest-rates-on-december-9-and-again-next-year-ce7851d2dd8af523 ；机构观点：https://think.ing.com/downloads/pdf/article/bank-of-canada-to-hike-again-despite-muted-inflation",
       "status": "primary_checked",
       "evidence": "https://www.bankofcanada.ca/2026/12/bank-of-canada-interest-rate-announcement-2026-12-9/"
+    },
+    "744358b21d790d93": {
+      "dek": "野村将英国央行截至2027年4月的加息预测由一次上调至三次；这是机构预测，尚非政策决定。",
+      "insight": "【F/P1】英国央行官方日程确认下次决议为12月17日。【O/P2】12月8日英为财情原文报道，野村因通胀降温不及预期及经济韧性调整政策路径；路透同日亦报道市场对英国紧缩路径已有较高预期。【I】若英国政策比市场预期更紧，英镑可能获得相对利差支撑，但美国政策同步收紧或英国增长转弱均可能抵消这一影响。",
+      "business": "英国站卖家若以英镑收款、美元采购，应把英镑兑美元折算风险与英国本地浮息库存融资成本分开测算；英镑升值带来的折算收益未必足以覆盖融资成本增加。跨季度报价可按不同回款日测算毛利，而非直接套用机构预测。",
+      "watch": "关注12月17日英国央行投票分布及后续工资、服务通胀；若就业转弱或紧缩已充分计价，英镑未必上涨。官方核验仅覆盖会议日程，野村研究原件未取得；独立背景：https://www.reuters.com/markets/europe/sterling-mixed-investors-assess-boe-rate-outlook-2026-12-08/ 。",
+      "status": "primary_checked",
+      "evidence": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
     }
   }
 }
