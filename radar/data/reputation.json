@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "model_version": "reputation-v1.1",
-  "generated_at": "2026-12-09T11:20:27.721073+00:00",
+  "generated_at": "2026-12-10T02:59:58.402531+00:00",
   "scope": "九家跨境支付公司，收录新闻和有限公开社交线索；不是平台全量覆盖",
   "limitations": [
     "当前仅分析标题和摘要，缺少正文、评论、浏览量和真实互动数据",
@@ -12,18 +12,47 @@
     "没有历史完整覆盖基线，不计算可信的同比/暴增百分比"
   ],
   "overview": {
-    "articles": 204,
-    "events": 130,
+    "articles": 201,
+    "events": 129,
     "sentiment": {
-      "中性": 204
+      "中性": 201
     },
     "crisis": {
-      "一般": 130
+      "一般": 129
     },
     "needs_review": 0,
     "high_risk_verified_events": 0
   },
   "events": [
+    {
+      "id": "event-91d962a66721",
+      "company": "xtransfer",
+      "headline": "跨境金融服务再升级！XTransfer湖南产业合作基地落户中非经贸总部大厦 - 华声在线",
+      "date": "2026-12-10",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-d68975535543983ded"
+      ]
+    },
     {
       "id": "event-7b0d155cb920",
       "company": "worldfirst",
@@ -54,17 +83,17 @@
       ]
     },
     {
-      "id": "event-edd6a27c9160",
+      "id": "event-d53fda8ec7fb",
       "company": "lianlian",
-      "headline": "连连数字(02598)12月9日斥资30万港元回购12.5万股_经济时评_财经 - 证券之星",
+      "headline": "连连数字(02598.HK)12月9日耗资30万港元回购12.5万股 - TradingView",
       "date": "2026-12-09",
       "risk_level": "一般",
       "risk_score": 0,
       "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
+      "independent_publishers": 2,
+      "publisher_count": 2,
       "official_sources": 0,
-      "mention_count": 1,
+      "mention_count": 2,
       "source_platforms_observed": [
         "news_web"
       ],
@@ -79,7 +108,8 @@
         "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
       ],
       "items": [
-        "search-82a5940c2873f9ac85"
+        "search-82a5940c2873f9ac85",
+        "search-3299ef73f3a7183b64"
       ]
     },
     {
@@ -139,6 +169,35 @@
       ],
       "items": [
         "search-b220092fa9f30e4145"
+      ]
+    },
+    {
+      "id": "event-0dcd53a4b50a",
+      "company": "lianlian",
+      "headline": "连连数字：12月8日斥资71万港元回购28.1万股 - 东方财富网",
+      "date": "2026-12-08",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-aca32014a58caf0730"
       ]
     },
     {
@@ -1742,6 +1801,64 @@
       ]
     },
     {
+      "id": "event-a496e89fc32c",
+      "company": "xtransfer",
+      "headline": "XTransfer与越南VPBank、SmartPay达成合作 - 移动支付网",
+      "date": "2026-11-19",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-10201919679c443b4e"
+      ]
+    },
+    {
+      "id": "event-aca4876337f9",
+      "company": "xtransfer",
+      "headline": "XTransfer与VPBank、SmartPay在2026年新加坡金融科技节达成合作 - Jiemian.com",
+      "date": "2026-11-19",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-84de457f87a0cc3767"
+      ]
+    },
+    {
       "id": "event-4b8261532604",
       "company": "lianlian",
       "headline": "连连数字(02598)11月19日耗资约49.48万港元回购18.3万股_经济时评_财经 - 证券之星",
@@ -1856,64 +1973,6 @@
       ],
       "items": [
         "search-d51f1aa948732ecded"
-      ]
-    },
-    {
-      "id": "event-a496e89fc32c",
-      "company": "xtransfer",
-      "headline": "XTransfer与越南VPBank、SmartPay达成合作 - 移动支付网",
-      "date": "2026-11-19",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-10201919679c443b4e"
-      ]
-    },
-    {
-      "id": "event-aca4876337f9",
-      "company": "xtransfer",
-      "headline": "XTransfer与VPBank、SmartPay在2026年新加坡金融科技节达成合作 - Jiemian.com",
-      "date": "2026-11-19",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-84de457f87a0cc3767"
       ]
     },
     {
@@ -2444,6 +2503,36 @@
       ]
     },
     {
+      "id": "event-efe907f7d203",
+      "company": "xtransfer",
+      "headline": "XTransfer荣获证券之星第十四届“资本力量”卓越金融科技领航奖_公司新闻_财经 - 证券之星",
+      "date": "2026-11-13",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 2,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-07c35962a9cf20c8e2",
+        "search-804ad3089f5af6f8f9"
+      ]
+    },
+    {
       "id": "event-817a94711c3c",
       "company": "lianlian",
       "headline": "连连数字：11月13日斥资101.24万港元回购34.25万股 - 东方财富",
@@ -2532,36 +2621,6 @@
       ],
       "items": [
         "search-4a5362931d6bafeacf"
-      ]
-    },
-    {
-      "id": "event-efe907f7d203",
-      "company": "xtransfer",
-      "headline": "XTransfer荣获证券之星第十四届“资本力量”卓越金融科技领航奖_公司新闻_财经 - 证券之星",
-      "date": "2026-11-13",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 2,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-07c35962a9cf20c8e2",
-        "search-804ad3089f5af6f8f9"
       ]
     },
     {
@@ -3747,96 +3806,6 @@
       ],
       "items": [
         "search-23cb3ae04726ae2d34"
-      ]
-    },
-    {
-      "id": "event-7ff579d0d228",
-      "company": "lianlian",
-      "headline": "连连数字(02598.HK)11月4日耗资41.02万港元回购13.45万股 - TradingView",
-      "date": "2026-11-04",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 3,
-      "publisher_count": 3,
-      "official_sources": 0,
-      "mention_count": 4,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-34a1fed01ae89fdbf1",
-        "search-c73aa820aba85343e6",
-        "search-c99a3aead7ccd46025",
-        "search-cca00c5bb2a2f54d83"
-      ]
-    },
-    {
-      "id": "event-f213d428be3e",
-      "company": "lianlian",
-      "headline": "连连数字：11月4日斥资41.02万港元回购13.45万股 - 东方财富",
-      "date": "2026-11-04",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-f67c758a87ade08a59"
-      ]
-    },
-    {
-      "id": "event-686eeb1e1373",
-      "company": "airwallex",
-      "headline": "2026亚马逊卖家回款怎么选？从多站点资金管理看Airwallex空中云汇的核心能力_行业新闻 - 证券之星",
-      "date": "2026-11-04",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-900be1ccb4cb8ba680"
       ]
     },
     {

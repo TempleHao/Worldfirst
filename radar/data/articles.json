@@ -19,6 +19,37 @@
   },
   "items": [
     {
+      "id": "search-d68975535543983ded",
+      "company": "xtransfer",
+      "date": "2026-12-10",
+      "title": "跨境金融服务再升级！XTransfer湖南产业合作基地落户中非经贸总部大厦 - 华声在线",
+      "summary": "跨境金融服务再升级！XTransfer湖南产业合作基地落户…",
+      "category": "品牌合作",
+      "priority": "normal",
+      "source": "华声在线",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Jb1hUa1BqN0JhZ2RzemZsT2s3emxSR3ZacXMzNlZzdlR3Yi10LWg1RkF4ZF9iTFRleHFrU2F6V0k2VDhmcTdkTlByQ3BvUU0xRWFiUkViRm1COXc4YVhOOWJBdw?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-91d962a66721",
+        "distinct_publishers": 1,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
       "id": "search-1a0ba39320e0414028",
       "company": "worldfirst",
       "date": "2026-12-09",
@@ -75,8 +106,39 @@
       "crisis": {
         "level": "一般",
         "score": 0,
-        "event_id": "event-edd6a27c9160",
-        "distinct_publishers": 1,
+        "event_id": "event-d53fda8ec7fb",
+        "distinct_publishers": 2,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
+      "id": "search-3299ef73f3a7183b64",
+      "company": "lianlian",
+      "date": "2026-12-09",
+      "title": "连连数字(02598.HK)12月9日耗资30万港元回购12.5万股 - TradingView",
+      "summary": "连连数字(02598.HK)12月9日耗资30万港元回购1…",
+      "category": "市场动态",
+      "priority": "normal",
+      "source": "TradingView",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9MQnBmUmZhOXlncUhocmdBZFIxd0xxN3lMR0ZWbkxlaUViVFlqcmVtLVJnbElxZ2ZBdWV5QnJnVFVTR1R2NTJkOHBjV1BVRmlXc3JxQVFzcnhBOEQwcjVwV2RHRjFIUjVVT2tj?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-d53fda8ec7fb",
+        "distinct_publishers": 2,
         "rationale": "未见标题级负面风险线索"
       }
     },
@@ -200,6 +262,37 @@
         "level": "一般",
         "score": 0,
         "event_id": "event-46463cfb7af5",
+        "distinct_publishers": 1,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
+      "id": "search-aca32014a58caf0730",
+      "company": "lianlian",
+      "date": "2026-12-08",
+      "title": "连连数字：12月8日斥资71万港元回购28.1万股 - 东方财富网",
+      "summary": "连连数字：12月8日斥资71万港元回购28.1万股 - 东…",
+      "category": "市场动态",
+      "priority": "normal",
+      "source": "东方财富网",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtT0NHOFJkN1BDRzNRelNQNDNub0tVUkZSSFR4NUNWUWktWG9vUG1WcnFmM1p0MXBxU2JuR0preW1UYktrX1VWam5lZlpNUjVEd0ZxNzM1SS1ZbnptaXgxYzRvSFF1Zw?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-0dcd53a4b50a",
         "distinct_publishers": 1,
         "rationale": "未见标题级负面风险线索"
       }
@@ -6178,193 +6271,6 @@
       }
     },
     {
-      "id": "search-900be1ccb4cb8ba680",
-      "company": "airwallex",
-      "date": "2026-11-04",
-      "title": "2026亚马逊卖家回款怎么选？从多站点资金管理看Airwallex空中云汇的核心能力_行业新闻 - 证券之星",
-      "summary": "2026亚马逊卖家回款怎么选？从多站点资金管理看Airwa…",
-      "category": "AI与产品",
-      "priority": "normal",
-      "source": "证券之星",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TeFYwbk5QZXk0dDAyOUpsalhaam5DVV90VEM1N044R1c5cllXSmc4dmJhUEVZcFQ5TTNUb3phM0QxUGdVbW8zdDdxaWppOEdVd0ctZ2pxNVNReDVjT2tfSExTWno?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题含疑问或未经证实表述",
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-686eeb1e1373",
-        "distinct_publishers": 1,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-34a1fed01ae89fdbf1",
-      "company": "lianlian",
-      "date": "2026-11-04",
-      "title": "连连数字(02598)11月4日耗资约41.02万港元回购13.45万股_经济时评_财经 - 证券之星",
-      "summary": "连连数字(02598)11月4日耗资约41.02万港元回购…",
-      "category": "市场动态",
-      "priority": "normal",
-      "source": "证券之星",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWWWZVUnU2UWlmZDFmS1FXMnRhc3NvUHRFTERKTGg4MlQ5Rm5FR2pJNGV6LXhGRjVhUm9Xbmh2RlBIYVQ1UHNVTzYtbEFOeGJfZV96SWIyMkF3QWlSSGxBQg?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-7ff579d0d228",
-        "distinct_publishers": 3,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-c73aa820aba85343e6",
-      "company": "lianlian",
-      "date": "2026-11-04",
-      "title": "连连数字(02598.HK)11月4日耗资41.02万港元回购13.45万股 - TradingView",
-      "summary": "连连数字(02598.HK)11月4日耗资41.02万港元…",
-      "category": "市场动态",
-      "priority": "normal",
-      "source": "TradingView",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16OWVIMjZqNGNKVGlSMHJ1NUF2MjBiaEcxSTAxSzJyaE4tZ3ktcmxuN3pmdGk5V2JKSkl4cjhjYlJJWExOZ2dJNlVnWklNZEtSUUFMRXZTUmdxUThnM3RIT2FJWHBoQmd6NmZv?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-7ff579d0d228",
-        "distinct_publishers": 3,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-f67c758a87ade08a59",
-      "company": "lianlian",
-      "date": "2026-11-04",
-      "title": "连连数字：11月4日斥资41.02万港元回购13.45万股 - 东方财富",
-      "summary": "连连数字：11月4日斥资41.02万港元回购13.45万股…",
-      "category": "市场动态",
-      "priority": "normal",
-      "source": "东方财富",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVbTRzUG1nUUF3elZ2OGZZSXRFVWtiNkxVMlE3aWsxdC1BNG9sQUdtYm1CUmRKdGdWMjNzdllBeWFZUnN0bGZkbFBQZWtIdF9GYnNzN0hyS2MzbmViMkQ4Sg?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-f213d428be3e",
-        "distinct_publishers": 1,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-c99a3aead7ccd46025",
-      "company": "lianlian",
-      "date": "2026-11-04",
-      "title": "连连数字(02598)11月4日耗资约41.02万港元回购13.45万股 - 凤凰网",
-      "summary": "连连数字(02598)11月4日耗资约41.02万港元回购…",
-      "category": "市场动态",
-      "priority": "normal",
-      "source": "凤凰网",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB3WjVJZ1hNZFpiSkVCaDVLRF8wd1c3bmVhcUJ2allZRDZKbmRlMHFxVXZuZ3NSVkppMnN3RXQxV0hYUm1rNUZDblZRcVU?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-7ff579d0d228",
-        "distinct_publishers": 3,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-cca00c5bb2a2f54d83",
-      "company": "lianlian",
-      "date": "2026-11-04",
-      "title": "连连数字(02598.HK)11月4日耗资41.02万港元回购13.45万股 - TradingView",
-      "summary": "连连数字(02598.HK)11月4日耗资41.02万港元…",
-      "category": "市场动态",
-      "priority": "normal",
-      "source": "TradingView",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qTXFQYmFxRkY4R29EN25yMHYydGNUdGVudGlXNDhtcWlEcno1MnExWElsMjJiNkpseXBPdzgzY2l6Y1hRV3A0aUZrZFg0RTdwakljVmRLMVJSWDZaSndadEFvcXptQzQ2Y1E?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-7ff579d0d228",
-        "distinct_publishers": 3,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
       "id": "social-curated-douyin-xtransfer-20261017",
       "company": "xtransfer",
       "date": "2026-10-17",
@@ -6404,6 +6310,6 @@
       }
     }
   ],
-  "updated_at": "2026-12-09T11:20:23.336076+00:00",
+  "updated_at": "2026-12-10T02:59:54.684623+00:00",
   "coverage_notice": "已核实的历史样本与实验性公开搜索RSS线索；不包含全量社媒数据"
 }
