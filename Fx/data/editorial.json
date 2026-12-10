@@ -819,6 +819,24 @@
       "watch": "关注后续经济预测修订与通胀实际表现；主席说明自己未提交利率点位，因此中位数不代表主席个人预测。",
       "status": "primary_checked",
       "evidence": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf"
+    },
+    "df81bc651682ca25": {
+      "title_zh": "亚洲货币整体平稳，纽元因新西兰联储加息走强",
+      "dek": "12月9日新西兰联储加息25个基点至3%；原报道实际发布于美联储决议之前，RSS标题与原文不一致。",
+      "insight": "【F/P1】新西兰联储公告与路透报道确认加息，并指出后续收紧取决于中期通胀。能源成本及纽元此前贬值可能加大进口通胀；【I】若美国利率预期同步上升，纽元利差优势未必扩大。未核实盘中汇率。",
+      "business": "新西兰站卖家可分别测算纽元回款折算、当地仓储运输成本与纽元浮息融资；当地需求偏弱时，提高售价转嫁成本可能影响销量。",
+      "watch": "关注燃料成本、当地消费与下一次政策决议；若需求持续疲弱，进一步加息的必要性可能下降。原文报道的盘中走势未独立核实，不以日度参考价证明因果。",
+      "status": "primary_checked",
+      "evidence": "https://www.rbnz.govt.nz/news-and-events/news/2026/12/ocr-increased-by-25-basis-points-to-3-percent"
+    },
+    "3d3d5c8dc9e3c2c2": {
+      "title_zh": "欧元区债券收益率徘徊近四个月低位，市场静待美联储利率决议",
+      "dek": "【X】原文为12月9日决议前的欧洲债市报道，与RSS所称美联储已暗示继续加息不符。",
+      "insight": "【O/I】原报道将欧洲债市表现与避险需求及政策预期联系起来；这些归因尚未独立核实。若欧美预期利率路径分化，欧元兑美元远期报价可能调整。",
+      "business": "欧元销售、美元采购的企业可将欧元收入与美元应付款按到期日配对，区分即期汇率风险与远期报价中的利差因素。",
+      "watch": "原文发布时间早于美联储决议，不可当作会后市场反应；债券收益率及其归因尚未独立核验。",
+      "status": "headline_context",
+      "evidence": "https://cn.investing.com/news/forex-news/article-3706286"
     }
   }
 }
