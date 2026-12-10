@@ -577,6 +577,37 @@
       }
     },
     {
+      "id": "search-edcf48040e1bb14745",
+      "company": "airwallex",
+      "date": "2026-12-04",
+      "title": "AI企业商业化的“算账”难题：空中云汇以灵活计费与智能金融运营破局 - 新浪财经",
+      "summary": "AI企业商业化的“算账”难题：空中云汇以灵活计费与智能金融…",
+      "category": "AI与产品",
+      "priority": "normal",
+      "source": "新浪财经",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQX1YwT1Fod2lZa1Nsb0cyc3NJM2hrckhHY2lMeThJMnI1c01MYkRSZ3l1U0ROakRQS05rQ3QwcVRtWFdNdUk2eXNyMWU5LV8yMjlrMk9sdFRtVWxwVExQbUVZY1B3YjFGci1rWERVVXhQQng1T3lRN0VKODBQZE4tUE5fenVnOWtqSHI2SXF5b2dRWlNYS0FhRkxrV19xbFVVYlFOWHdzVmpkR28tdU1tSGxlWERlMk9kTXE1OWJpS203OGJORzgxck03bE1GcjNsTm9ZZjNn?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-f27447de5501",
+        "distinct_publishers": 2,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
       "id": "search-618f9ea58f211803ed",
       "company": "airwallex",
       "date": "2026-12-03",
@@ -6310,6 +6341,6 @@
       }
     }
   ],
-  "updated_at": "2026-12-10T02:59:54.684623+00:00",
+  "updated_at": "2026-12-10T22:41:21.326516+00:00",
   "coverage_notice": "已核实的历史样本与实验性公开搜索RSS线索；不包含全量社媒数据"
 }
