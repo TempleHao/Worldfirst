@@ -801,6 +801,24 @@
       "watch": "关注日本财务省实际干预披露及美日央行政策差异；若美元整体回落，日元也可能在没有干预时升值。花旗原始研报未取得，未确认实际干预或盘中价格。英文正文：https://in.investing.com/news/stock-market-news/citi-sees-usdjpy-intervention-likely-below-164-level-93CH-5745579",
       "status": "secondary_checked",
       "evidence": "https://www.reuters.com/markets/asia/japan-may-intervene-alone-if-yen-sinks-well-beyond-160-ex-bojs-shirai-says-2026-12-08/"
+    },
+    "8855bc9babf29b29": {
+      "title_zh": "美联储一致通过加息25个基点，联邦基金利率目标区间升至4.00%–4.25%",
+      "dek": "美国时间12月9日，美联储以12票赞成通过加息，强调通胀仍偏高，并继续维持充足银行准备金。",
+      "insight": "【F/P1】官方声明及路透报道一致确认加息。12月4日美国合众银行经济周报已列出市场预期上限4.25%，故不能把加息本身视为完全意外。【I】未来政策路径若高于此前定价，美元短端资金成本可能上升；若市场已充分计价或增长预期下修，美元未必持续走强。",
+      "business": "美元浮息借款企业应区分基准重定价日与合同加点；持有美元回款同时承担美元广告、采购支出的企业，可按净美元现金流衡量敞口。固定利率存量债务不会因本次决议自动重定价。",
+      "watch": "关注下一次通胀数据、实际贷款重定价及银行远期报价。12月9日ECB日度参考值早于美联储19:00 UTC决议，不能证明决议后的汇率反应；未核实盘中报价。",
+      "status": "primary_checked",
+      "evidence": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    "0d24312979791744": {
+      "title_zh": "美联储公布12月经济预测，2027年底政策利率预测中位数为4.6%",
+      "dek": "美联储主席在12月9日官方记者会开场陈述中确认，参与者对2027年底适当政策利率的预测中位数为4.6%。",
+      "insight": "【F/P1】官方记者会初步文字稿与美联社报道一致；预测中位数是参与者各自判断的汇总，并非委员会承诺。经济预测发布页本轮未能打开，核验限主席官方陈述。【I】若未来通胀持续偏高，融资期限较长的美元资金报价可能反映更高利率预期；若通胀降温，路径可能下修。",
+      "business": "制定2027年美元资金预算时，可将较高利率情景与现有基准情景并列，区分短期周转贷款、固定利率债务及外汇远期成本，避免把预测中位数直接当企业贷款利率。",
+      "watch": "关注后续经济预测修订与通胀实际表现；主席说明自己未提交利率点位，因此中位数不代表主席个人预测。",
+      "status": "primary_checked",
+      "evidence": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf"
     }
   }
 }
