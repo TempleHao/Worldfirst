@@ -1,8 +1,146 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T23:24:04.213503Z",
-  "attempted_at": "2026-12-09T23:24:04.213503Z",
+  "updated_at": "2026-12-10T03:00:29.927611Z",
+  "attempted_at": "2026-12-10T03:00:29.927611Z",
   "articles": [
+    {
+      "id": "4dcbd431dfd3b493",
+      "title": "美國消費者物價指數（CPI）通膨數據公布前，美元指數持穩 - www.tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVUZiV3VtMXFjQ2VpNXd2MFM2QlA4ZUlXMEk1MXhLUlVuVkdGb0xla1VXZ01GTWFwY3pHSjhJMGZpQU1TLXByZzQ4Ui1NX0NJaEVDTHdzVVd3TzNzTW5qdTg4eFpCOGZYcFJDeFJLeWRTQ1dwenlZZmZwTGp3ZVdHXzRURkQwOXdOZVI5ellMb2xVWDJ5amNySW1WQlZDOGF3YWxUd2dIVXdCWU5BZUNyX1VuZUthRXJ4V2xDWC1tSkFOQTVveEc3dTh4NjNWN1k?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-10T02:16:05Z",
+      "topic": "通胀与就业",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及经济指标；需先核对统计口径、实际值、预期值及前值。"
+    },
+    {
+      "id": "ad7c7aec79096593",
+      "title": "美元指數在CPI通脹數據公布前持穩 - FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaXNhUnBHd2JiVjdvLU9IWVd5RU9FaERHT3kwSkUtbzlNNVJ4QTl1RWFmWWRCSlF4RUVwd2p6UHdTX1RyMVkxLTdJbEpTTmVXRUs4UWh4Y3c2SEp0YzdsaFlyRGN0M0xPNVUwaDFDa0NxbXZZdkdrb1d5SHF1WDVPd05EX2VuSlVKTThNWGk0NS1oN1RLaGV0ejhxdldVUW0xMjRhY3Z5MA?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-10T02:10:08Z",
+      "topic": "通胀与就业",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及经济指标；需先核对统计口径、实际值、预期值及前值。"
+    },
+    {
+      "id": "6889e4be47e482ea",
+      "title": "大陸匯市：美元指數連兩跌，CNY和CNH早盤齊追高，逼近6.67關口 - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZFVPU2JEdmJMcHhXam9QQnBBODNDbXZqaEh1TGJzbzI5ZTR2T29yZDY4SlZVZmtTanZIbUFHZGJqVlRoUjZ6RFpwdHIwUmllU3JQVUJqNzBpYTFRbFBhUGdQX19KLTZaWjkzVnYtLWxkcmlWbHpUN2twZEJrdjFYa205Vkppc1Ix?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-10T02:10:00Z",
+      "topic": "外汇市场",
+      "pairs": [
+        "USD/CNH",
+        "USD/CNY"
+      ],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
+    {
+      "id": "e2c513c99d03c683",
+      "title": "現貨黃金、美元指數、歐元美元、美元日元、英鎊美元、美元加元、澳元美元、美元瑞郎、紐元美元支撐阻力位作者FX168 - Investing.com 香港 - 股市報價& 財經新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6dTROYTBaTXdiMllhRTVXc3QyZExva2pOcTAtSkZ6dm1iUWh5aUlnUUdsNzJjQTdaZzJyVmdhM252SHV3X0xOaFRvbEtoOE1vOUtlS0JLLXlsVkNQMTFHbWpXazl2N0k?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-10T02:03:12Z",
+      "topic": "外汇市场",
+      "pairs": [
+        "USD/JPY",
+        "AUD/USD",
+        "USD/CAD",
+        "USD/CHF"
+      ],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
+    {
+      "id": "1d8883833171c7bd",
+      "title": "中國匯市：人民幣兌美元中間價創近一周高點，隔夜FED加息後美元指數衝高回落 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE54VElGdHZNZW1HRkVuYzZCeEFKUFpWcFBzTnpPejFUY0YyZXJiYUZKTy1yVmlZV21td3RxbXNMblBOSHQ5c0NaSS1CMV9GMzZ5SnVrNlFubGU5ZVNnTXU0Q3NmaExja2t0ZVJxSmhySHJUdXJVTEhz?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-10T01:26:54Z",
+      "topic": "货币政策",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
+    },
+    {
+      "id": "c9f280e277d5058e",
+      "title": "Aurra Markets：【澳元兑美元走势预测】澳洲联储维持利率不变，空头看向 0.6480",
+      "url": "https://cn.investing.com/analysis/article-200502898",
+      "source": "英为财情·外汇分析",
+      "source_url": "https://cn.investing.com/rss/forex.rss",
+      "published_at": "2026-12-10T01:13:00Z",
+      "topic": "货币政策",
+      "pairs": [
+        "AUD/USD"
+      ],
+      "verification": "single_source",
+      "time_basis": "publisher_rss",
+      "analysis_mode": "rule_index",
+      "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
+    },
+    {
+      "id": "bc61afdd478114ae",
+      "title": "日元匯率一度跌至161.68 受美國加息影響 - 共同網",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9uWFN3aHhaNXgxV3NXaF9NR2ZiWVBNMGY5ekJiS0h6TlN3Zk8zTndYa3VDenFLX0c3MHoxd0lmaHcyRVRFX3VtbnVmRkdfM290dWt3cG5rZXM?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-10T00:45:06Z",
+      "topic": "货币政策",
+      "pairs": [
+        "USD/JPY"
+      ],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
+    },
+    {
+      "id": "210123f5137d671d",
+      "title": "《匯市簡訊》美元/離岸人民幣或盤整走低，美聯儲升息後反彈受挫 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jc1ZjNm8xYmpvcldFbHBoWURvUmFxNG5Hc3N2RUdqSU9xX0dwbW14cWhYenFEOC1ocVRZR2VXeEp6dThYV09tWi03dXc0TmJUTzhaaGQ5MmV2LXNSX05wYkdSbzdTVkZwSXNWNHVKYkxWdDNqOEk0?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-09T23:35:47Z",
+      "topic": "外汇市场",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
+    {
+      "id": "be7a17c5fa642726",
+      "title": "Fed無視川普降息喊話照樣升息 美元指數衝高後翻黑收104.57 - BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1tV0JHQjNzMTk0VmJmd1BFNnhaVmIzSlFsSk5Fazk2cmgxNkF2X20zOXo0X2l3Q2IyTXdvVVBlbmNYcTI1d3FRa3FpbTZ4V0lJRExOYWh6Ym9QQi12a0YwUXRudVM5Q1ZRcHY4aWsyYjAySHVBZ0kwcm5B?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-09T21:55:00Z",
+      "topic": "货币政策",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
+    },
     {
       "id": "89c5fc70fceb3448",
       "title": "美元指數創本月最大盤中漲幅日元跌至7月以來最低- 股市爆料同學會 - CMoney",
@@ -92,6 +230,34 @@
       "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
     },
     {
+      "id": "2c55adc94b47370e",
+      "title": "MSCI中國A50互聯互通(美元)指數期貨2701 (MCA2701) 新聞動態 - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HVmEyZFhmLU12NFY5c0tEbllsZEktRWx4aTUwV29lYWVoT1Q1R1pVRVlxa0VFYnRjSlI0NVR0M2RXckpiXzdIR3ZBVEJpbFNFaFYzV2ZKQ2doUjRrbmJRTg?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-09T18:20:46Z",
+      "topic": "外汇市场",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
+    {
+      "id": "6a1db472a9b0b6be",
+      "title": "討論牆 | 華爾街集體看走眼！美元指數創19個月新高 聯準會調升利率路徑 - LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mSERGWEMwd01JVWxSams0bWJmbUVTTVQzYmozRXNRRjF5bktiMG41anNfX2VjX21QemdYeExJdWRFS3VpeGNfcmxybkd1aDNaU0VCR1pPc2d5clh0RmFWb3VCTWs?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-09T15:38:08Z",
+      "topic": "货币政策",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
+    },
+    {
       "id": "bf5d0350f8045f98",
       "title": "華爾街集體看走眼！美元指數創19個月新高 聯準會調升利率路徑 - 商傳媒",
       "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxNbnVQWU1QVTAwOVFzbGZmN0ZRaGEwSVI0MVpoaS1FejZiQmlQRkdJLU96d3oyWEtxb3hlMk4wQXJEZFZzdUhtb1FkSUVzQUJxYWotS2JkTGpzY29UN011ZVBvWWpLem9WTHRLb1FhcHlEUzBMZ1Njd2JQbWJnbll5U3J2cWhjT3ZWakRuX3F0bFNBX1RsNThESURxbGVsMzBmX1JfMGdwT0VCWTQzRkZLNjVGelMxeGtRWUxaRExXWkV2WW56dUFDdklkNXh3aUhhTzJSQS15QXZzT2g4WWNoMWZkLXlPdlJBMFJUSDJyUFlVN2tnbVR1Vjd1WHZ1RkQ0QTVkVnJwMmtPZ3lmRjE1ZmVET3RrcjBTWF8zTTU3c3BodDlzQXpncTlpc2VtRHdzTml0b1Q3RDBhWk1BeThQdTBjeXJJTm02SnlNeHZNcWU4XzV6Z1cwSWdRUmh0X1BlbmNMMkd1bW1FOHFOVTNnVXJ6dWZCRmVCZ3o5S2hrTEdFbGNyWGdpc2pjS2UtYl9OUmpsbUI0MmJqMVdmMzdXSHExQjNQcVFJeWc?oc=5",
@@ -142,25 +308,6 @@
       "published_at": "2026-12-09T12:40:00Z",
       "topic": "外汇市场",
       "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "d1f16d71c7b4aa95",
-      "title": "現貨黃金、美元指數、歐元美元、美元日元、英鎊美元、美元加元、澳元美元、美元瑞郎、紐元美元支撐阻力位作者FX168 - Investing.com 香港 - 股市報價& 財經新聞",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82bEZIYkluQlJ2eHVyLTBEN1ZVMXdhcGlGanIwbVBKWWpuTVFPRlN4anNFVmJiLXNsRzVrblU5MXBhNUJNckttM2lnc0Q2c0ladUFiRHFNcENXeURWS3RhbkVXRl9TX1E?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-09T11:10:37Z",
-      "topic": "外汇市场",
-      "pairs": [
-        "USD/JPY",
-        "AUD/USD",
-        "USD/CAD",
-        "USD/CHF"
-      ],
       "verification": "aggregated_unverified",
       "time_basis": "aggregator_listing",
       "analysis_mode": "rule_index",
@@ -267,6 +414,22 @@
       "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
     },
     {
+      "id": "a54696770d7d9d8f",
+      "title": "离岸人民币：CNH同业拆息利率仍整体持稳，两周期拆息创逾一个月新高 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ndG80NXFXNjN3RGVrR2E4UDVQQ0xfTWZsam5oVml4QURZWmlyRG5ONFRUSVhwRXFxaTZ5Ynlwc0NubF9iOWlRWDJYbDVoMDZMU3NQR1N4V3FOZm1Tcm1MQ2VlMXJFQkw3Sy1DSGpoMFA4cXQ3MHNN?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-09T05:59:41Z",
+      "topic": "货币政策",
+      "pairs": [
+        "USD/CNH"
+      ],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
+    },
+    {
       "id": "360bfc022ea2c65e",
       "title": "《匯市簡訊》美元/離岸人民幣回吐漲幅，或確認55日均線阻力有效 - TradingView",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZdVg1d2N1TFJtcDg3dWRRTEU5RjRnTnVmZVNCN01iVVNwV2Fma204dUV2WjBBb09tQTktangxTEtMdUUxS0F4U1BhQUIzZmtNT1Z4VWNSQXBsUEZfMjNLNk1Sdl9ULVZlNnhlUkN2SWlvYWNuM0Rj?oc=5",
@@ -339,6 +502,22 @@
       "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
     },
     {
+      "id": "5ceeb0a9dfaf0d5c",
+      "title": "《汇市简讯》美元/离岸人民币走升逼近上行通道入口；中间价报6.7081 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE02dUdkVk5CcXBYTVRQcHM1YV9tT1lDRk1wZ0hmanJvNnBZQWUzQlBUa1BlWVNLRlU2cEZKU0I2alp1NkRGNE9USG5oVEhWWjl6QU41elZaakY5RmFQYmxRTzdZY0NBZVI5R21CSjRzczl5TGNPdEF3?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-09T03:22:51Z",
+      "topic": "人民币",
+      "pairs": [
+        "USD/CNH"
+      ],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及人民币；应区分中间价、在岸与离岸汇率及新闻时点。"
+    },
+    {
       "id": "df81bc651682ca25",
       "title": "美联储加息25个基点，美元大幅走强",
       "url": "https://cn.investing.com/news/forex-news/article-3705860",
@@ -353,12 +532,54 @@
       "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
     },
     {
+      "id": "ddb4edb77127a0e6",
+      "title": "中国汇市：路透测算的人民币中间价料升至6.6698元附近，隔夜美元指数震荡小升 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBKTG9sS1ZPdGFBdjRNOXlUTG91NjFiMmdGWFJxZDJ2QW5IdGhlRUdTUGg4ZWZMQzJvV0lZVTh4dUtuWkpJdlpybWJYeTdiaG15UDhvNWoyRXNJdkp6eEFCMVhEdmxpQlAxVkNIeTh5ZDQzVXlCMlRJ?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-09T02:25:22Z",
+      "topic": "人民币",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及人民币；应区分中间价、在岸与离岸汇率及新闻时点。"
+    },
+    {
       "id": "df86bae8287d2a8a",
       "title": "美元指數微漲0.07%徘徊21個月高點 市場緊盯Fed決策 - VOCO News",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1YVWwxQWF3S2R4akJCeXdhX2xidFJaVFNhSDVXNmpUTWZTQ2JsR09KQTVTQnZzbWowWkY4My1IYXdiN3lBOEdMLWZxYk1kWjRxV25FNXNYcFctVkJzQlpqU3NyblVkYnFiNmQ2T29UN1Y0SkNzVlZJ?oc=5",
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
       "published_at": "2026-12-09T02:22:36Z",
+      "topic": "外汇市场",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
+    {
+      "id": "ff2f0581adcbd188",
+      "title": "《匯市簡訊》美元/離岸人民幣走升逼近上行通道入口；中間價報6.7081 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iLTBFU1phdHVZa1ZkdGUzUmNScjAtN0R6YzR0XzlTNFI3dFhDVXZkSWxfUDQxMGt2WEJzTm9YSUk0NzdHQzNIR1puaVlYQWg1emFncEZicEtIWTRUZWZKSGRrNkF5cWpibkpYT0FZUkRlVFBEdElB?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-09T02:08:59Z",
+      "topic": "外汇市场",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
+    {
+      "id": "21b909c5bef84a55",
+      "title": "SGX美元/離岸人民幣跨期2702/2803 (UC2702-UC2803) 期貨 - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE93SkNhV3pIVzhIY3VIU3FsdEYwTjM3MFlZRENTOUxqelU4dk5DOGNYWV9DS0VtV294Ql8tNGdlSVNqS01vQ3BPUjE4aUtqcEdqMDMzdTktTUFZblk5RzF2Z3JR?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-09T01:51:52Z",
       "topic": "外汇市场",
       "pairs": [],
       "verification": "aggregated_unverified",
@@ -501,6 +722,20 @@
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
       "published_at": "2026-12-08T22:24:00Z",
+      "topic": "外汇市场",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
+    {
+      "id": "a69eb6a23b20dcd3",
+      "title": "離岸人民幣兌美元較週一紐約尾盤跌71點 - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWmx3QzBLSkE4MU5abVlYc2pVSDI0blpubGJ5a2pHQkQyMEFYZmF4Y3pnT3FwMGZNWDVWWlRRZWVaQUdFQlI1S3ozSGxmeG9vZ01YbEZxaldNR21Gd2hreFhIVWtISEExd0g5Z3NsWWx0bm1pVjl0Z2dtZFZZOHNZWVhGQXVDZmFRRmtybkI5cWNXYzFKcG1VZzFhT012SFpfckE?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-08T22:05:44Z",
       "topic": "外汇市场",
       "pairs": [],
       "verification": "aggregated_unverified",
@@ -1040,20 +1275,6 @@
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     },
     {
-      "id": "2c55adc94b47370e",
-      "title": "MSCI中國A50互聯互通(美元)指數期貨2701 (MCA2701) 新聞動態 - Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HVmEyZFhmLU12NFY5c0tEbllsZEktRWx4aTUwV29lYWVoT1Q1R1pVRVlxa0VFYnRjSlI0NVR0M2RXckpiXzdIR3ZBVEJpbFNFaFYzV2ZKQ2doUjRrbmJRTg?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-07T19:54:30Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
       "id": "50862dfd41666594",
       "title": "【即時新聞】美元指數(DXY)看升至110，黃金恐面臨數年熊市風險，分析師警告逢高賣出 - CMoney",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VVXNSWU1YaWp1OUMzTExHSkxGMGVsdkZKQzRVR3AxZFh3QlN4SVpGcXM2eWRTeGNyYUg3eWFHVlkyTlozcVB4cWFHNzhwZF9qS01CeFNGUkI?oc=5",
@@ -1428,12 +1649,12 @@
       "summary": "涉及人民币；应区分中间价、在岸与离岸汇率及新闻时点。"
     },
     {
-      "id": "835aa21188de0813",
+      "id": "d1afa92124669943",
       "title": "離岸人民幣：CNH同業拆息利率多數持穩，隔夜拆息脫離一周低點 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBZT2ZPei1aejlPUFFjWURFbnN3Z0h4c0NhNWZMMVE4TjVuRERHNWwxR2lJSF9Jelp1am1DWENCQ25RSEFsY3QxSU83MGVnTExDa0ZUcnlUSGh5QUh1U3dmOFVtUFR1NXk2QlprMmQ4ZUxJdzhRV25LOQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1NdmhWMkNfSzY0WHc1ZDFzWG13ZXFhakNIWGF3Q09rRWZtRm1WNGY0MGxURG0zV3lMbWZmcEVsdXVhbEQydk9XdndXTWd3QTBIcXZoVEJFZWdybmNlMElkaVR3UmxsZjRCVmZualIyOTliX09XdjlJ?oc=5",
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-07T03:36:00Z",
+      "published_at": "2026-12-07T03:36:30Z",
       "topic": "货币政策",
       "pairs": [
         "USD/CNH"
@@ -3051,162 +3272,6 @@
       "time_basis": "aggregator_listing",
       "analysis_mode": "rule_index",
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "af04086e1a03c71d",
-      "title": "美元距105关口一步之遥！欧元走弱、韩元逆势升值",
-      "url": "https://cn.investing.com/news/forex-news/article-3697133",
-      "source": "英为财情·外汇新闻",
-      "source_url": "https://cn.investing.com/rss/news_1.rss",
-      "published_at": "2026-12-03T02:42:00Z",
-      "topic": "外汇市场",
-      "pairs": [
-        "EUR/USD"
-      ],
-      "verification": "single_source",
-      "time_basis": "publisher_rss",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "3727a866c7444162",
-      "title": "美元太強！日圓一度見161 台幣再貶破33元 | NOWNEWS今日新聞 - LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGT0p0Y0l1MHZXemNkRldCNC1peXBVanQzWE1DSzJibndWNTczOVdUek9GOV9Jd3hDWTRmY1dzcm16MEpnQU1oRDVoVDQ3NC1ZbnBIcTNn?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-03T01:39:33Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "8ff3aa2008dd2453",
-      "title": "《匯市簡訊》美元/離岸人民幣再受中間價影響回落，下降通道在望 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9rVGpIQUgwaUFGTW5GVy1melBXVjB4amdKSU8yeDVhbGE0eHFYMGQ1NW1mcEQtMVp0bXMzaC1wZnRydHVITnVnRjg4VUF3SHUwM2FGbDZhcWVoblNUYlVhQTNNNGJRWUZNY3lsbWkzeEdFeUJIX1NoMw?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-03T01:36:00Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "3f7bb08a594bbe61",
-      "title": "韩国外汇交易法修正案生效，将建立跨境虚拟资产转移监控网 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5LOWZFVVVEVmk3ZFRxdU93XzVwbXBRRzY2cUQ4Y1JpZDBrUEVlcFkzbnI2Ym9ZQi1Ga0M1eVNsZk5XdXRXYjZYcEpfS2d2c3Y2RWlHTEZsMm5JTUl4ZjlzMjdoTXhvQQ?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-03T01:33:31Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "651f2b0680c17307",
-      "title": "美元太強！日圓一度見161 新台幣早盤再貶破33元整數關卡 - NOWnews今日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KWHJ0cGZhUHJQODFoSndmM0FnR2RWeVMwUWZBejRWRWlhWkhDTkxTU1VXRzI0SWptQnpzSklWOEdlYW5MRFpfVzZtOF8wbFl5UHfSAVJBVV95cUxNSlhydHBmYVByUDgxaEp3ZjNBZ0dkVnlTMFFmQXo0VkVpYVpIQ05MU1NVV0cyNElqbUJ6c0pJVjhHZWFuTERaX1c2bThfMGxZeVB3?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-03T01:28:58Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "fb3b5c6afcf2e25b",
-      "title": "美元指數連升5日 兌日圓曾破161關 片山皋月： 必要時果斷干預匯市 - 巴士的報",
-      "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPUmIwQW5YdHQ1UkhhcW93dVNMMXRVYl8xeHQwMGpMWjBKMmdrVGx2VUJWNVhiOERqNnp0QzF0WmZyNEpLOVo5bTN1cUx4TzhFV3U5NEJ1R0s5Qy1JaV8tN3hQZDVPU2lrQlV4R1VTMFFVNk9fb3k0QVZCbTlzbmg1dWJYZDV4MUVOMmRaWWh5dm9KNjlLVHBSSEdOU2JKQksyUlFFdlFjSUVYWVZzbjREYlk4dkhPQWh2eXI1QS1PczkzeThnV2NKUVZYUkZuMHdZV0NKeURUbDdhejdrVHR6TEVjUnBhd2hPOUJTVVFzb1k5WjVmTjM0azRFLUtrVV9DS2VEc0R4NU1UREExd3JUWm9QeTlINDlqNzRicldHSDVmbmZPX2dLWk1HMHh5c0tzbmpPdDNJU21KVW1rTldKUzk4M3k3Y1lKb3JSLWI5cXJKZGI5R3BsRElvQkxNZnRrWUZBQzZ6NG9lZw?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-03T00:51:28Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "52454713b2003127",
-      "title": "美經濟強勁推升升息預期 美元指數衝上21個月新高 - 民視財經網",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40clNKY1lRNEJ5RWFSNWJTMFBGQnA1LWRDU3VZTExmdGRjWFVtemFFbmF5NzRyN3Biek5DQTZVRk9BZXg2R2NxRkR1QUduVF9QMTVLa25xdkpPbEQtY2RqNnpzQUxKdw?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-03T00:43:40Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "f20fc8bd4ced9f16",
-      "title": "國際匯市：紐約匯市週三美元指數小升0.12%，日圓徘徊160關卡 - 富聯網",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZFY3M0hSSWZUZzFTOWpPdjBHR1RSdk1SNUlfRDg4YWlmaVBzNkYwaXk4b1VwdEpWbFA4ckJRNFlfWGI2LXBxVHphUC1nYm4xVEkxQ0dtQTBOdzl6UmtWUEZhRGNsLXJFbkF2Unh0NGRmeG5ZdnlBc2h6MDI4Q05PX01rYWFqTHI0OFlsclhWd2o2QQ?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-03T00:02:00Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "22c79808b1bff155",
-      "title": "Canada’s monetary policy framework - a trusted anchor in uncertain waters",
-      "url": "https://www.bis.org/speeches/20261203-canadas-monetary-policy-framework-trusted-anchor-uncertain-waters",
-      "source": "国际清算银行·央行讲话",
-      "source_url": "https://www.bis.org/doclist/cbspeeches.rss",
-      "published_at": "2026-12-03T00:00:00Z",
-      "topic": "货币政策",
-      "pairs": [],
-      "verification": "official",
-      "time_basis": "publisher_rss",
-      "analysis_mode": "rule_index",
-      "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
-    },
-    {
-      "id": "5faf38b1e35f451f",
-      "title": "《匯市簡訊》美元/離岸人民幣仍處中性區間，但技術阻力下移 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9qMkpHNUptR1dnZ3Zlc19lNHdYSF80M3RfaDE4UnNoaDBhelUtWGQ0SXcwRmdfMEU4X3NacTRSS0VMejFKM2N6WkRUUndnbGxFUElZd3ozWEFWRzFOSjJEWlpTbF9CMjdTUEZuYjY5WlJtUlpuYkNzMA?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-02T23:38:54Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "b05fd72594bdca34",
-      "title": "美元指數持續往105走 台幣持續往33貶值 昨天外資已經減... - 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9CaG9pLXU1X0FmQ0N2NWM3cUJ5SXRHYlhRMjFjRW02SmpEVU9tZTJ3aUItU1E2QnNSQ1FlN25kMms5Q3RrY3ZSTjBrbzZocmlaMFl4MWlnZFE?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-02T23:27:49Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     }
   ],
   "sources": [
@@ -3242,33 +3307,33 @@
       "name": "英为财情·外汇分析",
       "ok": true,
       "count": 10,
-      "latest_item_published_at": "2026-11-26T10:50:00Z",
+      "latest_item_published_at": "2026-12-10T01:13:00Z",
       "error": null
     },
     {
       "name": "日本央行·官方发布",
-      "ok": true,
-      "count": 14,
-      "latest_item_published_at": "2026-12-09T04:00:00Z",
-      "error": null
+      "ok": false,
+      "count": 0,
+      "latest_item_published_at": null,
+      "error": "ParseError"
     },
     {
       "name": "国际清算银行·央行讲话",
       "ok": true,
-      "count": 8,
+      "count": 7,
       "latest_item_published_at": "2026-12-03T00:00:00Z",
       "error": null
     },
     {
       "name": "Google新闻·中文外汇聚合",
       "ok": true,
-      "count": 89,
-      "latest_item_published_at": "2026-12-09T21:40:18Z",
+      "count": 91,
+      "latest_item_published_at": "2026-12-10T02:16:05Z",
       "error": null
     }
   ],
-  "latest_article_published_at": "2026-12-09T21:40:18Z",
-  "new_article_count": 22,
+  "latest_article_published_at": "2026-12-10T02:16:05Z",
+  "new_article_count": 17,
   "analysis_mode": "rule_index",
   "window_hours": 168,
   "ai_brief": null,
