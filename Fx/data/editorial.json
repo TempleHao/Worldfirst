@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T07:20:30.466Z",
+  "updated_at": "2026-12-11T12:21:03.977Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -861,6 +861,14 @@
       "watch": "关注下一期PCE、生产者价格及住房服务价格是否持续降温；若需求走弱或能源降价传导至核心价格，进一步紧缩预期可能回落。原始报道：https://www.fxstreet.com/news/us-dollar-index-tests-21-month-high-as-cpi-bolsters-fed-outlook-202612101703；不以官方日度汇率证明盘中因果。",
       "status": "primary_checked",
       "evidence": "https://www.bls.gov/news.release/cpi.htm"
+    },
+    "2d43e7ed8bbb9222": {
+      "dek": "12月11日RSS标题讨论美瑞政策分化；瑞士央行12月10日正式维持政策利率为零，原评论全文未能访问。",
+      "insight": "【F/P1】瑞士央行12月10日决议维持政策利率0%，并保留必要时干预外汇市场的选择；声明指出通胀压力有所扩散，但中期压力仅小幅增加。【O/P2】ING同日研究认为维持利率符合预期，未来加息仍非其基准情景（https://think.ing.com/articles/snb-more-cautious-but-no-rate-hike-in-sight/）。【I】若美元短端利率预期继续高于瑞郎，美元融资与瑞郎融资的成本差可能扩大，但避险资金流入瑞郎或央行干预可改变汇率方向。【U】原评论全文不可访问，不采纳其技术目标或盘中行情。",
+      "business": "以美元收款、瑞郎支付设备或医药采购款的企业，应分别预算瑞郎采购折算成本和远期报价中的双币利差；瑞士政策利率为零不意味着企业能零成本借入瑞郎。若瑞郎突然升值，未覆盖的瑞郎应付款可能抵消低融资成本带来的收益。",
+      "watch": "关注瑞士国内服务价格及能源涨价是否向其他商品传导，以及瑞士央行是否改变对外汇干预的措辞；若美元利率预期下修或避险需求增加，政策分化对美元的支持可能减弱。未核实原评论的原始发布时间，当前仅按发布者RSS时间关联，官方决议日期已核实。",
+      "status": "primary_checked",
+      "evidence": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210"
     }
   }
 }
