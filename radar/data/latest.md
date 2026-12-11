@@ -2,7 +2,10 @@
 
 搜索线索未经人工核验。此数据不等于全网舆情覆盖。
 
+- **2026-12-11｜连连国际** 连连数字：12月11日斥资63.14万港元回购27.85万… [原文](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xbm5TQXlxbElwa0JzeDBiV08yaDJ5TGNxd0pzRGFpVFZRQl9XZXA1cGhhRmRvVmw3M2JFb2w1Q1pYR3NQTHNhZHpFaGR5Z0Z0cmoyT3lkdEVvZXZmVERXS3gySldmUQ?oc=5)（unverified）
+- **2026-12-11｜连连国际** 连连数字(02598.HK)12月11日耗资63.14万港… [原文](https://news.google.com/rss/articles/CBMia0FVX3lxTE52QkpROUpDd0p6YXNhbDhmV3F1cEZQMURyN3pFNzgtMXAzMjVUeVpCWWNqVno0b0hTdXJtNXZPLUVwQTFqRGtrcmRlS1V0RjR1QVAtNmJsNkdkemZ4R1FkZS0yaE1nTFJGQzlz?oc=5)（unverified）
 - **2026-12-10｜XTransfer** 跨境金融服务再升级！XTransfer湖南产业合作基地落户… [原文](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Jb1hUa1BqN0JhZ2RzemZsT2s3emxSR3ZacXMzNlZzdlR3Yi10LWg1RkF4ZF9iTFRleHFrU2F6V0k2VDhmcTdkTlByQ3BvUU0xRWFiUkViRm1COXc4YVhOOWJBdw?oc=5)（unverified）
+- **2026-12-10｜连连国际** 连连数字(02598)12月10日斥资约54.02万港元回… [原文](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5VaEpKN2lxR1VNU053Zk1HU0NQSUM4ZzZOQkM0MHhJLTh4UWhPM2drVW42cTh2QVZLa3JmdHRjR2VCSWFVM3V6ZDJMVDg?oc=5)（unverified）
 - **2026-12-09｜万里汇** 【券商聚焦】万里汇：中国鞋服出口转向品牌出海与柔性快反-证… [原文](https://news.google.com/rss/articles/CBMiXkFVX3lxTE05QmhOQXMwV2lLS20zUHQ0eVVheHVDMk9INkE2WWx3bFVjcTNBbW5rVHA4Sm5NTTJGUTNhM2pxVHJfdE1xMGZXZW1sU3k1NTRSTFB6cV9BVjV1TDhhV0E?oc=5)（unverified）
 - **2026-12-09｜连连国际** 连连数字(02598)12月9日斥资30万港元回购12.5… [原文](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CU1N5cWtub2hJdmlKSnkxREpOUFB6MWdQZjAxQUJGWnZLaWVsM2ZhX2lEekRXdG5WNy14OUJYV1RZdkVqMmFMVzNzai1kRUhOaGtKWHNCemdFZkRqVVMwZg?oc=5)（unverified）
 - **2026-12-09｜连连国际** 连连数字(02598.HK)12月9日耗资30万港元回购1… [原文](https://news.google.com/rss/articles/CBMia0FVX3lxTE9MQnBmUmZhOXlncUhocmdBZFIxd0xxN3lMR0ZWbkxlaUViVFlqcmVtLVJnbElxZ2ZBdWV5QnJnVFVTR1R2NTJkOHBjV1BVRmlXc3JxQVFzcnhBOEQwcjVwV2RHRjFIUjVVT2tj?oc=5)（unverified）
@@ -119,6 +122,3 @@
 - **2026-11-17｜连连国际** 连连数字携手ClearBank，拓展英镑及欧元本地支付服务… [原文](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RRmt4RW1KSWpMWkJIQmRrb3d6ck5nYmlkMU93SkxNZmlNQ0UzeG1kdTMzYmZlYXo3dDBuR1ptZ003N2NUUk5xMDZUX3h3QmthUmU2STUyR1dXcmI2c0V0WFdHYw?oc=5)（unverified）
 - **2026-11-17｜连连国际** 连连数字(02598)11月17日斥资约26.22万港元回… [原文](https://news.google.com/rss/articles/CBMirwFBVV95cUxPM1ZEanpiYmVxejVPa1lBQXRldTlyUlJkNTNwU01RbVF3S2dwNVhnWXhDV0ZZbGotTmJhZkljUU1VU0ltQkVVNk15OS1Ua1J3TVRrZmZkSTUwc1BQRkQ0T2dfbXFVZU1venR6aWVtS3pmYUNDVzE5RjItRlc3ckN1cHUxT1dtejJyMDBFSV92bXUtbTJud2psMlJ4ZFl5OU90R3ZjckJnUE9ZTm1YM2dz?oc=5)（unverified）
 - **2026-11-17｜连连国际** 连连数字(02598.HK)：翌日披露报表内容摘要_公告简… [原文](https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wOENrVzlvVTgzQjVYYWJ6RHI5VlROTk1tRGdrVHZHNnEwOUZ2WHVpNUxGMW5CaW1xdzc0dGlvZFlERlFiOTJQTzI0bng3b3JWcW9tSGFVSm9ZSldheXJfWDh3?oc=5)（unverified）
-- **2026-11-17｜连连国际** 连连数字(02598)11月17日斥资约26.22万港元回… [原文](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5YRmIwdVViUVBCQjdWNWtkU1NRM2V4WGtmaG5FYzdkSUlGR0RFLTljYm1qMnZDVWl4RjBiRnhRY0JBS09GMTgyVVN4ek0?oc=5)（unverified）
-- **2026-11-17｜连连国际** 连连数字：11月17日斥资26.22万港元回购9.2万股 … [原文](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oZ29URGltMmlIZm1yWDhOczg5dFV5ZmhKV3N2aUx1R01PUU5GRkNzVEVvR3ZEbVZFT3NVUGo1YWo0RERjMTZQemI2TTBnZjJYWmZ0dXlaTWQ0QTk0aHNBaQ?oc=5)（unverified）
-- **2026-11-17｜连连国际** 连连数字（02598.HK）披露股份购回公告，11月17日… [原文](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBoX1NNRHZ1ZUJqNGZ0RmF1LWhoUVpzZkNmdjlyU2ZIeWNabXhjaXlnV2c1dkMzcER5MjZQaU1wZDFKa3BZUTVGRmtPZlpPS3VXd2ZVd0NWNUgteXRkSmpxOVh3?oc=5)（unverified）
