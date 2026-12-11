@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T21:20:28.865Z",
+  "updated_at": "2026-12-11T03:27:01Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -845,6 +845,14 @@
       "watch": "关注新西兰下一次通胀发布、澳洲联储政策路径及两国短端利率预期的相对变化；若能源价格回落或新西兰需求进一步走弱，后续紧缩可能不及预期。未核实花旗预测或决议后的盘中汇率。",
       "status": "primary_checked",
       "evidence": "https://www.rbnz.govt.nz/news-and-events/news/2026/12/ocr-increased-by-25-basis-points-to-3-percent"
+    },
+    "86cfcd8a062a9e6b": {
+      "dek": "【O/P2】美国银行预计欧洲央行可能加快收紧银行体系流动性；路透另报德国央行行长称明年春季将再讨论最低准备金要求，尚无正式上调决定。",
+      "insight": "【I】若最低准备金要求提高且超额准备金下降，部分银行可能增加定期融资，欧元资金成本及跨币种掉期报价可能变化。路透报道同时指出银行体系流动性仍充裕，故不能将准备金调整预期等同于政策利率上调或欧元必然升值。",
+      "business": "以欧元收款、美元采购或通过欧洲银行融资的企业，可分别比较欧元授信续期利差与同期限换汇报价；即使政策利率不变，银行自身融资成本也可能改变客户报价。",
+      "watch": "关注欧洲央行下次会议是否正式决定调整、实施时间与准备金付息安排。美国银行认为最快下周可能决定，路透报道的春季讨论时间构成反向证据；未取得美国银行原始研报或央行官方决议。",
+      "status": "headline_context",
+      "evidence": "https://www.reuters.com/business/finance/ecb-revisit-reserves-requirements-spring-nagel-says-2026-12-09/"
     }
   }
 }
