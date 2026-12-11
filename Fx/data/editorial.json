@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T03:27:01Z",
+  "updated_at": "2026-12-11T07:20:30.466Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -853,6 +853,14 @@
       "watch": "关注欧洲央行下次会议是否正式决定调整、实施时间与准备金付息安排。美国银行认为最快下周可能决定，路透报道的春季讨论时间构成反向证据；未取得美国银行原始研报或央行官方决议。",
       "status": "headline_context",
       "evidence": "https://www.reuters.com/business/finance/ecb-revisit-reserves-requirements-spring-nagel-says-2026-12-09/"
+    },
+    "dd81dc755d784967": {
+      "dek": "【F/P0】美国劳工统计局12月10日公布11月CPI：总体同比上涨3.7%，核心同比上涨2.9%；总体季调环比下降0.1%，核心环比上涨0.2%。",
+      "insight": "【F/P0】汽油价格下降是总体环比回落的主要贡献因素，住房价格仍环比上涨0.4%。【O/P2】FXStreet当日将美元表现与通胀及美联储政策预期联系起来；其报道同时称数据符合预期。【I】能源回落与核心价格压力并存，不能仅凭总体环比负值推断美元融资环境转松；美联储目标衡量的是PCE而非CPI。未独立核实盘中汇率及利率定价。",
+      "business": "美元采购、人民币或其他币种销售的企业，可将美元浮息融资重定价与燃油附加费调整分别纳入订单毛利预算。美国消费端价格回落不等于跨境运费同步下降，固定运价合同和燃油附加费的调整周期可能不同。",
+      "watch": "关注下一期PCE、生产者价格及住房服务价格是否持续降温；若需求走弱或能源降价传导至核心价格，进一步紧缩预期可能回落。原始报道：https://www.fxstreet.com/news/us-dollar-index-tests-21-month-high-as-cpi-bolsters-fed-outlook-202612101703；不以官方日度汇率证明盘中因果。",
+      "status": "primary_checked",
+      "evidence": "https://www.bls.gov/news.release/cpi.htm"
     }
   }
 }
