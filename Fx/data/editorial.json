@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T14:26:56.442Z",
+  "updated_at": "2026-12-11T17:25:13Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -877,6 +877,14 @@
       "watch": "关注日本央行下一次决议的后续利率指引，以及日本财务省实际干预披露。美元整体回落也可能令日元升值，不能将反弹自动归因于干预。【U】共同社原站未能直接核对，转载与路透报道支持政策表述，原始分钟级发布时间及盘中报价未核实。独立报道：https://www.reuters.com/markets/asia/japan-steps-up-currency-warnings-officials-flag-excessive-fx-moves-2026-12-11/",
       "status": "primary_checked",
       "evidence": "https://www.mof.go.jp/public_relations/conference/my20261211.html"
+    },
+    "e3edee4cc6fa8d92": {
+      "dek": "12月11日香港电台刊出对金管局前总裁任志刚的采访，他主张保留现有联系汇率制度，同时深化离岸人民币市场。",
+      "insight": "【O/P2】香港电台原采访报道显示，任志刚认为香港连接美元与人民币金融体系的地位具有优势，港元利率短期可受本地因素影响。该观点并非现任金管局政策公告。【I】若离岸人民币融资和清算渠道继续完善，企业直接使用人民币结算的便利性可能提升，但这并不意味着港元改挂人民币，也不保证港元与美元融资成本一致。【U】未取得ETtoday报道全文；香港电台采访及AASTOCKS转述支持核心观点，后者并非独立采访。",
+      "business": "香港主体若以美元收取平台货款、以人民币支付内地供应商，可分别比较直接人民币结算与经港元中转的全链路费用、到账时间和银行授信条件。联系汇率制度并不消除人民币对美元的敞口，也不保证港元贷款利率等于美元贷款利率。",
+      "watch": "关注金管局正式政策公告、跨年港元及离岸人民币拆息、人民币流动性工具实际使用情况；若银行未将批发融资改善传导至企业报价，结算成本未必下降。前任官员采访不能作为制度变更依据。",
+      "status": "headline_context",
+      "evidence": "https://news.rthk.hk/rthk/ch/component/k2/1881122-20261211.htm"
     }
   }
 }
