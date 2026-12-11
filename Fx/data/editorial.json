@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T12:21:03.977Z",
+  "updated_at": "2026-12-11T14:26:56.442Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -869,6 +869,14 @@
       "watch": "关注瑞士国内服务价格及能源涨价是否向其他商品传导，以及瑞士央行是否改变对外汇干预的措辞；若美元利率预期下修或避险需求增加，政策分化对美元的支持可能减弱。未核实原评论的原始发布时间，当前仅按发布者RSS时间关联，官方决议日期已核实。",
       "status": "primary_checked",
       "evidence": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210"
+    },
+    "d663a35533a8d631": {
+      "dek": "【F/P1】日本财务相片山皋月12月11日在内阁会议后记者会上重申，必要时将果断采取外汇措施；本次发言未宣布实际干预。",
+      "insight": "【F/P1】日本财务省会见记录确认财务相重申美日对货币低估的共同认识。【O/P2】路透同日报道将日元压力与美日未来利率路径差异联系起来。【I】若日本央行后续政策不及市场预期，日元仍可能承压；若实际干预或政策预期突然改变，USD/JPY可能快速下行。未用前一日参考价证明当日发言的影响。",
+      "business": "日本站卖家可将日元平台待结算款与美元广告账单按实际扣款日配对，尤其注意周末及议息日前后到账错位；若日元突然反弹，日元收入折美元可能改善，但美元收入企业的日元采购成本可能增加。已锁定与未锁定金额应分开测算。",
+      "watch": "关注日本央行下一次决议的后续利率指引，以及日本财务省实际干预披露。美元整体回落也可能令日元升值，不能将反弹自动归因于干预。【U】共同社原站未能直接核对，转载与路透报道支持政策表述，原始分钟级发布时间及盘中报价未核实。独立报道：https://www.reuters.com/markets/asia/japan-steps-up-currency-warnings-officials-flag-excessive-fx-moves-2026-12-11/",
+      "status": "primary_checked",
+      "evidence": "https://www.mof.go.jp/public_relations/conference/my20261211.html"
     }
   }
 }
