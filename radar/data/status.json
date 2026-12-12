@@ -1,10 +1,10 @@
 {
   "latest_outcome": "ok",
-  "last_attempt_at": "2026-12-11T15:04:19.592951+00:00",
-  "last_success_at": "2026-12-11T15:04:19.592951+00:00",
+  "last_attempt_at": "2026-12-12T09:33:19.591358+00:00",
+  "last_success_at": "2026-12-12T09:33:19.591358+00:00",
   "succeeded_sources": 9,
   "attempted_sources": 9,
-  "new_items": 3,
+  "new_items": 2,
   "sources": {
     "worldfirst": {
       "ok": true,
@@ -20,7 +20,7 @@
     },
     "xtransfer": {
       "ok": true,
-      "matched": 1
+      "matched": 0
     },
     "lianlian": {
       "ok": true,

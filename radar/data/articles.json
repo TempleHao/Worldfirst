@@ -19,6 +19,37 @@
   },
   "items": [
     {
+      "id": "search-4b78ca60689494106e",
+      "company": "lianlian",
+      "date": "2026-12-12",
+      "title": "连连数字(02598.HK)：翌日披露报表内容摘要_公告简述_数据解析 - 证券之星",
+      "summary": "连连数字(02598.HK)：翌日披露报表内容摘要_公告简…",
+      "category": "市场动态",
+      "priority": "normal",
+      "source": "证券之星",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE93TkQ2aUR5NHp4TE8xM3NRdjhUa1hmMXlIc2p4ZGdkOTM2eHVRdWdzTkYxWU5fYi1rcHhXbXBGZmw4dVhVMF9BWmNBaE5OU3QzZW0tVGh1Rm9lMVlNZEVvOUln?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-7e1aea61a5bb",
+        "distinct_publishers": 1,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
       "id": "search-41788aab137e805e8f",
       "company": "lianlian",
       "date": "2026-12-11",
@@ -75,7 +106,38 @@
       "crisis": {
         "level": "一般",
         "score": 0,
-        "event_id": "event-438c473a1612",
+        "event_id": "event-363f87b7105d",
+        "distinct_publishers": 1,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
+      "id": "search-2dc553f3f78c3a53f7",
+      "company": "lianlian",
+      "date": "2026-12-11",
+      "title": "连连数字(02598.HK)12月11日耗资63.14万港元回购27.85万股 - TradingView",
+      "summary": "连连数字(02598.HK)12月11日耗资63.14万港…",
+      "category": "市场动态",
+      "priority": "normal",
+      "source": "TradingView",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54SzM2U3VmR0ZJMEttQ3RHc0xJSm1SWXBnZEctcHBuX2R0SndZcklxTW85ZXFoU1FQdWtnZWZWWnNPX0NHdG82dHhHNkdTRzEyTFhvTmxBdEhUOWxSSG1qSE9PNHZwa0RoOEE?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-363f87b7105d",
         "distinct_publishers": 1,
         "rationale": "未见标题级负面风险线索"
       }
@@ -5581,409 +5643,6 @@
       }
     },
     {
-      "id": "search-2010f562dd9b08c069",
-      "company": "payoneer",
-      "date": "2026-11-06",
-      "title": "Payoneer Global | 10-Q: Quarterly report - Moomoo",
-      "summary": "Payoneer Global | 10-Q: Quart…",
-      "category": "市场动态",
-      "priority": "normal",
-      "source": "Moomoo",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12aFhPeUZmMDE0SkFIMU5HMF9PSEgteXBGUFB0UGNtR2VUYzJDN1FYNExzUExFdmdhMlc5Y0lRSmNfY2t0WXJkd1VQaHk2WXMxQm95cXIyTTh5YUhPQWZxQndRYVkzbmd5M051SGxyVERWajdWT3c?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-3be18a5b334f",
-        "distinct_publishers": 1,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-408017152be9b4e846",
-      "company": "lianlian",
-      "date": "2026-11-06",
-      "title": "连连数字(02598)11月6日斥资31.2万港元回购9.95万股_经济时评_财经 - 证券之星",
-      "summary": "连连数字(02598)11月6日斥资31.2万港元回购9.…",
-      "category": "市场动态",
-      "priority": "normal",
-      "source": "证券之星",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jR3JOMmZ0eEZzTFA1QkR2dE1lLVZSek9VV042R1hnUkJValI5NWhLMkU3QjJ6Vmp4UF9kYzNpb0k0eDBBNW1hQ3ZOcVBTQUZhMHF4eXMtWXhMdVZucnNnSg?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-a58c767f3407",
-        "distinct_publishers": 3,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-67f300c8531f7f97b2",
-      "company": "lianlian",
-      "date": "2026-11-06",
-      "title": "连连数字(02598.HK)11月6日耗资31.2万港元回购9.95万股 - TradingView",
-      "summary": "连连数字(02598.HK)11月6日耗资31.2万港元回…",
-      "category": "市场动态",
-      "priority": "normal",
-      "source": "TradingView",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QcXFhNXcyZHVEUFVPYUFuVEc5OUtmdkh1NjdJMTRDbUFRRU5jQTFRWTJMcWdCQTBaSG1jQ2hLOXY0OFVsVXZwaFVDSkM2ZllQdzIwd181enhTT3BCRFRRUG1IQ2pwUnY5Ynh3?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-a58c767f3407",
-        "distinct_publishers": 3,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-4fa5aa30d00b916d10",
-      "company": "pingpong",
-      "date": "2026-11-06",
-      "title": "PingPong合伙人罗永龙：跨境支付是一个慢慢长出来的全球生态 - 搜狐网",
-      "summary": "PingPong合伙人罗永龙：跨境支付是一个慢慢长出来的全…",
-      "category": "市场动态",
-      "priority": "normal",
-      "source": "搜狐网",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWjBGMzZyTlZFM1M2TDg2cE1VTGhsdUpXOVcxT0ZfMmk2NW01dTNFN0ZrRmQzcVN3VUI0SUpJSUNHbGRhdUliTW8tQVVZTXR0dEV4anU4RkJXVjM2QXlUaGtrYTBFSGNlaDlTcVVERkExY09uTXB5TVpJOGVSYVAteG11MWx0b0tN?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-af21f686a41c",
-        "distinct_publishers": 4,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-79f57e9a39b566a4e7",
-      "company": "lianlian",
-      "date": "2026-11-06",
-      "title": "连连数字：11月5日斥资106.11万港元回购33.65万股 - 东方财富",
-      "summary": "连连数字：11月5日斥资106.11万港元回购33.65万…",
-      "category": "市场动态",
-      "priority": "normal",
-      "source": "东方财富",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5rTUYwRktyWE0xZE1zazI4cG52V1RlNlo0aVB1bjdrdEM0NUZudzJSdTdYYm1OYWJLZy11QlRocnNjdnRoN1QzdXRVd0hUTVpvcHRaQ3ZBZFBnVlc5eGRnYQ?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-7b1fa5371f7b",
-        "distinct_publishers": 1,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-476443f58994349744",
-      "company": "lianlian",
-      "date": "2026-11-06",
-      "title": "连连数字（02598.HK）回购9.95万股-证券之星 - 证券之星",
-      "summary": "连连数字（02598.HK）回购9.95万股-证券之星 -…",
-      "category": "市场动态",
-      "priority": "normal",
-      "source": "证券之星",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GMnlDc1pzcXdVZjgtNkJkUkxLREVHZmJaN3ZoaFpGY244Y2pCMFdqVUdBZ1ZjbnlZQnZjRlF1SnA3ckp3UG40TzNKMHdwMGQwaDA0dkRRM3gwQVFUcEE?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-c8b1d6241f4b",
-        "distinct_publishers": 1,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-08ba6491404835e496",
-      "company": "pingpong",
-      "date": "2026-11-06",
-      "title": "PingPong合伙人罗永龙：跨境支付是一个慢慢长出来的全球生态，垄断型“巨无霸”不太容易出现 - 凤凰网",
-      "summary": "PingPong合伙人罗永龙：跨境支付是一个慢慢长出来的全…",
-      "category": "市场动态",
-      "priority": "normal",
-      "source": "凤凰网",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1SOHJsRmhYOVpvSDduNl85MEhxSm5pMGtrUmhyTUVVcjRIaHNvMmJBUXJqNE44R1pkdHhqenlmZks4RlJXN1lzODFOaHI?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-af21f686a41c",
-        "distinct_publishers": 4,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-fee7c5241fd3bc0feb",
-      "company": "pingpong",
-      "date": "2026-11-06",
-      "title": "PingPong合伙人罗永龙：跨境支付是一个慢慢长出来的全球生态，垄断型“巨无霸”不太容易出现 - 每日经济新闻",
-      "summary": "PingPong合伙人罗永龙：跨境支付是一个慢慢长出来的全…",
-      "category": "市场动态",
-      "priority": "normal",
-      "source": "每日经济新闻",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CZmFMdEJGQXJrcDJwMWphbW1jYnpLbE9Qa3p2QkRFdVNMTjBFaThrX090c2dpYXYyUmJjUW81QTZmNlJCb3R6N0FHbnNtemZFMExhWWt2cGNSSFNMOTB0WHhvUXNRMElRdlZN?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-af21f686a41c",
-        "distinct_publishers": 4,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-b20230cc8518e08bc1",
-      "company": "lianlian",
-      "date": "2026-11-06",
-      "title": "连连数字(02598)11月6日斥资31.2万港元回购9.95万股_经济时评 - 证券之星",
-      "summary": "连连数字(02598)11月6日斥资31.2万港元回购9.…",
-      "category": "市场动态",
-      "priority": "normal",
-      "source": "证券之星",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1OHhMbG9rQWxQTFRXaER3YlhOWkdkelJVZkI4cG5ybWhpcXNRVWY3OWJBNGxuUG02bjFGU1ZvazFPWVVJNHZFWl8xNEJwRnVVRGVjUWI4dExtYWxWMDBqS1V5VVE?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-a58c767f3407",
-        "distinct_publishers": 3,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-d03635840e487695f6",
-      "company": "pingpong",
-      "date": "2026-11-06",
-      "title": "PingPong合伙人罗永龙：跨境支付是一个慢慢长出来的全球生态 - 每日经济新闻",
-      "summary": "PingPong合伙人罗永龙：跨境支付是一个慢慢长出来的全…",
-      "category": "市场动态",
-      "priority": "normal",
-      "source": "每日经济新闻",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5icHJXMzFhRHJjX19BaGw3M3JqQjUxMlJlSUYzRWdqOGdPVzJLR0dtSUFCZlM0VlVvVUFmaGk4eHZlV3B3ZnFaNVFSanNERzFTRGJyYVBQMG93WlFrYm82T1A0eGpkdw?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-af21f686a41c",
-        "distinct_publishers": 4,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-ce40c0a89e861d4efe",
-      "company": "lianlian",
-      "date": "2026-11-06",
-      "title": "连连数字(02598)11月6日斥资31.2万港元回购9.95万股 - 凤凰网",
-      "summary": "连连数字(02598)11月6日斥资31.2万港元回购9.…",
-      "category": "市场动态",
-      "priority": "normal",
-      "source": "凤凰网",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9Wcm9aVkI3cnVORE1RZ3NMaHVtdUdVbGJEem4ybE5ZYVROdkpZYmMxVzZNcjJqU3J0VmtZZlJ2VU0xQXhfLXM2UTNHSE8?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-a58c767f3407",
-        "distinct_publishers": 3,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-24019be075a6737486",
-      "company": "lianlian",
-      "date": "2026-11-06",
-      "title": "连连数字(02598.HK)11月6日耗资31.2万港元回购9.95万股 - TradingView",
-      "summary": "连连数字(02598.HK)11月6日耗资31.2万港元回…",
-      "category": "市场动态",
-      "priority": "normal",
-      "source": "TradingView",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VUWJNb28ySGZkZFhoSlgwc29WaUI1NUs3UFZiaFRxQllvRWlXb1FiOXVUWUJoTFJmbGJBYzgyZGx0a1FvbnA3N3pjRDd0T3FlS294cFp4Z2FyTmVWT1piWnRJbzN4OC1oUkE?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-a58c767f3407",
-        "distinct_publishers": 3,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-9470f6354da962e3e4",
-      "company": "pingpong",
-      "date": "2026-11-06",
-      "title": "PingPong合伙人罗永龙：跨境支付是一个慢慢长出来的全球生态 - 腾讯新闻",
-      "summary": "PingPong合伙人罗永龙：跨境支付是一个慢慢长出来的全…",
-      "category": "市场动态",
-      "priority": "normal",
-      "source": "腾讯新闻",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TVDRDckdZU0ZJcUo3ZFdtenNHeEN2RExYMTJDNjc2XzhmbnU2akZiNzRlb1pRQ3A5WDROU0FYVFNOdDRFd0JhVHBPVVlnelZRSDFoUnN3?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-af21f686a41c",
-        "distinct_publishers": 4,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
       "id": "social-curated-douyin-xtransfer-20261017",
       "company": "xtransfer",
       "date": "2026-10-17",
@@ -6023,6 +5682,6 @@
       }
     }
   ],
-  "updated_at": "2026-12-11T15:04:19.592951+00:00",
+  "updated_at": "2026-12-12T09:33:19.591358+00:00",
   "coverage_notice": "已核实的历史样本与实验性公开搜索RSS线索；不包含全量社媒数据"
 }
