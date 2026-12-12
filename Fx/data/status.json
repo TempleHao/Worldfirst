@@ -1,6 +1,6 @@
 {
-  "attempted_at": "2026-12-12T09:33:49.550102Z",
-  "last_successful_at": "2026-12-12T09:33:49.550102Z",
+  "attempted_at": "2026-12-12T11:23:53.672187Z",
+  "last_successful_at": "2026-12-12T11:23:53.672187Z",
   "success_count": 8,
   "total_sources": 8,
   "sources": [
@@ -49,7 +49,7 @@
     {
       "name": "国际清算银行·央行讲话",
       "ok": true,
-      "count": 5,
+      "count": 6,
       "latest_item_published_at": "2026-12-10T00:00:00Z",
       "error": null
     },
@@ -63,5 +63,5 @@
   ],
   "article_count": 216,
   "latest_article_published_at": "2026-12-12T01:27:19Z",
-  "new_article_count": 17
+  "new_article_count": 0
 }
