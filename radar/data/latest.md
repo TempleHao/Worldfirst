@@ -3,9 +3,11 @@
 搜索线索未经人工核验。此数据不等于全网舆情覆盖。
 
 - **2026-12-12｜连连国际** 连连数字(02598.HK)：翌日披露报表内容摘要_公告简… [原文](https://news.google.com/rss/articles/CBMiYkFVX3lxTE93TkQ2aUR5NHp4TE8xM3NRdjhUa1hmMXlIc2p4ZGdkOTM2eHVRdWdzTkYxWU5fYi1rcHhXbXBGZmw4dVhVMF9BWmNBaE5OU3QzZW0tVGh1Rm9lMVlNZEVvOUln?oc=5)（unverified）
+- **2026-12-12｜万里汇** 万里汇提款是属于公转私还是私转私呢？ - 云登指纹浏览器的… [原文](https://news.google.com/rss/articles/CBMia0FVX3lxTFBxak1SS0thcG5qeHlsVlV6NEFyY056bTA1RTZaaldlVjRqWGt0amVxZVpsMXd3ZElaaFRvUTUySElxM1ZHM3d4MlF4aERONFloQkRaV2NtbVB1VWRXZjZLaDRsOElWTjc0amFv?oc=5)（unverified）
 - **2026-12-11｜连连国际** 连连数字：12月11日斥资63.14万港元回购27.85万… [原文](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xbm5TQXlxbElwa0JzeDBiV08yaDJ5TGNxd0pzRGFpVFZRQl9XZXA1cGhhRmRvVmw3M2JFb2w1Q1pYR3NQTHNhZHpFaGR5Z0Z0cmoyT3lkdEVvZXZmVERXS3gySldmUQ?oc=5)（unverified）
 - **2026-12-11｜连连国际** 连连数字(02598.HK)12月11日耗资63.14万港… [原文](https://news.google.com/rss/articles/CBMia0FVX3lxTE52QkpROUpDd0p6YXNhbDhmV3F1cEZQMURyN3pFNzgtMXAzMjVUeVpCWWNqVno0b0hTdXJtNXZPLUVwQTFqRGtrcmRlS1V0RjR1QVAtNmJsNkdkemZ4R1FkZS0yaE1nTFJGQzlz?oc=5)（unverified）
 - **2026-12-11｜连连国际** 连连数字(02598.HK)12月11日耗资63.14万港… [原文](https://news.google.com/rss/articles/CBMiakFVX3lxTE54SzM2U3VmR0ZJMEttQ3RHc0xJSm1SWXBnZEctcHBuX2R0SndZcklxTW85ZXFoU1FQdWtnZWZWWnNPX0NHdG82dHhHNkdTRzEyTFhvTmxBdEhUOWxSSG1qSE9PNHZwa0RoOEE?oc=5)（unverified）
+- **2026-12-11｜连连国际** 连连数字(02598)12月11日耗资约63.14万港元回… [原文](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9mVk5qa3h4cFNKTHlBc2hOWDd5U0pVTGllb3JLU3hjUktEUVJPRGtJMTFpS19BekhEZ2FjNlVDMkdnc0QxamM4X3M0VlM?oc=5)（unverified）
 - **2026-12-10｜XTransfer** 跨境金融服务再升级！XTransfer湖南产业合作基地落户… [原文](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Jb1hUa1BqN0JhZ2RzemZsT2s3emxSR3ZacXMzNlZzdlR3Yi10LWg1RkF4ZF9iTFRleHFrU2F6V0k2VDhmcTdkTlByQ3BvUU0xRWFiUkViRm1COXc4YVhOOWJBdw?oc=5)（unverified）
 - **2026-12-10｜连连国际** 连连数字(02598)12月10日斥资约54.02万港元回… [原文](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5VaEpKN2lxR1VNU053Zk1HU0NQSUM4ZzZOQkM0MHhJLTh4UWhPM2drVW42cTh2QVZLa3JmdHRjR2VCSWFVM3V6ZDJMVDg?oc=5)（unverified）
 - **2026-12-09｜万里汇** 【券商聚焦】万里汇：中国鞋服出口转向品牌出海与柔性快反-证… [原文](https://news.google.com/rss/articles/CBMiXkFVX3lxTE05QmhOQXMwV2lLS20zUHQ0eVVheHVDMk9INkE2WWx3bFVjcTNBbW5rVHA4Sm5NTTJGUTNhM2pxVHJfdE1xMGZXZW1sU3k1NTRSTFB6cV9BVjV1TDhhV0E?oc=5)（unverified）
@@ -120,5 +122,3 @@
 - **2026-11-18｜连连国际** 连连数字荣膺福布斯中国“全球化物流行业服务商”荣誉_滚动新… [原文](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wWC1iYzlGTHNOYlpKU0NRaGJRX216UDlMbGNnSnRoS3JKWjNrWXZEWmdYRnVnOWZVOW9ZV0tHTElmMXVSREpicE5FSU9QSDdtb04wMUo4RzV2eTl2YWJIMA?oc=5)（unverified）
 - **2026-11-18｜连连国际** 连连数字荣膺福布斯中国“全球化物流行业服务商”荣誉 - S… [原文](https://news.google.com/rss/articles/CBMia0FVX3lxTFA5aENvT2JLc1lxaksxbzA0NU9MU0lTMXVKN1dJWXlpVE9pSG1pTHdackFxOTRUOEhMeEl4SlF1SUp3ZDFDT2VXaXdlVHZwbGRqN0FfcU9VWkJpR3RpRTA1Y0t0SXBhRmRTME80?oc=5)（unverified）
 - **2026-11-18｜连连国际** Visa携手连连数字完成亚太首笔基于支付标记的B2B智能体… [原文](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoOENFV3loak5lRjVSQnNQaU9PTklGZ3k4dkV4d0dQZGdMLU1maG1KNUZNT2xlRWRGYjRGZmZ6MEQtVDFzdWw0dnlaX3Y5OEhiRzVKRnhn?oc=5)（unverified）
-- **2026-11-18｜连连国际** 连连数字荣膺福布斯中国“全球化物流行业服务商”荣誉 - S… [原文](https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3QjJ2c0pka2J5eWM0cTFIYXBVeFRGWUZVWGN6YVhjQXlPSnZLWFFpa280S1hVQ1hzY1JhSGxQYXBVLVN0M2s4SUQ0c3JrUlJJVGpVMnR3?oc=5)（unverified）
-- **2026-11-17｜连连国际** 连连数字携手ClearBank，拓展英镑及欧元本地支付服务… [原文](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RRmt4RW1KSWpMWkJIQmRrb3d6ck5nYmlkMU93SkxNZmlNQ0UzeG1kdTMzYmZlYXo3dDBuR1ptZ003N2NUUk5xMDZUX3h3QmthUmU2STUyR1dXcmI2c0V0WFdHYw?oc=5)（unverified）
