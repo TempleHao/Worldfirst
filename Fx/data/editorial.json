@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T23:29:00Z",
+  "updated_at": "2026-12-13T23:23:37.495Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -911,6 +911,15 @@
       "watch": "关注股东会审议结果、实际套保规模及后续财报披露。若订单延期或取消，原有套保可能与实际现金流错配。【U】未取得交易所公告PDF全文；已核对公司公告转载、交易所公告目录及两家媒体报道，未核实实际交易。公告转载：https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12757434&stockid=600487；独立报道：https://finance.eastmoney.com/a/202612113953878591.html",
       "status": "headline_context",
       "evidence": "https://www.tradingview.com/news/gelonghui%3A74ca8a0b8e3f9%3A0/"
+    },
+    "ef0e64bc1d620c02": {
+      "title_zh": "加元据报承压，加拿大央行加息后强调政策处于中性区间",
+      "dek": "12月11日报道关注加元疲弱；加拿大央行12月9日加息25个基点至2.75%，但行长官方陈述将当前利率定位为中性区间中部。",
+      "insight": "【F/P1】加拿大央行官方记者会开场陈述确认本次为连续第二次加息，并认为当前政策利率处于中性区间中部。【X】原报道将行长立场描述为已足够紧缩，与官方开场陈述的中性定位不同；不能据此认定行长承诺暂停加息。【F/P2】路透12月10日亦报道加元承压，但盘中幅度未独立核实。【I】若美国预期利率相对加拿大继续上修，加元可能承压；加拿大进口成本向消费价格传导若超预期，也可能推动当地利率预期上修，抵消部分压力。",
+      "business": "加拿大销售业务若以CAD收款、USD支付供应商，应将加元回款折算风险与美元融资成本分开预算；若加拿大客户以USD付款，汇率压力可能转移至客户的采购预算及账期。当地CAD浮息贷款则需按合同重定价日评估加息影响。",
+      "watch": "关注12月15日加拿大央行行长讲话及12月23日议息讨论摘要，尤其是进口成本传导与中性利率判断；若油价反弹或加拿大通胀超预期，美加政策预期差可能收窄。原报道：https://cn.investing.com/news/forex-news/article-3711050；独立报道：https://www.reuters.com/markets/us/canadian-dollar-hits-20-month-low-us-inflation-data-boosts-greenback-2026-12-10/。官方核验仅覆盖政策陈述，不覆盖盘中行情。",
+      "status": "primary_checked",
+      "evidence": "https://www.bankofcanada.ca/2026/12/opening-statement-2026-12-09/"
     }
   }
 }
