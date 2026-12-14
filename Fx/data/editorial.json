@@ -946,6 +946,14 @@
       "watch": "欧洲央行12月17日14:15 CET公布决定、14:45举行记者会；英国央行同日公布会议纪要；日本央行18日公布决定。关注实际政策与此前预期的差异；若结果已充分计价，汇率反应可能有限或反向。【U】媒体全文无法访问，未核实美元指数水平及盘中归因。英国央行：https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates；日本央行：https://www.boj.or.jp/en/about/calendar/；独立日程参考：https://www.scotiabank.com/content/dam/scotiabank/sub-brands/scotiabank-economics/english/documents/the-global-week-ahead/globalweekahead20261211.pdf",
       "status": "primary_checked",
       "evidence": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
+    },
+    "b4440b09bce90e27": {
+      "dek": "【F/P1】港交所12月14日公告，视市场准备情况拟于2027年3月1日推出港元兑离岸人民币期货。",
+      "insight": "【F/P1】每张合约名义金额20万港元，按每港元对应离岸人民币报价，以人民币现金结算。【I】直接交叉货币合约可减少经美元分别管理两段敞口的复杂度，但实际成本取决于流动性、价差和保证金安排，不能据此推断港元或人民币升贬值。",
+      "business": "香港主体以港元收款、人民币支付供应商时，可比较新产品与银行远期在金额、账期及资金占用上的适配程度。现金结算不提供实际付款所需本金，境内人民币付款还涉及在岸与离岸价差；保证金及到期错配也可能产生额外资金需求。",
+      "watch": "关注正式上市确认、经纪商接入、保证金、成交深度和结算规则；若流动性不足或企业回款金额不匹配标准合约，直接交叉工具未必更便宜。香港电台同日报道交叉核对：https://gbcode.rthk.hk/TuniS/news.rthk.hk/rthk/ch/component/k2/1881477-20261214.htm?spTabChangeable=0；原聚合媒体全文未核实。",
+      "status": "primary_checked",
+      "evidence": "https://www.hkex.com.hk/News/News-Release/2026/2612142news?sc_lang=zh-HK"
     }
   }
 }
