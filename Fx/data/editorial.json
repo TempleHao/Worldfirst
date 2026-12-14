@@ -938,6 +938,14 @@
       "watch": "关注欧美及澳美相对政策预期、美国需求和澳大利亚出口需求。报道提到的通胀公布时间及预测尚未独立核对，不作为确定日历使用。【U】已阅读媒体全文，未取得花旗原始研报，不确认其交易观点或盘中行情。",
       "status": "headline_context",
       "evidence": "https://cn.investing.com/news/forex-news/article-3712035"
+    },
+    "1da3f0dd0168fc90": {
+      "dek": "【F/P1】欧洲央行、英国央行及日本央行官方日程确认本周将公布政策决定；原报道所述美元高位尚未核实。",
+      "insight": "【F/P1】英国央行与欧洲央行均计划12月17日公布决议，日本央行计划12月18日公布决定。【I】同一周多家央行密集议息，欧元、英镑和日元相对美元的利率预期可能分别调整；即使美元对其中一种货币走强，也不代表对其他货币同步走强。",
+      "business": "同时经营欧洲、英国及日本站点的企业，可按各币种实际回款日、美元采购付款日和当地费用分别测算净敞口。跨币种统一报价的企业尤其需检查周四至周五连续政策事件期间的报价有效期与毛利缓冲。",
+      "watch": "欧洲央行12月17日14:15 CET公布决定、14:45举行记者会；英国央行同日公布会议纪要；日本央行18日公布决定。关注实际政策与此前预期的差异；若结果已充分计价，汇率反应可能有限或反向。【U】媒体全文无法访问，未核实美元指数水平及盘中归因。英国央行：https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates；日本央行：https://www.boj.or.jp/en/about/calendar/；独立日程参考：https://www.scotiabank.com/content/dam/scotiabank/sub-brands/scotiabank-economics/english/documents/the-global-week-ahead/globalweekahead20261211.pdf",
+      "status": "primary_checked",
+      "evidence": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
     }
   }
 }
