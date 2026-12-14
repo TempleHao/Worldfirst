@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "model_version": "reputation-v1.1",
-  "generated_at": "2026-12-13T21:33:42.637152+00:00",
+  "generated_at": "2026-12-14T14:02:26.272655+00:00",
   "scope": "九家跨境支付公司，收录新闻和有限公开社交线索；不是平台全量覆盖",
   "limitations": [
     "当前仅分析标题和摘要，缺少正文、评论、浏览量和真实互动数据",
@@ -12,30 +12,30 @@
     "没有历史完整覆盖基线，不计算可信的同比/暴增百分比"
   ],
   "overview": {
-    "articles": 180,
-    "events": 117,
+    "articles": 175,
+    "events": 113,
     "sentiment": {
-      "中性": 180
+      "中性": 175
     },
     "crisis": {
-      "一般": 117
+      "一般": 113
     },
     "needs_review": 0,
     "high_risk_verified_events": 0
   },
   "events": [
     {
-      "id": "event-7e1aea61a5bb",
-      "company": "lianlian",
-      "headline": "连连数字(02598.HK)：翌日披露报表内容摘要_公告简述_数据解析 - 证券之星",
-      "date": "2026-12-12",
+      "id": "event-75767351919a",
+      "company": "worldfirst",
+      "headline": "万里汇成为Shopee官方认证支付伙伴 - 移动支付网",
+      "date": "2026-12-14",
       "risk_level": "一般",
       "risk_score": 0,
       "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
+      "independent_publishers": 2,
+      "publisher_count": 2,
       "official_sources": 0,
-      "mention_count": 1,
+      "mention_count": 3,
       "source_platforms_observed": [
         "news_web"
       ],
@@ -50,7 +50,9 @@
         "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
       ],
       "items": [
-        "search-4b78ca60689494106e"
+        "search-37a9901bb4167cb3e9",
+        "search-ce9365d1c4df48656b",
+        "search-b1a52e31900def36da"
       ]
     },
     {
@@ -80,6 +82,35 @@
       ],
       "items": [
         "social-index-59b0a6d04509627cef11"
+      ]
+    },
+    {
+      "id": "event-7e1aea61a5bb",
+      "company": "lianlian",
+      "headline": "连连数字(02598.HK)：翌日披露报表内容摘要_公告简述_数据解析 - 证券之星",
+      "date": "2026-12-12",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-4b78ca60689494106e"
       ]
     },
     {
@@ -230,6 +261,35 @@
       ]
     },
     {
+      "id": "event-7b0d155cb920",
+      "company": "worldfirst",
+      "headline": "【券商聚焦】万里汇：中国鞋服出口转向品牌出海与柔性快反-证券之星 - 证券之星",
+      "date": "2026-12-09",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-1a0ba39320e0414028"
+      ]
+    },
+    {
       "id": "event-d53fda8ec7fb",
       "company": "lianlian",
       "headline": "连连数字(02598.HK)12月9日耗资30万港元回购12.5万股 - TradingView",
@@ -257,35 +317,6 @@
       "items": [
         "search-82a5940c2873f9ac85",
         "search-3299ef73f3a7183b64"
-      ]
-    },
-    {
-      "id": "event-7b0d155cb920",
-      "company": "worldfirst",
-      "headline": "【券商聚焦】万里汇：中国鞋服出口转向品牌出海与柔性快反-证券之星 - 证券之星",
-      "date": "2026-12-09",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-1a0ba39320e0414028"
       ]
     },
     {
@@ -3159,35 +3190,6 @@
       ]
     },
     {
-      "id": "event-f3d6225620d9",
-      "company": "lianlian",
-      "headline": "连连数字(02598)11月9日斥资29.94万港元回购9.6万股 - 凤凰网",
-      "date": "2026-11-09",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-2b4e936abe2de45f36"
-      ]
-    },
-    {
       "id": "event-60a88de68847",
       "company": "worldfirst",
       "headline": "双11不只是买买买，也是把心意“寄回家”的好时机🏠在新加坡赚新币，想转给爸妈、还国内账单、给孩子交学费——以前最怕：汇率看不懂、排队久、到账慢、私下换汇不踏实⚠️——📱万事通亲测超安全跨境汇款App：万里汇WorldFirst​✅️蚂蚁国际旗下，和支付宝同属✅️ - 新浪网",
@@ -3214,6 +3216,35 @@
       ],
       "items": [
         "search-8b704246651f1814cc"
+      ]
+    },
+    {
+      "id": "event-f3d6225620d9",
+      "company": "lianlian",
+      "headline": "连连数字(02598)11月9日斥资29.94万港元回购9.6万股 - 凤凰网",
+      "date": "2026-11-09",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-2b4e936abe2de45f36"
       ]
     },
     {
@@ -3301,154 +3332,6 @@
       ],
       "items": [
         "search-9a16ef2282e3b5382f"
-      ]
-    },
-    {
-      "id": "event-b8e36352eb65",
-      "company": "airwallex",
-      "headline": "币安财务长将离职 支付平台Airwallex高层接任 - KLSE Screener",
-      "date": "2026-11-08",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 2,
-      "publisher_count": 2,
-      "official_sources": 0,
-      "mention_count": 3,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-91c2d29e923fd6fad5",
-        "search-8a135df693856ad162",
-        "search-976bbb77bb2bb8b6fe"
-      ]
-    },
-    {
-      "id": "event-fb75a998167a",
-      "company": "airwallex",
-      "headline": "Binance创纪录失窃案后一周换马 前Airwallex高层空降担任CFO - 香港01",
-      "date": "2026-11-08",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-601c3935f3f9019136"
-      ]
-    },
-    {
-      "id": "event-470ebf286ec3",
-      "company": "airwallex",
-      "headline": "币安换CFO：Kaiser Ng离职，Airwallex前高管Justin Yek接任 - 凤凰网",
-      "date": "2026-11-08",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 2,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-e916b1af9e2a97cfe7",
-        "search-4e994de45a64e96805"
-      ]
-    },
-    {
-      "id": "event-28804fec919e",
-      "company": "airwallex",
-      "headline": "代币化金融产品结算网络Metal完成种子轮融资，Airwallex和Capital49联合领投 - TradingView",
-      "date": "2026-11-08",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-e709b4b52c068068fa"
-      ]
-    },
-    {
-      "id": "event-f26d1c5a9817",
-      "company": "payoneer",
-      "headline": "Payoneer三季度交易量增13% B2B交易加速59% 与Nuvei合并推进至2027年 - 全球定制网",
-      "date": "2026-11-08",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-7bb806a822973c6b2d"
       ]
     },
     {

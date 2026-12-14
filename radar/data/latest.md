@@ -2,6 +2,9 @@
 
 搜索线索未经人工核验。此数据不等于全网舆情覆盖。
 
+- **2026-12-14｜万里汇** 万里汇成为Shopee官方认证支付伙伴 - 移动支付网 [原文](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NcWhNYThHNFVqcGQ1Z1BiRVFLRmU2RTVhb29ycnhYR1ducDc3QWFnc1lYZVY5dUQ0ckJ0aUpCdW9PNzUtV3E5cXYwdF9SMEJ2MUNHX24tMGpIN002VTdMMzJHQQ?oc=5)（unverified）
+- **2026-12-14｜万里汇** 万里汇成为Shopee官方认证支付伙伴 - 电商派 [原文](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MV0pFU2NQZGhlT0Z2cTZCOHY0RExEY3NjejRaVHdOaE5kYmVzcXoySE8wVGUxSUlRdl9qTFMtU2MyXzdNVVNBd3FtZW9LODJVV2pJWVdURndNdHQwOUFCdA?oc=5)（unverified）
+- **2026-12-14｜万里汇** 万里汇成为Shopee官方认证支付伙伴 - 电商派 [原文](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lT1VobFdQa3lnNy1Pcm5SaFFkTm9wOUpvZ29SR09nWGNDVC1CSkxZRE5oemkzZGNCaTZULWxsbWkxbUtWUm1rQmNnTC1sSXdDd2djODdqYTBZTTlMWVY3ZlVVajI?oc=5)（unverified）
 - **2026-12-12｜连连国际** 连连数字(02598.HK)：翌日披露报表内容摘要_公告简… [原文](https://news.google.com/rss/articles/CBMiYkFVX3lxTE93TkQ2aUR5NHp4TE8xM3NRdjhUa1hmMXlIc2p4ZGdkOTM2eHVRdWdzTkYxWU5fYi1rcHhXbXBGZmw4dVhVMF9BWmNBaE5OU3QzZW0tVGh1Rm9lMVlNZEVvOUln?oc=5)（unverified）
 - **2026-12-12｜万里汇** 万里汇提款是属于公转私还是私转私呢？ - 云登指纹浏览器的… [原文](https://news.google.com/rss/articles/CBMia0FVX3lxTFBxak1SS0thcG5qeHlsVlV6NEFyY056bTA1RTZaaldlVjRqWGt0amVxZVpsMXd3ZElaaFRvUTUySElxM1ZHM3d4MlF4aERONFloQkRaV2NtbVB1VWRXZjZLaDRsOElWTjc0amFv?oc=5)（unverified）
 - **2026-12-11｜连连国际** 连连数字：12月11日斥资63.14万港元回购27.85万… [原文](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xbm5TQXlxbElwa0JzeDBiV08yaDJ5TGNxd0pzRGFpVFZRQl9XZXA1cGhhRmRvVmw3M2JFb2w1Q1pYR3NQTHNhZHpFaGR5Z0Z0cmoyT3lkdEVvZXZmVERXS3gySldmUQ?oc=5)（unverified）
@@ -119,6 +122,3 @@
 - **2026-11-18｜连连国际** 连连数字回购20.45万股H股 - www.caiwenn… [原文](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5xdVFfOXFVU2p2TEFOZXNJRFJ3Qm9laTk0dHFxQnF3U3AxZ1FwdHhLN3pUcmQydDJyOVZpSjNMNlhCTlZxZEpSQklTU0VMU09TZHhSSkdGTXNiSnlC?oc=5)（unverified）
 - **2026-11-18｜空中云汇** Airwallex：融资轮次与投资情况 - CryptoR… [原文](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fYlNLOGc0UXZvcVkxUVEwVE1SNHZXLUk5TWQ1Qkw0MHBBTnBGeENDVE9xbU42WjR0aldpX0RsLUxMWGhCQTYyMEpZM0V1dVoyQnJ5UHdiVTJ3NW8?oc=5)（unverified）
 - **2026-11-18｜PingPong** PingPong升级跨境支付解决方案 - 新浪财经 [原文](https://news.google.com/rss/articles/CBMieEFVX3lxTE5zeEZxOWNpMXRRaUo3YWM5ZUdpbk1yZmVVeVpBakpOaHJHdXNGNmR1OUVIU2FyTHBIdmlYTkVtZE1MdTAxZFJZemVGTnJJb0tmNFdGbDJCdVdOQUV1ZU4wTHBMeE1YUERwdVNUVDRVRXhNeDBlclRMVw?oc=5)（unverified）
-- **2026-11-18｜连连国际** 连连数字(02598)11月18日斥资56.35万港元回购… [原文](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ieG8tZmZGd3k5U1ZvTDFHdHowdmFOY0M4WFdWN3lDbk43bFN1SFh3ckEzUjUzS0pWSzBnelRLTmJFbGtHM3U4QVlKZUlnQTJKUk10RUhBQlA3QXdPRUE?oc=5)（unverified）
-- **2026-11-18｜空中云汇** Airwallex空中云汇新加坡金融科技节发布《AI 重塑… [原文](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5td3dZdU5YUG40N1JYNzNZbU9EeE94b1p6TWRoYllaMHF1R2ExQmoySXZGaENWSkhzZWw2T3hSempjeFd5Q1d4VUdkZmp2SkNRUzRJdjJB?oc=5)（unverified）
-- **2026-11-18｜连连国际** 连连数字荣膺福布斯中国“全球化物流行业服务商”荣誉_滚动新… [原文](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wWC1iYzlGTHNOYlpKU0NRaGJRX216UDlMbGNnSnRoS3JKWjNrWXZEWmdYRnVnOWZVOW9ZV0tHTElmMXVSREpicE5FSU9QSDdtb04wMUo4RzV2eTl2YWJIMA?oc=5)（unverified）

@@ -19,6 +19,99 @@
   },
   "items": [
     {
+      "id": "search-37a9901bb4167cb3e9",
+      "company": "worldfirst",
+      "date": "2026-12-14",
+      "title": "万里汇成为Shopee官方认证支付伙伴 - 移动支付网",
+      "summary": "万里汇成为Shopee官方认证支付伙伴 - 移动支付网",
+      "category": "市场动态",
+      "priority": "normal",
+      "source": "移动支付网",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NcWhNYThHNFVqcGQ1Z1BiRVFLRmU2RTVhb29ycnhYR1ducDc3QWFnc1lYZVY5dUQ0ckJ0aUpCdW9PNzUtV3E5cXYwdF9SMEJ2MUNHX24tMGpIN002VTdMMzJHQQ?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-75767351919a",
+        "distinct_publishers": 2,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
+      "id": "search-ce9365d1c4df48656b",
+      "company": "worldfirst",
+      "date": "2026-12-14",
+      "title": "万里汇成为Shopee官方认证支付伙伴 - 电商派",
+      "summary": "万里汇成为Shopee官方认证支付伙伴 - 电商派",
+      "category": "市场动态",
+      "priority": "normal",
+      "source": "电商派",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MV0pFU2NQZGhlT0Z2cTZCOHY0RExEY3NjejRaVHdOaE5kYmVzcXoySE8wVGUxSUlRdl9qTFMtU2MyXzdNVVNBd3FtZW9LODJVV2pJWVdURndNdHQwOUFCdA?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-75767351919a",
+        "distinct_publishers": 2,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
+      "id": "search-b1a52e31900def36da",
+      "company": "worldfirst",
+      "date": "2026-12-14",
+      "title": "万里汇成为Shopee官方认证支付伙伴 - 电商派",
+      "summary": "万里汇成为Shopee官方认证支付伙伴 - 电商派",
+      "category": "市场动态",
+      "priority": "normal",
+      "source": "电商派",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lT1VobFdQa3lnNy1Pcm5SaFFkTm9wOUpvZ29SR09nWGNDVC1CSkxZRE5oemkzZGNCaTZULWxsbWkxbUtWUm1rQmNnTC1sSXdDd2djODdqYTBZTTlMWVY3ZlVVajI?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-75767351919a",
+        "distinct_publishers": 2,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
       "id": "search-4b78ca60689494106e",
       "company": "lianlian",
       "date": "2026-12-12",
@@ -5374,254 +5467,6 @@
       }
     },
     {
-      "id": "search-91c2d29e923fd6fad5",
-      "company": "airwallex",
-      "date": "2026-11-08",
-      "title": "币安财务长将离职 支付平台Airwallex高层接任 - e南洋",
-      "summary": "币安财务长将离职 支付平台Airwallex高层接任 - …",
-      "category": "AI与产品",
-      "priority": "normal",
-      "source": "e南洋",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Gc0RsOG1xNHV4dENLbGdVcWtvMGhsRFdkYkF6WWd0M2dFVUl3X1BvZW5kVnc4RDJGSk5pQUoxVXhXVnEwRUNKOVNRUjhEQzFac3JPeW9TelBqWFJiNjhmT2ZnZw?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-b8e36352eb65",
-        "distinct_publishers": 2,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-8a135df693856ad162",
-      "company": "airwallex",
-      "date": "2026-11-08",
-      "title": "币安财务长将离职 支付平台Airwallex高层接任 - KLSE Screener",
-      "summary": "币安财务长将离职 支付平台Airwallex高层接任 - …",
-      "category": "AI与产品",
-      "priority": "normal",
-      "source": "KLSE Screener",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQV29ack95aGZFVk5KaW9tYWNhWWIzYl8zemN5QjRVSzJBTFR6UFhvb0QzNHdHbjFmNUplU19hQlFRWGZwYlF1VXlxb3dEUG54TG15MjEyb29YdkFjOUVWOXBodTZmX0ZvcGd3ZXJqVXNxZHdVOUkyMlV5NWl4SWxZNHhCQ3JTQWxyRG1zdzcwN295cW5tLUs5Mk1OVXlBb2ZsWURpQmJGcmJfNVp5WFlvaC1WWkNiSVQ4Nk1wYUJTMXpuX3pCUzR2YlV0TjZyWUF6WFZvTWlsTzJQTHJsZ240clBKcTR5M3hnNnVoUEtnZnFKeVVwWG90ZFdST2p6ZUF6clJmZUlPc3E1NndHMm1MeV9qd2VVYkRNeTdja3R0dnpvYlZVTFo2Um1wNkE?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-b8e36352eb65",
-        "distinct_publishers": 2,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-601c3935f3f9019136",
-      "company": "airwallex",
-      "date": "2026-11-08",
-      "title": "Binance创纪录失窃案后一周换马 前Airwallex高层空降担任CFO - 香港01",
-      "summary": "Binance创纪录失窃案后一周换马 前Airwallex…",
-      "category": "AI与产品",
-      "priority": "normal",
-      "source": "香港01",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQR2w1ZEJHNks3cEd3UVpzc2pkaGxic3J3TTZGLWNEcHZmdXZKVi1Hd2tpUDBDZVZTSjZhVUNRTnJpYk13NG5DR2dYVnhpRm1ZQmhvUGZFcDVTeHFzVGZ6SnRVM1R6N1VZLVJiRVcwVWRUS1RCY0lYWTBwNFY5M2tKNmU3elpMR0ZWX045NEZNbGdPbExsX1lMODBBbjR6anhlYmk0NzBTbWNIdTdzcVVxQVo3azZIbXJEQWdQaWZpdEhycHJodW9VUWhqbGxkX0xZUl9rTVFDUC1NaEZSODkxTUsyRjcwZlNnNWpJem5xQkFBbVpBVmJuY25KMVFpa0ItTG9vSnJ3cXRzZlVJeDJ4Skk2NWFZVjdfU3VGb0xrM1ZzVFRMY291Q1hzNExKUkViZlB4TWxydmZhdDJVSHE2ZENFTDlSaDZQaXZLbFdGc1U1cVZNcU5WekNpQUM0OVpTSWFHR1ktN0JPQUkw?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-fb75a998167a",
-        "distinct_publishers": 1,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-7bb806a822973c6b2d",
-      "company": "payoneer",
-      "date": "2026-11-08",
-      "title": "Payoneer三季度交易量增13% B2B交易加速59% 与Nuvei合并推进至2027年 - 全球定制网",
-      "summary": "Payoneer三季度交易量增13% B2B交易加速59%…",
-      "category": "市场动态",
-      "priority": "normal",
-      "source": "全球定制网",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5CcXZKQW5ocXJfMzlGSlRTMV9LMXFpNXFvZ1Q3czFZaUxXWkQzdmoxZlRtTEFvdDJSbkhlWktYWlVyOVBKSTlkSlN1UGsteGs?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-f26d1c5a9817",
-        "distinct_publishers": 1,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-976bbb77bb2bb8b6fe",
-      "company": "airwallex",
-      "date": "2026-11-08",
-      "title": "币安财务长将离职 支付平台Airwallex高层接任 - KLSE Screener",
-      "summary": "币安财务长将离职 支付平台Airwallex高层接任 - …",
-      "category": "AI与产品",
-      "priority": "normal",
-      "source": "KLSE Screener",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQYzJjVEhmYzdmT2FVNDF6Q3FOTVNPUHZRSFNFdzI3LUNzVnhTbmIzT2Z3ZFoxMW5jNkFWX3F0eDlvUHEwUzJUblBWR29CMHpEeVlESFduZHJtQUFDSkJIUUVDWXJmN1gxd2pEYjFnX0V2ZkhtaGhSLWh4UEhyMEZWcldVVjNNV1JaOUZKdzRFc3ZZUEZ5cGZHVXFwQ05IRTRueHU2djgzY2otbzJlS2hsS0ZndXBmWXQwdXdrcDYyUDd3cTJPQ3JoZnNPV0dxRkZtSXpTWTRSQkg3ZXZVWVpabnZiT3RMNUFqbXRxWHllNzhHTm5xQUVLcXg1N0ZYdG1TRDYtSFZoN2dwYTd1RXRnYTZ3S29rWFhfU1A0MG9Gdk4tR21jck15U2ZrcTg?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-b8e36352eb65",
-        "distinct_publishers": 2,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-e916b1af9e2a97cfe7",
-      "company": "airwallex",
-      "date": "2026-11-08",
-      "title": "币安换CFO：Kaiser Ng离职，Airwallex前高管Justin Yek接任 - 凤凰网",
-      "summary": "币安换CFO：Kaiser Ng离职，Airwallex前…",
-      "category": "AI与产品",
-      "priority": "normal",
-      "source": "凤凰网",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FSk8wMVJqQlAxYmFkM0x3MlBad1hIdm1remphZFViSE8ya3ZhMmpobXBtZG1iY1RQTWZaWDFuZEp5WXhjRnhmS1RJUHBsVGV5MGc?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-470ebf286ec3",
-        "distinct_publishers": 1,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-4e994de45a64e96805",
-      "company": "airwallex",
-      "date": "2026-11-08",
-      "title": "币安换CFO：Kaiser Ng离职，Airwallex前高管Justin Yek接任 - 凤凰网",
-      "summary": "币安换CFO：Kaiser Ng离职，Airwallex前…",
-      "category": "AI与产品",
-      "priority": "normal",
-      "source": "凤凰网",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5fMnlTbEJ5ckNRQjRRU1VwQmVQT24xSnc5RHJUY21SeFJpWnJBTTVrYVRHbUxnMmphUW9Sd0dnSzZBVTE1eTBZZTlXeE4?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-470ebf286ec3",
-        "distinct_publishers": 1,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-e709b4b52c068068fa",
-      "company": "airwallex",
-      "date": "2026-11-08",
-      "title": "代币化金融产品结算网络Metal完成种子轮融资，Airwallex和Capital49联合领投 - TradingView",
-      "summary": "代币化金融产品结算网络Metal完成种子轮融资，Airwa…",
-      "category": "AI与产品",
-      "priority": "normal",
-      "source": "TradingView",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02QUU2V0hENDh6ZjUzOGFjVFQwTTg4d2VHNEJzaWhma3ZJUWQtQS1mc2lUTklKd1lRRmNvV0lhYVRJdXUzRTl6d0FNbk1RbjFjMkhRdnZlUkt0Rkp6T003NG5XdTZ5dw?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-28804fec919e",
-        "distinct_publishers": 1,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
       "id": "social-curated-douyin-xtransfer-20261017",
       "company": "xtransfer",
       "date": "2026-10-17",
@@ -5661,6 +5506,6 @@
       }
     }
   ],
-  "updated_at": "2026-12-13T21:33:38.793819+00:00",
+  "updated_at": "2026-12-14T14:02:22.151176+00:00",
   "coverage_notice": "已核实的历史样本与实验性公开搜索RSS线索；不包含全量社媒数据"
 }
