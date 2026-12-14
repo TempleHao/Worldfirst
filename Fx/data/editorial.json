@@ -954,6 +954,14 @@
       "watch": "关注正式上市确认、经纪商接入、保证金、成交深度和结算规则；若流动性不足或企业回款金额不匹配标准合约，直接交叉工具未必更便宜。香港电台同日报道交叉核对：https://gbcode.rthk.hk/TuniS/news.rthk.hk/rthk/ch/component/k2/1881477-20261214.htm?spTabChangeable=0；原聚合媒体全文未核实。",
       "status": "primary_checked",
       "evidence": "https://www.hkex.com.hk/News/News-Release/2026/2612142news?sc_lang=zh-HK"
+    },
+    "877bdbbbbd4916b0": {
+      "dek": "【F/P2】12月14日英为财情英文对应报道与道琼斯报道均描述美债收益率曲线趋平；中文原文未能打开，盘中点位未独立核实。",
+      "insight": "【I】若长期收益率下降主要反映增长担忧，而短端仍受加息预期支撑，美元可能同时受到避险需求和增长预期下修的相反影响。长债上涨不能直接解释为美联储转向宽松。",
+      "business": "美元浮息贸易融资、固定利率长期借款和外汇远期报价应分别评估。长债收益率下降不保证短期授信成本下降；远期报价还取决于对应期限的两币种利差和基差。",
+      "watch": "关注美国财政部同口径日度收益率曲线及短端政策预期；若通胀再度超预期或期限溢价回升，长端可能反弹。欧洲及日本央行实际决定与预期的差异也可能改变相对利差。独立报道：https://hk.marketscreener.com/news/u-s-treasury-yield-spread-narrows-to-two-year-low-on-prospect-of-more-fed-hikes-2nd-update-ce7850dedb89f720",
+      "status": "secondary_checked",
+      "evidence": "https://www.investing.com/news/forex-news/global-bonds-catch-breath-ahead-of-central-bank-gauntlet-5084684"
     }
   }
 }
