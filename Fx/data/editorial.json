@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T23:23:37.495Z",
+  "updated_at": "2026-12-15T03:29:37Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -962,6 +962,19 @@
       "watch": "关注美国财政部同口径日度收益率曲线及短端政策预期；若通胀再度超预期或期限溢价回升，长端可能反弹。欧洲及日本央行实际决定与预期的差异也可能改变相对利差。独立报道：https://hk.marketscreener.com/news/u-s-treasury-yield-spread-narrows-to-two-year-low-on-prospect-of-more-fed-hikes-2nd-update-ce7850dedb89f720",
       "status": "secondary_checked",
       "evidence": "https://www.investing.com/news/forex-news/global-bonds-catch-breath-ahead-of-central-bank-gauntlet-5084684"
+    },
+    "b787ddc8a0fd196d": {
+      "dek": "12月14日报道关注中国11月经济数据；12月15日10时国家统计局已公布结果，工业增加值同比增长4.6%，社会消费品零售总额同比增长0.5%。",
+      "insight": "官方数据呈现生产与消费增速分化。若内需偏弱促使市场增加宽松预期，人民币利差可能承压；但出口增长及实际结汇需求可能形成反向支撑。尚未核实报道所述离岸汇价及公布后的市场反应。",
+      "business": "出口企业可区分订单增长、实际外币到账和结汇三个环节；进口企业则需同时考虑国内需求与采购付款周期。不能把宏观出口增速直接当作自身美元现金流增速。",
+      "watch": "关注后续银行结售汇数据、人民币中间价与离岸市场反应，以及政策是否回应内需偏弱；统计局工业增速为实际增速，零售为名义增速，不宜直接比较为利润变化。",
+      "status": "primary_checked",
+      "evidence": [
+        {
+          "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966084.html",
+          "title": "国家统计局：12月15日11月份经济运行数据（仅核实后续官方统计，未核实原报道汇价）"
+        }
+      ]
     }
   }
 }
