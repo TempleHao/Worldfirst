@@ -2,9 +2,13 @@
 
 搜索线索未经人工核验。此数据不等于全网舆情覆盖。
 
+- **2026-12-15｜连连国际** 从AI经营到智能支付连连数字携LianLian XWork… [原文](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hMDRZYVcyTVo4LXk0cXp5UDRyTGJzdGNVSUxjZnk2eVJ4eVhvc09keHlsOHF5NTVDWUZOV191QUJfcUJtbFBEX1ZyVHlGYWxnWllJbEpR?oc=5)（unverified）
 - **2026-12-14｜万里汇** 万里汇成为Shopee官方认证支付伙伴 - 移动支付网 [原文](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NcWhNYThHNFVqcGQ1Z1BiRVFLRmU2RTVhb29ycnhYR1ducDc3QWFnc1lYZVY5dUQ0ckJ0aUpCdW9PNzUtV3E5cXYwdF9SMEJ2MUNHX24tMGpIN002VTdMMzJHQQ?oc=5)（unverified）
 - **2026-12-14｜万里汇** 万里汇成为Shopee官方认证支付伙伴 - 电商派 [原文](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MV0pFU2NQZGhlT0Z2cTZCOHY0RExEY3NjejRaVHdOaE5kYmVzcXoySE8wVGUxSUlRdl9qTFMtU2MyXzdNVVNBd3FtZW9LODJVV2pJWVdURndNdHQwOUFCdA?oc=5)（unverified）
 - **2026-12-14｜万里汇** 万里汇成为Shopee官方认证支付伙伴 - 电商派 [原文](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lT1VobFdQa3lnNy1Pcm5SaFFkTm9wOUpvZ29SR09nWGNDVC1CSkxZRE5oemkzZGNCaTZULWxsbWkxbUtWUm1rQmNnTC1sSXdDd2djODdqYTBZTTlMWVY3ZlVVajI?oc=5)（unverified）
+- **2026-12-14｜连连国际** 连连数字(02598)12月14日斥资约101.96万港元… [原文](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tREUwdVVBczBMaUg1MVBXbkt2TkpiMHhDMV85bV9GUlFjWmk0Qk9vUkJfV3NGM2FyMjhPS2R4UlhxZllNcE4tallIaFRCRHNoQnRQdGxUWEc1enRCdHMtQQ?oc=5)（unverified）
+- **2026-12-14｜连连国际** 连连数字(02598)12月14日斥资约101.96万港元… [原文](https://news.google.com/rss/articles/CBMiTEFVX3lxTE8zeGxUdlkwSGltZm5jRVR0bGZMTm5oZ2x4MHM0MklpaWFQd3V0ZmtfY2ZfV3hLQ1FtMVlqY3g3VGdNZTlwU2M5aVB5bF8?oc=5)（unverified）
+- **2026-12-13｜空中云汇** 代币化金融产品结算网络Metal完成种子轮融资，Airwa… [原文](https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yalFrcUFVbDl0SWZibWkxa2lYczc2M3JxNXkxRXJ6WE9yOWxzN0g0WWk0dGg3NzZwWjdMQ1ZRSFQ0YkNLSmp1cnRTMEF5akdIRXlPOEN5amo5UlRoS3VmalRVcVQ2UQ?oc=5)（unverified）
 - **2026-12-12｜连连国际** 连连数字(02598.HK)：翌日披露报表内容摘要_公告简… [原文](https://news.google.com/rss/articles/CBMiYkFVX3lxTE93TkQ2aUR5NHp4TE8xM3NRdjhUa1hmMXlIc2p4ZGdkOTM2eHVRdWdzTkYxWU5fYi1rcHhXbXBGZmw4dVhVMF9BWmNBaE5OU3QzZW0tVGh1Rm9lMVlNZEVvOUln?oc=5)（unverified）
 - **2026-12-12｜万里汇** 万里汇提款是属于公转私还是私转私呢？ - 云登指纹浏览器的… [原文](https://news.google.com/rss/articles/CBMia0FVX3lxTFBxak1SS0thcG5qeHlsVlV6NEFyY056bTA1RTZaaldlVjRqWGt0amVxZVpsMXd3ZElaaFRvUTUySElxM1ZHM3d4MlF4aERONFloQkRaV2NtbVB1VWRXZjZLaDRsOElWTjc0amFv?oc=5)（unverified）
 - **2026-12-11｜连连国际** 连连数字：12月11日斥资63.14万港元回购27.85万… [原文](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xbm5TQXlxbElwa0JzeDBiV08yaDJ5TGNxd0pzRGFpVFZRQl9XZXA1cGhhRmRvVmw3M2JFb2w1Q1pYR3NQTHNhZHpFaGR5Z0Z0cmoyT3lkdEVvZXZmVERXS3gySldmUQ?oc=5)（unverified）
@@ -118,7 +122,3 @@
 - **2026-11-18｜PingPong** PingPong Currentz升级为全球银行服务方案 … [原文](https://news.google.com/rss/articles/CBMiY0FVX3lxTE93T0xLeHJwM1NlTzhlRU1IbkgtYnhZRDNYQm1QOVBiUXlnQnp5Zy1KX2RLMU5HWDIwUDU5UXlKNXhLX0dXMjhCdnpXODI3ZmliQ040TkdRV25LNUFBU3VMbHZGRQ?oc=5)（unverified）
 - **2026-11-18｜连连国际** Visa携手连连数字完成亚太首笔基于支付标记的B2B智能体… [原文](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5GYWs5c2s5QmdRSEl4M2tsdzQtOEhOdjVwREU1TlNKa0ZGaERaTXk3T01YeFczOTJhQkJlYjRnaHRDRUU0MGxBTDdHcHJkdFQxSzRVWlB3dk5ybnBtVFFaNDFabnBJQQ?oc=5)（unverified）
 - **2026-11-18｜连连国际** Visa携手连连数字完成亚太首笔基于支付标记的B2B智能体… [原文](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zZU81djVoaXc2MmZnUEJwYnZ2N2JmZ0VSZVpCSk9HMzZDYkJpb1pnWDh4U04tekY3S1JndHB0Ry1zNDBPem1zeWNwOHU2RGNfMjRnVHZrcUNZQU1ybTl2WGRpZG8?oc=5)（unverified）
-- **2026-11-18｜连连国际** Visa与连连数字合作落地亚太首笔B2B智能体真实交易-3… [原文](https://news.google.com/rss/articles/CBMiXkFVX3lxTFByUHZYYXRFTzNLSnltNEUyejRqdjJTandGaWZTRzFZa3NRSjFGQ3ZsWmtiTWRfUDhpOF9BS2h5NEo0ejlrbU9pZG9ubWtZNXJGbXBVNVNaeUpqbk9BX1E?oc=5)（unverified）
-- **2026-11-18｜连连国际** 连连数字回购20.45万股H股 - www.caiwenn… [原文](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5xdVFfOXFVU2p2TEFOZXNJRFJ3Qm9laTk0dHFxQnF3U3AxZ1FwdHhLN3pUcmQydDJyOVZpSjNMNlhCTlZxZEpSQklTU0VMU09TZHhSSkdGTXNiSnlC?oc=5)（unverified）
-- **2026-11-18｜空中云汇** Airwallex：融资轮次与投资情况 - CryptoR… [原文](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fYlNLOGc0UXZvcVkxUVEwVE1SNHZXLUk5TWQ1Qkw0MHBBTnBGeENDVE9xbU42WjR0aldpX0RsLUxMWGhCQTYyMEpZM0V1dVoyQnJ5UHdiVTJ3NW8?oc=5)（unverified）
-- **2026-11-18｜PingPong** PingPong升级跨境支付解决方案 - 新浪财经 [原文](https://news.google.com/rss/articles/CBMieEFVX3lxTE5zeEZxOWNpMXRRaUo3YWM5ZUdpbk1yZmVVeVpBakpOaHJHdXNGNmR1OUVIU2FyTHBIdmlYTkVtZE1MdTAxZFJZemVGTnJJb0tmNFdGbDJCdVdOQUV1ZU4wTHBMeE1YUERwdVNUVDRVRXhNeDBlclRMVw?oc=5)（unverified）

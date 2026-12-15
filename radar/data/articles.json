@@ -19,6 +19,37 @@
   },
   "items": [
     {
+      "id": "search-6af63f9964a8eef14d",
+      "company": "lianlian",
+      "date": "2026-12-15",
+      "title": "从AI经营到智能支付连连数字携LianLian XWorker亮相亚马逊全球开店跨境峰会- 业界 - 亿邦动力",
+      "summary": "从AI经营到智能支付连连数字携LianLian XWork…",
+      "category": "AI与产品",
+      "priority": "normal",
+      "source": "亿邦动力",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hMDRZYVcyTVo4LXk0cXp5UDRyTGJzdGNVSUxjZnk2eVJ4eVhvc09keHlsOHF5NTVDWUZOV191QUJfcUJtbFBEX1ZyVHlGYWxnWllJbEpR?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-300909ceba87",
+        "distinct_publishers": 1,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
       "id": "search-37a9901bb4167cb3e9",
       "company": "worldfirst",
       "date": "2026-12-14",
@@ -108,6 +139,99 @@
         "score": 0,
         "event_id": "event-75767351919a",
         "distinct_publishers": 2,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
+      "id": "search-c251b7cfa32b1b5a67",
+      "company": "lianlian",
+      "date": "2026-12-14",
+      "title": "连连数字(02598)12月14日斥资约101.96万港元回购46.6万股_经济时评_财经 - 证券之星",
+      "summary": "连连数字(02598)12月14日斥资约101.96万港元…",
+      "category": "市场动态",
+      "priority": "normal",
+      "source": "证券之星",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tREUwdVVBczBMaUg1MVBXbkt2TkpiMHhDMV85bV9GUlFjWmk0Qk9vUkJfV3NGM2FyMjhPS2R4UlhxZllNcE4tallIaFRCRHNoQnRQdGxUWEc1enRCdHMtQQ?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-9c0bf9cf60d1",
+        "distinct_publishers": 2,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
+      "id": "search-a8e820538fb09eac5c",
+      "company": "lianlian",
+      "date": "2026-12-14",
+      "title": "连连数字(02598)12月14日斥资约101.96万港元回购46.6万股 - 凤凰网",
+      "summary": "连连数字(02598)12月14日斥资约101.96万港元…",
+      "category": "市场动态",
+      "priority": "normal",
+      "source": "凤凰网",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8zeGxUdlkwSGltZm5jRVR0bGZMTm5oZ2x4MHM0MklpaWFQd3V0ZmtfY2ZfV3hLQ1FtMVlqY3g3VGdNZTlwU2M5aVB5bF8?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-9c0bf9cf60d1",
+        "distinct_publishers": 2,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
+      "id": "search-7bd79f42db3f04980a",
+      "company": "airwallex",
+      "date": "2026-12-13",
+      "title": "代币化金融产品结算网络Metal完成种子轮融资，Airwallex和Capital49联合领投 - TradingView",
+      "summary": "代币化金融产品结算网络Metal完成种子轮融资，Airwa…",
+      "category": "AI与产品",
+      "priority": "normal",
+      "source": "TradingView",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yalFrcUFVbDl0SWZibWkxa2lYczc2M3JxNXkxRXJ6WE9yOWxzN0g0WWk0dGg3NzZwWjdMQ1ZRSFQ0YkNLSmp1cnRTMEF5akdIRXlPOEN5amo5UlRoS3VmalRVcVQ2UQ?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-144485b67a13",
+        "distinct_publishers": 1,
         "rationale": "未见标题级负面风险线索"
       }
     },
@@ -5312,161 +5436,6 @@
       }
     },
     {
-      "id": "search-f9c905417be82ee437",
-      "company": "payoneer",
-      "date": "2026-11-09",
-      "title": "派安盈：黑五促销提前启动 更考验商家资金周转能力 - 全球定制网",
-      "summary": "派安盈：黑五促销提前启动 更考验商家资金周转能力 - 全球…",
-      "category": "市场动态",
-      "priority": "normal",
-      "source": "全球定制网",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE92b0hzQ2tjYW96cVFTb0U5b3dTSEMwYnRSdy1MQWdaT1lpci0wTGR0c1g1TU0tZWtITWs3QnB2b21aeC1WcU1aY3FhUThqUW8?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-3a8976712fd2",
-        "distinct_publishers": 1,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-8b704246651f1814cc",
-      "company": "worldfirst",
-      "date": "2026-11-09",
-      "title": "双11不只是买买买，也是把心意“寄回家”的好时机🏠在新加坡赚新币，想转给爸妈、还国内账单、给孩子交学费——以前最怕：汇率看不懂、排队久、到账慢、私下换汇不踏实⚠️——📱万事通亲测超安全跨境汇款App：万里汇WorldFirst​✅️蚂蚁国际旗下，和支付宝同属✅️ - 新浪网",
-      "summary": "双11不只是买买买，也是把心意“寄回家”的好时机🏠在新加坡…",
-      "category": "市场动态",
-      "priority": "normal",
-      "source": "新浪网",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1YTG9UbVB1a21sRkdRSHNSY0NFV0w2bEUzbjVoZXBXSWY1dWsxcnB0c054blJtWTlUMFRqUFlHZ2V2T2xwOHBMNHJBMWJpdHpmUS1fdWNZWkp1dXZFQllDRVJNYw?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-60a88de68847",
-        "distinct_publishers": 1,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-2b4e936abe2de45f36",
-      "company": "lianlian",
-      "date": "2026-11-09",
-      "title": "连连数字(02598)11月9日斥资29.94万港元回购9.6万股 - 凤凰网",
-      "summary": "连连数字(02598)11月9日斥资29.94万港元回购9…",
-      "category": "市场动态",
-      "priority": "normal",
-      "source": "凤凰网",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5YSDlUZ05IcWRzNXktM1RlTElCaTZnZ01Dcm9yOEJnZjA4bU9PVk5XcU1YVlFZUnBONGtMN3g5eWd6b0pmeE9jLWlndXg?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-f3d6225620d9",
-        "distinct_publishers": 1,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-a9698acc2e4de63753",
-      "company": "airwallex",
-      "date": "2026-11-09",
-      "title": "独立站收款平台：三类方案、五类痛点与Airwallex空中云汇的能力边界 - 新浪网",
-      "summary": "独立站收款平台：三类方案、五类痛点与Airwallex空中…",
-      "category": "AI与产品",
-      "priority": "normal",
-      "source": "新浪网",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10TUU4SVdXNWxpek5Ld0ZQa3hMSFhvSWlvNUduWDljMlMzclpnUFFpZkFCQ044TVBqNjBkQjlkVVhQRVhreWV1SDNfV3drQWlzc3BMY0xPbFBtbS1IekFWS2RSazEyUk9DTjBTXzNBRllMVHptYS1QS2JtS2xJZUk?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-8080c096e477",
-        "distinct_publishers": 1,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-9a16ef2282e3b5382f",
-      "company": "payoneer",
-      "date": "2026-11-09",
-      "title": "派安盈：黑五促销提前更考验商家资金周转能力| 黑五微访谈- 跨境电商 - 亿邦动力",
-      "summary": "派安盈：黑五促销提前更考验商家资金周转能力| 黑五微访谈-…",
-      "category": "市场动态",
-      "priority": "normal",
-      "source": "亿邦动力",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0xVU9IRnp3NklBMmJIdk9TcTNCcGl4NE5iWkNTdlJ5dG45QjljU3Y5OTItYmVqcWhLZFpucklZdUdmbjU0RGc?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-30c93c6878a9",
-        "distinct_publishers": 1,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
       "id": "social-curated-douyin-xtransfer-20261017",
       "company": "xtransfer",
       "date": "2026-10-17",
@@ -5506,6 +5475,6 @@
       }
     }
   ],
-  "updated_at": "2026-12-14T14:02:22.151176+00:00",
+  "updated_at": "2026-12-15T13:55:35.877631+00:00",
   "coverage_notice": "已核实的历史样本与实验性公开搜索RSS线索；不包含全量社媒数据"
 }
