@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T07:29:09.124Z",
+  "updated_at": "2026-12-15T13:21:11Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -979,6 +979,15 @@
       "watch": "关注加拿大央行后续政策表述、CPI-trim与CPI-median；统计局本期起停止更新CPI-common，历史比较需保持指标一致。下一期CPI定于2027年1月18日公布。路透交叉核验：https://www.investing.com/news/economy-news/canadas-annual-inflation-rate-falls-sharply-to-24-in-november-5085378 。官方核验限于统计数据，不涵盖盘中汇价。",
       "status": "primary_checked",
       "evidence": "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214a-eng.htm"
+    },
+    "a27fd7e5be04bb67": {
+      "title_zh": "美元走强，本周美国经济数据与欧英日央行决议考验利差预期",
+      "dek": "12月15日英为财情报道美元走强，后续美国经济数据与欧洲、英国、日本央行政策成为关注重点；盘中报价未独立核实。",
+      "insight": "【F/P2】已阅读英为财情原报道，路透社同期报道亦关注美元走强及主要央行会议。【F/P1】美国劳工统计局日历确认11月PPI定于12月15日北京时间21:30发布（https://www.bls.gov/schedule/2026/12_sched_list.htm），截至本次编辑尚未到公布时间。【I】若美国价格压力高于预期而其他央行后续指引偏谨慎，美元相对利率预期可能上修；若欧洲或日本政策路径超出预期，则可能抵消。未核实盘中行情、利率期货概率及各因素贡献。",
+      "business": "美元收款且以欧元或日元支付供应商的企业，与欧元或日元收款且以美元支付广告费的企业，面对美元走强时现金流影响相反。年末跨越议息日的报价有效期、付款日及远期合同到期日应分别纳入预算；远期点还受双币种利差及资金供求影响，不能用即期方向替代。",
+      "watch": "关注12月15日美国PPI实际值与预期差、17日欧英央行及18日日银的政策指引。加息预期并非已实施政策；若美国价格压力降温或其他央行更偏紧，美元升势可能缓和。路透同期报道：https://www.reuters.com/world/africa/dollar-one-year-high-pressure-ahead-central-bank-rate-moves-2026-12-15/ 。",
+      "status": "secondary_checked",
+      "evidence": "https://cn.investing.com/news/forex-news/article-3714085"
     }
   }
 }
