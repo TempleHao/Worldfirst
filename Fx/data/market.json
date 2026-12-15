@@ -1,24 +1,20 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-14T14:02:58.363374Z",
-  "last_successful_at": "2026-12-14T14:02:58.363374Z",
+  "attempted_at": "2026-12-15T03:31:22.936972Z",
+  "last_successful_at": "2026-12-15T03:31:22.936972Z",
   "quote_type": "official_daily_reference_not_realtime_or_executable",
   "instruments": [
     {
       "pair": "USD/CNY",
-      "value": 6.680591,
-      "date": "2026-12-11",
+      "value": 6.692022,
+      "date": "2026-12-14",
       "source": "欧洲央行 ECB",
       "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
       "method": "same_day_cross",
       "kind": "official_daily_reference_cross",
-      "change_5_published_days_pct": 0.15,
-      "comparison_date": "2026-12-04",
+      "change_5_published_days_pct": 0.395,
+      "comparison_date": "2026-12-07",
       "points": [
-        {
-          "date": "2026-11-02",
-          "value": 6.64827
-        },
         {
           "date": "2026-11-03",
           "value": 6.672332
@@ -134,24 +130,24 @@
         {
           "date": "2026-12-11",
           "value": 6.680591
+        },
+        {
+          "date": "2026-12-14",
+          "value": 6.692022
         }
       ]
     },
     {
       "pair": "USD/HKD",
-      "value": 7.83281,
-      "date": "2026-12-11",
+      "value": 7.832992,
+      "date": "2026-12-14",
       "source": "欧洲央行 ECB",
       "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
       "method": "same_day_cross",
       "kind": "official_daily_reference_cross",
-      "change_5_published_days_pct": -0.013,
-      "comparison_date": "2026-12-04",
+      "change_5_published_days_pct": -0.012,
+      "comparison_date": "2026-12-07",
       "points": [
-        {
-          "date": "2026-11-02",
-          "value": 7.846113
-        },
         {
           "date": "2026-11-03",
           "value": 7.845961
@@ -267,24 +263,24 @@
         {
           "date": "2026-12-11",
           "value": 7.83281
+        },
+        {
+          "date": "2026-12-14",
+          "value": 7.832992
         }
       ]
     },
     {
       "pair": "EUR/USD",
-      "value": 1.082,
-      "date": "2026-12-11",
+      "value": 1.0754,
+      "date": "2026-12-14",
       "source": "欧洲央行 ECB",
       "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
       "method": "direct_eur_reference",
       "kind": "official_daily_reference",
-      "change_5_published_days_pct": 0.176,
-      "comparison_date": "2026-12-04",
+      "change_5_published_days_pct": -1.022,
+      "comparison_date": "2026-12-07",
       "points": [
-        {
-          "date": "2026-11-02",
-          "value": 1.1216
-        },
         {
           "date": "2026-11-03",
           "value": 1.1179
@@ -400,24 +396,24 @@
         {
           "date": "2026-12-11",
           "value": 1.082
+        },
+        {
+          "date": "2026-12-14",
+          "value": 1.0754
         }
       ]
     },
     {
       "pair": "USD/JPY",
-      "value": 161.201479,
-      "date": "2026-12-11",
+      "value": 161.865352,
+      "date": "2026-12-14",
       "source": "欧洲央行 ECB",
       "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
       "method": "same_day_cross",
       "kind": "official_daily_reference_cross",
-      "change_5_published_days_pct": 0.094,
-      "comparison_date": "2026-12-04",
+      "change_5_published_days_pct": 0.893,
+      "comparison_date": "2026-12-07",
       "points": [
-        {
-          "date": "2026-11-02",
-          "value": 157.899429
-        },
         {
           "date": "2026-11-03",
           "value": 158.287861
@@ -533,24 +529,24 @@
         {
           "date": "2026-12-11",
           "value": 161.201479
+        },
+        {
+          "date": "2026-12-14",
+          "value": 161.865352
         }
       ]
     },
     {
       "pair": "GBP/USD",
-      "value": 1.295731,
-      "date": "2026-12-11",
+      "value": 1.287318,
+      "date": "2026-12-14",
       "source": "欧洲央行 ECB",
       "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
       "method": "same_day_cross",
       "kind": "official_daily_reference_cross",
-      "change_5_published_days_pct": 0.066,
-      "comparison_date": "2026-12-04",
+      "change_5_published_days_pct": -0.865,
+      "comparison_date": "2026-12-07",
       "points": [
-        {
-          "date": "2026-11-02",
-          "value": 1.341948
-        },
         {
           "date": "2026-11-03",
           "value": 1.341083
@@ -666,24 +662,24 @@
         {
           "date": "2026-12-11",
           "value": 1.295731
+        },
+        {
+          "date": "2026-12-14",
+          "value": 1.287318
         }
       ]
     },
     {
       "pair": "AUD/USD",
-      "value": 0.653342,
-      "date": "2026-12-11",
+      "value": 0.648495,
+      "date": "2026-12-14",
       "source": "欧洲央行 ECB",
       "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
       "method": "same_day_cross",
       "kind": "official_daily_reference_cross",
-      "change_5_published_days_pct": -0.532,
-      "comparison_date": "2026-12-04",
+      "change_5_published_days_pct": -1.624,
+      "comparison_date": "2026-12-07",
       "points": [
-        {
-          "date": "2026-11-02",
-          "value": 0.700825
-        },
         {
           "date": "2026-11-03",
           "value": 0.698382
@@ -799,24 +795,24 @@
         {
           "date": "2026-12-11",
           "value": 0.653342
+        },
+        {
+          "date": "2026-12-14",
+          "value": 0.648495
         }
       ]
     },
     {
       "pair": "NZD/USD",
-      "value": 0.539247,
-      "date": "2026-12-11",
+      "value": 0.536546,
+      "date": "2026-12-14",
       "source": "欧洲央行 ECB",
       "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
       "method": "same_day_cross",
       "kind": "official_daily_reference_cross",
-      "change_5_published_days_pct": 0.436,
-      "comparison_date": "2026-12-04",
+      "change_5_published_days_pct": -0.646,
+      "comparison_date": "2026-12-07",
       "points": [
-        {
-          "date": "2026-11-02",
-          "value": 0.562657
-        },
         {
           "date": "2026-11-03",
           "value": 0.562437
@@ -932,24 +928,24 @@
         {
           "date": "2026-12-11",
           "value": 0.539247
+        },
+        {
+          "date": "2026-12-14",
+          "value": 0.536546
         }
       ]
     },
     {
       "pair": "USD/CAD",
-      "value": 1.43475,
-      "date": "2026-12-11",
+      "value": 1.441975,
+      "date": "2026-12-14",
       "source": "欧洲央行 ECB",
       "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
       "method": "same_day_cross",
       "kind": "official_daily_reference_cross",
-      "change_5_published_days_pct": 0.55,
-      "comparison_date": "2026-12-04",
+      "change_5_published_days_pct": 1.425,
+      "comparison_date": "2026-12-07",
       "points": [
-        {
-          "date": "2026-11-02",
-          "value": 1.397379
-        },
         {
           "date": "2026-11-03",
           "value": 1.397531
@@ -1065,24 +1061,24 @@
         {
           "date": "2026-12-11",
           "value": 1.43475
+        },
+        {
+          "date": "2026-12-14",
+          "value": 1.441975
         }
       ]
     },
     {
       "pair": "USD/CHF",
-      "value": 0.859242,
-      "date": "2026-12-11",
+      "value": 0.865352,
+      "date": "2026-12-14",
       "source": "欧洲央行 ECB",
       "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
       "method": "same_day_cross",
       "kind": "official_daily_reference_cross",
-      "change_5_published_days_pct": 0.625,
-      "comparison_date": "2026-12-04",
+      "change_5_published_days_pct": 1.545,
+      "comparison_date": "2026-12-07",
       "points": [
-        {
-          "date": "2026-11-02",
-          "value": 0.819633
-        },
         {
           "date": "2026-11-03",
           "value": 0.81993
@@ -1198,24 +1194,24 @@
         {
           "date": "2026-12-11",
           "value": 0.859242
+        },
+        {
+          "date": "2026-12-14",
+          "value": 0.865352
         }
       ]
     },
     {
       "pair": "USD/SGD",
-      "value": 1.296118,
-      "date": "2026-12-11",
+      "value": 1.298866,
+      "date": "2026-12-14",
       "source": "欧洲央行 ECB",
       "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
       "method": "same_day_cross",
       "kind": "official_daily_reference_cross",
-      "change_5_published_days_pct": -0.019,
-      "comparison_date": "2026-12-04",
+      "change_5_published_days_pct": 0.435,
+      "comparison_date": "2026-12-07",
       "points": [
-        {
-          "date": "2026-11-02",
-          "value": 1.278887
-        },
         {
           "date": "2026-11-03",
           "value": 1.281152
@@ -1331,24 +1327,24 @@
         {
           "date": "2026-12-11",
           "value": 1.296118
+        },
+        {
+          "date": "2026-12-14",
+          "value": 1.298866
         }
       ]
     },
     {
       "pair": "EUR/GBP",
-      "value": 0.83505,
-      "date": "2026-12-11",
+      "value": 0.83538,
+      "date": "2026-12-14",
       "source": "欧洲央行 ECB",
       "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
       "method": "direct_eur_reference",
       "kind": "official_daily_reference",
-      "change_5_published_days_pct": 0.11,
-      "comparison_date": "2026-12-04",
+      "change_5_published_days_pct": -0.158,
+      "comparison_date": "2026-12-07",
       "points": [
-        {
-          "date": "2026-11-02",
-          "value": 0.8358
-        },
         {
           "date": "2026-11-03",
           "value": 0.83358
@@ -1464,24 +1460,24 @@
         {
           "date": "2026-12-11",
           "value": 0.83505
+        },
+        {
+          "date": "2026-12-14",
+          "value": 0.83538
         }
       ]
     },
     {
       "pair": "EUR/JPY",
-      "value": 174.42,
-      "date": "2026-12-11",
+      "value": 174.07,
+      "date": "2026-12-14",
       "source": "欧洲央行 ECB",
       "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
       "method": "direct_eur_reference",
       "kind": "official_daily_reference",
-      "change_5_published_days_pct": 0.27,
-      "comparison_date": "2026-12-04",
+      "change_5_published_days_pct": -0.138,
+      "comparison_date": "2026-12-07",
       "points": [
-        {
-          "date": "2026-11-02",
-          "value": 177.1
-        },
         {
           "date": "2026-11-03",
           "value": 176.95
@@ -1597,24 +1593,24 @@
         {
           "date": "2026-12-11",
           "value": 174.42
+        },
+        {
+          "date": "2026-12-14",
+          "value": 174.07
         }
       ]
     },
     {
       "pair": "EUR/CHF",
-      "value": 0.9297,
-      "date": "2026-12-11",
+      "value": 0.9306,
+      "date": "2026-12-14",
       "source": "欧洲央行 ECB",
       "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
       "method": "direct_eur_reference",
       "kind": "official_daily_reference",
-      "change_5_published_days_pct": 0.802,
-      "comparison_date": "2026-12-04",
+      "change_5_published_days_pct": 0.508,
+      "comparison_date": "2026-12-07",
       "points": [
-        {
-          "date": "2026-11-02",
-          "value": 0.9193
-        },
         {
           "date": "2026-11-03",
           "value": 0.9166
@@ -1730,6 +1726,10 @@
         {
           "date": "2026-12-11",
           "value": 0.9297
+        },
+        {
+          "date": "2026-12-14",
+          "value": 0.9306
         }
       ]
     }
@@ -1740,7 +1740,7 @@
       "ok": true,
       "count": 13,
       "error": null,
-      "last_observation_date": "2026-12-11",
+      "last_observation_date": "2026-12-14",
       "date_fresh": true
     },
     {
