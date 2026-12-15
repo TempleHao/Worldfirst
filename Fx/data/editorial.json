@@ -970,6 +970,15 @@
       "watch": "关注后续银行结售汇数据、人民币中间价与离岸市场反应，以及政策是否回应内需偏弱；统计局工业增速为实际增速，零售为名义增速，不宜直接比较为利润变化。",
       "status": "primary_checked",
       "evidence": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966084.html"
+    },
+    "1db0c42739d58c80": {
+      "title_zh": "加拿大11月CPI创近四年最大环比降幅，加元据报承压",
+      "dek": "【F/P1】加拿大统计局12月14日公布，11月CPI同比由3.1%降至2.4%，未经季调环比下降0.6%；路透调查同比预期为2.6%。",
+      "insight": "【F/P1】汽油价格同比涨幅放缓是主要原因，剔除汽油的CPI同比仍上涨2.0%。【I】若市场因此下调加拿大后续加息预期，而美国利率预期保持较高，加元可能承压；能源价格反弹或进口成本传导则可能抵消这一影响。【X】原报道盘中报价的货币对文字与数值方向存在疑点，故不引用该报价或确认其因果。",
+      "business": "加拿大站点以CAD收款、USD支付广告费或货款时，收入折算压力可能与当地通胀放缓同时出现。可按实际结算周期测算毛利，并将本地运输成本与航空运费分开预算：官方统计显示航空客运价格仍加速上涨，不能由汽油降价推断所有物流成本同步下降。",
+      "watch": "关注加拿大央行后续政策表述、CPI-trim与CPI-median；统计局本期起停止更新CPI-common，历史比较需保持指标一致。下一期CPI定于2027年1月18日公布。路透交叉核验：https://www.investing.com/news/economy-news/canadas-annual-inflation-rate-falls-sharply-to-24-in-november-5085378 。官方核验限于统计数据，不涵盖盘中汇价。",
+      "status": "primary_checked",
+      "evidence": "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214a-eng.htm"
     }
   }
 }
