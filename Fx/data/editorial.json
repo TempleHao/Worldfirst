@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T03:29:37Z",
+  "updated_at": "2026-12-15T07:29:09.124Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -951,7 +951,7 @@
       "dek": "【F/P1】港交所12月14日公告，视市场准备情况拟于2027年3月1日推出港元兑离岸人民币期货。",
       "insight": "【F/P1】每张合约名义金额20万港元，按每港元对应离岸人民币报价，以人民币现金结算。【I】直接交叉货币合约可减少经美元分别管理两段敞口的复杂度，但实际成本取决于流动性、价差和保证金安排，不能据此推断港元或人民币升贬值。",
       "business": "香港主体以港元收款、人民币支付供应商时，可比较新产品与银行远期在金额、账期及资金占用上的适配程度。现金结算不提供实际付款所需本金，境内人民币付款还涉及在岸与离岸价差；保证金及到期错配也可能产生额外资金需求。",
-      "watch": "关注正式上市确认、经纪商接入、保证金、成交深度和结算规则；若流动性不足或企业回款金额不匹配标准合约，直接交叉工具未必更便宜。香港电台同日报道交叉核对：https://gbcode.rthk.hk/TuniS/news.rthk.hk/rthk/ch/component/k2/1881477-20261214.htm?spTabChangeable=0；原聚合媒体全文未核实。",
+      "watch": "关注正式上市确认、经纪商接入、保证金、成交深度和结算规则；若流动性不足或企业回款金额不匹配标准合约，直接交叉工具未必更便宜。香港电台同日报道交叉核对：https://gbcode.rthk.hk/TuniS/news.rthk.hk/rthk/ch/component/k2/1881477-20261214.htm?spTabChangeable=0；原聚合媒体全文未核实。 交易所通告FIC/010/26进一步明确：最终结算采用最后交易日香港时间14时的WMR港元兑离岸人民币即期中间价；企业实际付款时点及银行成交价可能不同，形成结算基差。交易费优惠不包含全部经纪、结算及资金成本。官方通告：https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKFE/2026/20261214_MKS_FIC_010_26_E.pdf#page=3",
       "status": "primary_checked",
       "evidence": "https://www.hkex.com.hk/News/News-Release/2026/2612142news?sc_lang=zh-HK"
     },
