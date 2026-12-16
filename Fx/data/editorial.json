@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T06:21:47.675Z",
+  "updated_at": "2026-12-16T10:26:05Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -1010,6 +1010,15 @@
         "https://www.reuters.com/world/africa/dollar-one-year-high-pressure-ahead-central-bank-rate-moves-2026-12-15/",
         "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261215.pdf"
       ]
+    },
+    "47283e39e042780d": {
+      "title_zh": "欧洲央行议息前欧元区国债收益率趋稳，科技股抛售与通胀压力交织",
+      "dek": "12月16日英为财情报道，欧洲央行决议前欧元区国债收益率相对稳定，市场同时关注避险需求与紧缩预期。",
+      "insight": "【F/P2】已阅读英为财情英文同稿，路透社同日报道亦称市场普遍预期欧洲央行加息；这仍是预期而非已公布决定。【I】避险资金买入国债可压低收益率，而通胀压力可能抬升政策利率预期，两种力量可以同时存在。长端收益率趋稳不代表短端融资成本或欧元汇率也趋稳。",
+      "business": "以欧元收款、美元采购的企业需分别估算欧元回款折算风险与欧元浮息借款重定价成本；即使长期国债收益率回落，短期授信续期成本也未必下降。对欧元报价有效期较长的订单，可按实际收付日期测算利润对汇率与利率的敏感度。",
+      "watch": "关注欧洲央行实际决议及后续政策指引是否偏离既有预期，并区分短端与长端利率变化。若科技股企稳、避险买盘消退，债券收益率可能反弹；若经济活动疲弱使后续紧缩预期下降，则可能出现相反结果。尚未独立核实盘中债券报价及各驱动因素贡献。",
+      "status": "secondary_checked",
+      "evidence": "https://ca.investing.com/news/forex-news/euro-yields-steady-before-ecb-hike-as-ai-rout-counters-us-inflation-sting-5015952"
     }
   }
 }
