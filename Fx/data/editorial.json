@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T13:21:11Z",
+  "updated_at": "2026-12-16T00:28:07Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -988,6 +988,14 @@
       "watch": "关注12月15日美国PPI实际值与预期差、17日欧英央行及18日日银的政策指引。加息预期并非已实施政策；若美国价格压力降温或其他央行更偏紧，美元升势可能缓和。路透同期报道：https://www.reuters.com/world/africa/dollar-one-year-high-pressure-ahead-central-bank-rate-moves-2026-12-15/ 。",
       "status": "secondary_checked",
       "evidence": "https://cn.investing.com/news/forex-news/article-3714085"
+    },
+    "10c9166d88eea733": {
+      "dek": "【F/P1】美国劳工统计局12月15日公布，11月最终需求PPI季调环比下降0.1%，未季调同比上涨5.7%；服务价格环比上涨0.5%。",
+      "insight": "【F/P1】剔除食品、能源和贸易服务的最终需求指数环比上涨0.4%。【I】若服务价格压力使美国利率预期维持高位，美元相对加元的利差支撑可能延续；若市场更重视能源降价及增长风险，则可能反向调整。原中文报道全文无法访问，未核实盘中报价及其因果。",
+      "business": "加拿大站点以加元收款、美元支付广告费或采购款时，可分别核算币种错配和美元融资合同重定价周期。美国PPI运输及仓储服务分项仍上涨，不能用能源降价直接推算物流账单下降。",
+      "watch": "关注美国PCE价格指数、加拿大央行政策指引及能源价格反弹风险。路透调查预期PPI环比下降0.2%，实际降幅较小。独立报道：https://www.reuters.com/markets/us/us-producer-prices-ease-november-amid-lower-energy-prices-2026-12-15/ 。官方核验仅限PPI统计。",
+      "status": "primary_checked",
+      "evidence": "https://www.bls.gov/news.release/ppi.htm"
     }
   }
 }
