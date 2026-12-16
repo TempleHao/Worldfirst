@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-16T19:59:46.513720Z",
-  "last_successful_at": "2026-12-16T19:59:46.513720Z",
+  "attempted_at": "2026-12-16T21:03:36.703263Z",
+  "last_successful_at": "2026-12-16T21:03:36.703263Z",
   "quote_type": "official_daily_reference_not_realtime_or_executable",
   "instruments": [
     {
