@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T13:28:24Z",
+  "updated_at": "2026-12-16T18:25:40.000Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -1028,6 +1028,14 @@
       "watch": "关注欧洲理事会正式任命及新成员履职后的政策沟通。12月15日独立媒体报道欧洲议会已支持行长提名（https://www.eunews.it/en/2026/12/15/the-european-parliament-plenary-session-approves-the-appointment-of-de-cos-as-president-of-the-ecb/），但议会意见不等于最终任命。若新班子延续既有政策框架，交接本身的市场影响可能有限。",
       "status": "primary_checked",
       "evidence": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html"
+    },
+    "0a01227d871bfdf1": {
+      "dek": "12月15日格隆汇报道，禾盛新材全资子公司拟开展上限为2亿美元或等值人民币的外汇套保，董事会已通过，仍待股东会批准。",
+      "insight": "【F/P2】同稿转载的发布时间与索引一致；公司12月16日公告转载及可行性报告显示，子公司出口主要以美元结算，拟使用自有资金，额度可循环使用且任一时点交易金额受上限约束。【I】此举反映单家出口企业管理回款折算风险的安排，不能据此推断人民币方向或全行业结汇需求。",
+      "business": "对美元回款、人民币成本为主的企业，套保额度、实际净美元敞口与已签约金额应分开管理。若客户延迟付款而远期合约到期，企业可能面临临时购汇、展期或资金占用成本；已有美元采购支出也应计入净敞口，避免重复覆盖。",
+      "watch": "关注2027年1月5日股东会审议结果及后续财报披露的衍生品余额、实际回款与交割期限。订单取消或美元支出增加可能降低净敞口；授权金额不能证明实际成交规模。已核对格隆汇同稿转载及公司公告转载，未直接取得巨潮公告原件。",
+      "status": "secondary_checked",
+      "evidence": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80095559&gather=1&id=12764400"
     }
   }
 }
