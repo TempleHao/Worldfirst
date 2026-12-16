@@ -1,6 +1,6 @@
 {
-  "attempted_at": "2026-12-16T10:19:52.856261Z",
-  "last_successful_at": "2026-12-16T10:19:52.856261Z",
+  "attempted_at": "2026-12-16T19:59:46.387513Z",
+  "last_successful_at": "2026-12-16T19:59:46.387513Z",
   "success_count": 8,
   "total_sources": 8,
   "sources": [
@@ -14,8 +14,8 @@
     {
       "name": "美联储·讲话",
       "ok": true,
-      "count": 4,
-      "latest_item_published_at": "2026-11-19T14:25:00Z",
+      "count": 5,
+      "latest_item_published_at": "2026-12-16T14:00:00Z",
       "error": null
     },
     {
@@ -29,7 +29,7 @@
       "name": "英为财情·外汇新闻",
       "ok": true,
       "count": 9,
-      "latest_item_published_at": "2026-12-16T09:28:45Z",
+      "latest_item_published_at": "2026-12-16T19:22:17Z",
       "error": null
     },
     {
@@ -49,19 +49,19 @@
     {
       "name": "国际清算银行·央行讲话",
       "ok": true,
-      "count": 7,
+      "count": 6,
       "latest_item_published_at": "2026-12-16T00:00:00Z",
       "error": null
     },
     {
       "name": "Google新闻·中文外汇聚合",
       "ok": true,
-      "count": 95,
-      "latest_item_published_at": "2026-12-16T09:17:00Z",
+      "count": 96,
+      "latest_item_published_at": "2026-12-16T17:00:55Z",
       "error": null
     }
   ],
-  "article_count": 250,
-  "latest_article_published_at": "2026-12-16T09:28:45Z",
-  "new_article_count": 8
+  "article_count": 255,
+  "latest_article_published_at": "2026-12-16T19:22:17Z",
+  "new_article_count": 21
 }
