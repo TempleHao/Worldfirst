@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T00:28:07Z",
+  "updated_at": "2026-12-16T06:21:47.675Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -996,6 +996,20 @@
       "watch": "关注美国PCE价格指数、加拿大央行政策指引及能源价格反弹风险。路透调查预期PPI环比下降0.2%，实际降幅较小。独立报道：https://www.reuters.com/markets/us/us-producer-prices-ease-november-amid-lower-energy-prices-2026-12-15/ 。官方核验仅限PPI统计。",
       "status": "primary_checked",
       "evidence": "https://www.bls.gov/news.release/ppi.htm"
+    },
+    "60beb5daaaf27972": {
+      "title_zh": "美元冲高后回软，日元与欧元收复部分失地",
+      "dek": "【F/P2】香港电台12月16日06:28（香港时间）报道美元回软，日元和欧元较盘中弱位有所恢复；路透社12月15日报道亦描述美元冲高后回吐部分涨幅。",
+      "insight": "【I】央行决议前的美元回吐提示单边趋势并不稳定。若日本央行的政策指引超出已计入价格的紧缩预期，日元可能获得支持；若实际决定符合预期而美国利率路径仍偏紧，日元反弹可能有限。日本央行12月15日外汇日报仅覆盖其指定观察窗口，不能验证香港电台随后报道的全部盘中行情或因果。",
+      "business": "日本站点以日元收款、美元支付广告或采购费用的企业，可将日元回款与美元应付款按实际到账及扣款日期匹配；日元反弹与回落会对净美元成本产生相反影响。以欧元采购、美元销售的企业则需另行核算欧元应付款，不能用美元指数替代实际结算币对。",
+      "watch": "关注日本央行决议后的政策指引与市场原先预期之差，以及欧美央行决议是否改变相对利率路径。若美元回吐只是决议前仓位调整，反弹可能难以持续；若政策预期实质改变，则需重新评估预算汇率。未独立核实香港电台盘中报价及成交时点，不引用其具体价格。",
+      "status": "secondary_checked",
+      "evidence": "https://news.rthk.hk/rthk/ch/component/k2/1881702-20261216.htm",
+      "evidence_urls": [
+        "https://news.rthk.hk/rthk/ch/component/k2/1881702-20261216.htm",
+        "https://www.reuters.com/world/africa/dollar-one-year-high-pressure-ahead-central-bank-rate-moves-2026-12-15/",
+        "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261215.pdf"
+      ]
     }
   }
 }
