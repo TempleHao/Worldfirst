@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T10:26:05Z",
+  "updated_at": "2026-12-16T13:28:24Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -1019,6 +1019,15 @@
       "watch": "关注欧洲央行实际决议及后续政策指引是否偏离既有预期，并区分短端与长端利率变化。若科技股企稳、避险买盘消退，债券收益率可能反弹；若经济活动疲弱使后续紧缩预期下降，则可能出现相反结果。尚未独立核实盘中债券报价及各驱动因素贡献。",
       "status": "secondary_checked",
       "evidence": "https://ca.investing.com/news/forex-news/euro-yields-steady-before-ecb-hike-as-ai-rout-counters-us-inflation-sting-5015952"
+    },
+    "18002c828e01e2f4": {
+      "title_zh": "欧洲央行对新行长及两名执行委员会成员候选人无异议",
+      "dek": "12月14日欧洲央行公布对三名候选人的正式意见，最终任命仍由欧洲理事会作出。",
+      "insight": "【F/P1】欧洲央行确认对埃尔南德斯·德科斯、洛朗斯·布恩和马库斯·布伦纳迈尔的提名无异议；若完成任命，新行长拟于2027年2月8日履职。【I】人事交接可能改变市场对未来政策沟通的预期，但管理委员会集体决策，资格审查意见不代表新的利率路径，也没有证据证明该公告推动了欧元价格。",
+      "business": "对于2027年一季度有欧元浮息授信续期或跨季度欧元报价的企业，人事交接可列入政策沟通观察日历；预算仍应依据合同重定价日、银行点差及实际收付款币种，而非候选人的身份直接调整汇率假设。",
+      "watch": "关注欧洲理事会正式任命及新成员履职后的政策沟通。12月15日独立媒体报道欧洲议会已支持行长提名（https://www.eunews.it/en/2026/12/15/the-european-parliament-plenary-session-approves-the-appointment-of-de-cos-as-president-of-the-ecb/），但议会意见不等于最终任命。若新班子延续既有政策框架，交接本身的市场影响可能有限。",
+      "status": "primary_checked",
+      "evidence": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html"
     }
   }
 }
