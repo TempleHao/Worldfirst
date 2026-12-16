@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "model_version": "reputation-v1.1",
-  "generated_at": "2026-12-16T08:33:08.122083+00:00",
+  "generated_at": "2026-12-16T21:03:11.424843+00:00",
   "scope": "九家跨境支付公司，收录新闻和有限公开社交线索；不是平台全量覆盖",
   "limitations": [
     "当前仅分析标题和摘要，缺少正文、评论、浏览量和真实互动数据",
@@ -12,13 +12,13 @@
     "没有历史完整覆盖基线，不计算可信的同比/暴增百分比"
   ],
   "overview": {
-    "articles": 174,
-    "events": 112,
+    "articles": 179,
+    "events": 115,
     "sentiment": {
-      "中性": 174
+      "中性": 179
     },
     "crisis": {
-      "一般": 112
+      "一般": 115
     },
     "needs_review": 0,
     "high_risk_verified_events": 0
@@ -32,10 +32,10 @@
       "risk_level": "一般",
       "risk_score": 0,
       "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
+      "independent_publishers": 2,
+      "publisher_count": 2,
       "official_sources": 0,
-      "mention_count": 1,
+      "mention_count": 2,
       "source_platforms_observed": [
         "news_web"
       ],
@@ -50,7 +50,8 @@
         "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
       ],
       "items": [
-        "search-64f1a24e15b6cc7f34"
+        "search-64f1a24e15b6cc7f34",
+        "search-76d32768b18fff8055"
       ]
     },
     {
@@ -81,6 +82,93 @@
       "items": [
         "search-75ccadd5b98787c62c",
         "search-6af63f9964a8eef14d"
+      ]
+    },
+    {
+      "id": "event-ed7d7825f14d",
+      "company": "lianlian",
+      "headline": "当AI开始做生意，连连数字如何重塑竞争力？_公司新闻_财经 - 证券之星",
+      "date": "2026-12-16",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-d363e28beb10c58d3d"
+      ]
+    },
+    {
+      "id": "event-bc3df1a6e03f",
+      "company": "lianlian",
+      "headline": "连连数字（02598.HK）回购52.7万股-证券之星 - 证券之星",
+      "date": "2026-12-16",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-4f5e1c5778cee71dcd"
+      ]
+    },
+    {
+      "id": "event-5803fde575c6",
+      "company": "lianlian",
+      "headline": "连连数字(02598)12月16日斥资约115.52万港元回购52.7万股 - 凤凰网",
+      "date": "2026-12-16",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-48e587fe2784c33168"
       ]
     },
     {
@@ -506,7 +594,7 @@
       "independent_publishers": 1,
       "publisher_count": 1,
       "official_sources": 0,
-      "mention_count": 1,
+      "mention_count": 2,
       "source_platforms_observed": [
         "news_web"
       ],
@@ -521,7 +609,8 @@
         "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
       ],
       "items": [
-        "search-445457343b332ec1de"
+        "search-445457343b332ec1de",
+        "search-f4a8a63caa25341a31"
       ]
     },
     {
