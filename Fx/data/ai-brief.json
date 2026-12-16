@@ -2,44 +2,43 @@
   "schema_version": 1,
   "method": "chatgpt_review_with_cited_sources",
   "reviewed": true,
-  "generated_at": "2026-12-10T00:29:22Z",
-  "coverage": "12月9日美联储决议与2027年政策预测专题；官方声明、官方记者会初步文字稿与路透、美联社交叉核验；未核实盘中汇率。",
+  "generated_at": "2026-12-16T01:24:12.047Z",
+  "coverage": "12月15日美国11月PPI专题；核对美国劳工统计局正式新闻稿及劳工部PDF、路透社报道；关联当期已编辑文章，未核实其盘中汇率及因果。官方原文：https://www.dol.gov/newsroom/economicdata/ppi_12152026.pdf；独立报道：https://www.reuters.com/markets/us/us-producer-prices-ease-november-amid-lower-energy-prices-2026-12-15/",
   "claims": [
     {
       "type": "F",
-      "statement": "美联储12月9日一致通过加息25个基点，联邦基金利率目标区间升至4.00%–4.25%。",
+      "statement": "美国11月最终需求PPI季调环比下降0.1%，未季调同比上涨5.7%；商品价格环比下降1.4%，服务价格上涨0.5%。",
       "grade": "P1",
       "evidence_ids": [
-        "8855bc9babf29b29"
+        "10c9166d88eea733"
       ],
-      "uncertainty": "政策实施与企业合同重定价存在时间差。",
+      "uncertainty": "统计数据可能修订；不代表企业实际采购价格。",
       "counter_evidence": [
-        "加息不意味着所有美元融资合同立即同比例调整。"
+        "剔除食品、能源和贸易服务的最终需求指数环比仍上涨0.4%。"
       ]
     },
     {
       "type": "F",
-      "statement": "美联储主席在官方记者会陈述中确认，2027年底政策利率预测中位数为4.6%。",
-      "grade": "P1",
+      "statement": "10月最终需求PPI环比增幅修订为0.1%；路透调查对11月环比的预期为下降0.2%。",
+      "grade": "P2",
       "evidence_ids": [
-        "0d24312979791744"
+        "10c9166d88eea733"
       ],
-      "uncertainty": "预测发布页未能打开，依据官方记者会初步文字稿及美联社报道；预测不是政策承诺。",
+      "uncertainty": "修订值来自官方新闻稿，预期来自媒体调查，非官方统计。",
       "counter_evidence": [
-        "主席未提交自己的利率点位；未来数据可能改变预测。"
+        "11月降幅小于调查预期，但前月数据同时下修。"
       ]
     },
     {
       "type": "I",
-      "statement": "企业美元资金预算需考虑较高利率情景，但不能由本次加息直接推出美元持续升值。",
+      "statement": "美元融资企业可将服务通胀持续与能源降价分别纳入资金成本和采购预算情景；不能据整体PPI下降推断美元融资利率或汇率必然下降。",
       "grade": "P2",
       "evidence_ids": [
-        "8855bc9babf29b29",
-        "0d24312979791744"
+        "10c9166d88eea733"
       ],
-      "uncertainty": "未核实决议前后市场利率定价和盘中汇率。",
+      "uncertainty": "未核实同期利率期货及盘中汇率；政策传导存在时滞。",
       "counter_evidence": [
-        "加息已有市场预期；通胀降温或增长放缓可能改变未来利率路径。"
+        "能源继续降价、需求走弱或后续通胀降温可能改变利率预期。"
       ]
     }
   ]
