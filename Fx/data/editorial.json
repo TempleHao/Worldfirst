@@ -1036,6 +1036,15 @@
       "watch": "关注2027年1月5日股东会审议结果及后续财报披露的衍生品余额、实际回款与交割期限。订单取消或美元支出增加可能降低净敞口；授权金额不能证明实际成交规模。已核对格隆汇同稿转载及公司公告转载，未直接取得巨潮公告原件。",
       "status": "secondary_checked",
       "evidence": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80095559&gather=1&id=12764400"
+    },
+    "785b0aba9e783ed0": {
+      "title_zh": "美联储监管副主席鲍曼谈美国经济与货币政策前景",
+      "dek": "12月16日，鲍曼表示仍将抑制通胀放在首位，同时关注能源成本回落及人工智能投资融资风险。",
+      "insight": "【F/P1】鲍曼在官方讲话中确认支持上周加息25个基点至4%—4.25%。【O/P1】她认为能源降价可能缓解通胀，数据中心投资融资结构亦可能放大信用收缩风险；这是个人判断，非委员会承诺。【I】若信用利差扩大，即使政策利率不变，企业美元融资仍可能变贵；若需求及通胀随之减弱，后续政策预期也可能调整。",
+      "business": "美元浮息借款企业可将基准利率与银行信用加点分别列入续贷预算；向美国科技产业供货的出口商还需关注客户融资能力、账期延长及订单延期对美元回款的影响。",
+      "watch": "关注1月议息前的12月就业与通胀报告，以及能源成本向运输服务价格的传导、数据中心融资条件。若能源价格反弹或投资需求持续强劲，通胀缓解可能落空。未核验讲话前后盘中汇率，不归因于该讲话。路透社独立报道：https://www.reuters.com/markets/us/feds-bowman-says-closely-watching-inflation-clues-next-rate-move-2026-12-16/",
+      "status": "primary_checked",
+      "evidence": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
     }
   }
 }
