@@ -2,43 +2,43 @@
   "schema_version": 1,
   "method": "chatgpt_review_with_cited_sources",
   "reviewed": true,
-  "generated_at": "2026-12-16T01:24:12.047Z",
-  "coverage": "12月15日美国11月PPI专题；核对美国劳工统计局正式新闻稿及劳工部PDF、路透社报道；关联当期已编辑文章，未核实其盘中汇率及因果。官方原文：https://www.dol.gov/newsroom/economicdata/ppi_12152026.pdf；独立报道：https://www.reuters.com/markets/us/us-producer-prices-ease-november-amid-lower-energy-prices-2026-12-15/",
+  "generated_at": "2026-12-17T18:23:22.083Z",
+  "coverage": "12月17日欧洲央行记者会专题；官方声明英文内容（瑞典语入口）及路透报道；未核验盘中行情。官方：https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.sv.html",
   "claims": [
     {
       "type": "F",
-      "statement": "美国11月最终需求PPI季调环比下降0.1%，未季调同比上涨5.7%；商品价格环比下降1.4%，服务价格上涨0.5%。",
+      "statement": "欧洲央行记者会声明指出此前加息逐步传导至企业借款成本，短期企业信贷增长动能继续减弱。",
       "grade": "P1",
       "evidence_ids": [
-        "10c9166d88eea733"
+        "15e8520af5cd8c4c"
       ],
-      "uncertainty": "统计数据可能修订；不代表企业实际采购价格。",
+      "uncertainty": "为央行对已公布金融数据的描述，不代表单家企业融资报价。",
       "counter_evidence": [
-        "剔除食品、能源和贸易服务的最终需求指数环比仍上涨0.4%。"
+        "央行同时指出自上次会议以来整体金融条件略有放松。"
       ]
     },
     {
-      "type": "F",
-      "statement": "10月最终需求PPI环比增幅修订为0.1%；路透调查对11月环比的预期为下降0.2%。",
-      "grade": "P2",
+      "type": "O",
+      "statement": "欧洲央行认为增长风险仍偏下行，通胀风险仍偏上行但趋于平衡。",
+      "grade": "P1",
       "evidence_ids": [
-        "10c9166d88eea733"
+        "15e8520af5cd8c4c"
       ],
-      "uncertainty": "修订值来自官方新闻稿，预期来自媒体调查，非官方统计。",
+      "uncertainty": "政策机构风险判断，不是确定预测。",
       "counter_evidence": [
-        "11月降幅小于调查预期，但前月数据同时下修。"
+        "能源价格回落或需求减弱可能降低通胀压力。"
       ]
     },
     {
       "type": "I",
-      "statement": "美元融资企业可将服务通胀持续与能源降价分别纳入资金成本和采购预算情景；不能据整体PPI下降推断美元融资利率或汇率必然下降。",
-      "grade": "P2",
+      "statement": "欧洲制造业客户的能源成本和融资压力可能共同影响出口商回款，需与欧元汇兑敞口分别评估。",
+      "grade": "P1",
       "evidence_ids": [
-        "10c9166d88eea733"
+        "15e8520af5cd8c4c"
       ],
-      "uncertainty": "未核实同期利率期货及盘中汇率；政策传导存在时滞。",
+      "uncertainty": "条件性推论，未核验具体客户信用或盘中汇率。",
       "counter_evidence": [
-        "能源继续降价、需求走弱或后续通胀降温可能改变利率预期。"
+        "客户具备成本转嫁能力或融资条件改善时，影响可能减弱。"
       ]
     }
   ]
