@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T18:23:19.372Z",
+  "updated_at": "2026-12-17T21:26:32.095Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -1092,6 +1092,15 @@
       "watch": "关注12月18日ECB工资追踪数据及跨年工资协议；若能源成本下降或工资传导弱于预期，通胀压力可能减轻。未核验记者会前后盘中汇率。独立报道：https://www.reuters.com/markets/europe/lagarde-comments-ecb-press-conference-2026-12-17/",
       "status": "primary_checked",
       "evidence": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.sv.html"
+    },
+    "7204ea9ecef332d7": {
+      "title_zh": "美联储鲍曼：关注能源成本回落与超级智能投资对通胀的影响",
+      "dek": "美联储监管副主席鲍曼12月16日表示支持上周加息，但未来政策仍取决于能源价格、超级智能相关投资及金融条件；BIS于17日转载讲话。",
+      "insight": "【F/P1】官方讲话确认鲍曼支持上周将联邦基金利率目标区间上调25基点至4%—4.25%。【O/P1】她认为劳动力市场并不紧张，能源与超级智能建设相关投入品价格是近期通胀的重要压力来源；她同时指出私人融资利差扩大。【I】若能源成本继续回落且相关投资降温，进一步紧缩的必要性可能减弱；若成本压力持续扩散，美元利率预期可能维持偏高。讲话属于个人政策判断，不是下一次会议决定。",
+      "business": "美元浮息融资企业可将基准利率与银行信用点差分别纳入预算；即使政策利率不再上升，信用点差扩大仍可能推高续贷成本。向美国数据中心产业链供货的企业还需评估客户项目融资能否持续、订单延期与回款风险；美元应收款折算收益不能抵消所有信用风险。",
+      "watch": "关注1月会议前公布的12月就业与通胀报告，以及能源成本回落能否传导至运输服务价格、数据中心项目融资条件是否恶化。若能源价格反弹或投入品价格继续上涨，通胀缓和情景可能落空。BIS页面日期字段为17日，但正文与美联储原文均注明讲话于16日举行；未核验讲话时点的盘中汇率。",
+      "status": "primary_checked",
+      "evidence": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
     }
   }
 }
