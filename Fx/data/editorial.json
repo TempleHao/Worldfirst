@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T01:29:37Z",
+  "updated_at": "2026-12-17T11:28:21Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -1054,6 +1054,13 @@
       "watch": "关注英国、欧洲、日本央行实际决议与会前预期的差异，以及美国后续通胀数据。若美国需求转弱或其他央行政策超预期收紧，美元利差优势可能减弱。未独立核验期货概率计算及盘中价格，不引用其数值。独立报道：https://www.reuters.com/world/africa/dollar-holds-ground-as-traders-brace-more-rate-rises-2026-12-16/",
       "status": "secondary_checked",
       "evidence": "https://news.rthk.hk/rthk/ch/component/k2/1881830-20261217.htm?spTabChangeable=0"
+    },
+    "604b6e68b6029f96": {
+      "dek": "12月17日TradingView聚合标题称离岸人民币隔夜拆息创半个月新高；当日官方定盘尚未取得，暂不确认该高点。",
+      "insight": "【F/P1】财资市场公会公开历史表截至12月16日，显示当日隔夜拆息下降、两周拆息上升。【U】17日原报道全文及官方定盘未取得；不能把前一日数据当成当日证据。【I】两周资金覆盖年末，若该期限相对隔夜持续走高，可能反映跨年资金需求或期限溢价，但不能单凭拆息判断人民币升贬值。",
+      "business": "对香港人民币付款、跨年供应商结算及短期垫资业务，可分别测算当天周转与跨年资金占用，比较实际授信期限、重定价日和掉期报价；不要把隔夜基准直接套用于跨年付款成本。",
+      "watch": "等待17日官方定盘及足够历史序列核对半个月高点；若跨年后两周拆息回落而隔夜仍波动，期限性需求解释更有支持。官方历史表：https://benchmark.tma.org.hk/benchmark/history/cnh-hk-interbank-offered-rate 。未引用未核实的市场数值。",
+      "status": "headline_context"
     }
   }
 }
