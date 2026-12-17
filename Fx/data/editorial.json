@@ -1061,6 +1061,17 @@
       "business": "对香港人民币付款、跨年供应商结算及短期垫资业务，可分别测算当天周转与跨年资金占用，比较实际授信期限、重定价日和掉期报价；不要把隔夜基准直接套用于跨年付款成本。",
       "watch": "等待17日官方定盘及足够历史序列核对半个月高点；若跨年后两周拆息回落而隔夜仍波动，期限性需求解释更有支持。官方历史表：https://benchmark.tma.org.hk/benchmark/history/cnh-hk-interbank-offered-rate 。未引用未核实的市场数值。",
       "status": "headline_context"
+    },
+    "4e94d0047d2bf257": {
+      "dek": "议息前报道关注欧英加息预期；12月17日英国央行实际决定维持利率4%，五票支持维持、四票支持加息。",
+      "insight": "英国央行12月调查的中位预期为加息，实际按兵不动意味着英镑利率预期可能重新定价；但四名委员仍支持加息，不能视为紧缩周期结束。欧央行决议另待官方确认。",
+      "business": "同时以英镑收款、欧元采购的企业，可将两地融资利率与交叉汇率分别纳入报价有效期及毛利压力测算；英国基准利率不变也不意味着银行授信报价不变。",
+      "watch": "关注英国工资、服务通胀及能源成本传导，以及2月会议；若通胀再度超预期，暂停加息带来的利差影响可能逆转。原报道全文未能打开，官方核验仅覆盖英国央行后续决议，不确认报道中的债券行情。",
+      "status": "headline_context",
+      "evidence": [
+        "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+        "https://www.reuters.com/world/uk/view-bank-england-surprises-with-decision-leave-rates-hold-2026-12-17/"
+      ]
     }
   }
 }
