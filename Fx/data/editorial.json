@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T15:29:21.522Z",
+  "updated_at": "2026-12-17T18:23:19.372Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -1083,6 +1083,15 @@
       "watch": "关注年初工资协议、能源价格与银行信贷条件。若能源价格回落且需求转弱，进一步加息的必要性可能下降。未核验决议后的盘中汇率。独立报道：https://www.reuters.com/business/ecb-hike-rates-again-investors-look-ahead-2027-2026-12-16/",
       "status": "primary_checked",
       "evidence": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/shared/pdf/ecb.ds261217~7bd3260d91.en.pdf#page=2"
+    },
+    "15e8520af5cd8c4c": {
+      "title_zh": "拉加德与武伊契奇：欧洲央行货币政策记者会声明",
+      "dek": "12月17日欧洲央行指出，能源冲击已推高企业生产及中间品进口成本，工资和核心通胀的传导目前仍有限。",
+      "insight": "【F/P1】声明指出此前加息正逐步传导至企业借款成本，短期企业信贷增长动能继续减弱。【O/P1】央行认为增长风险偏下行、通胀风险仍偏上行但趋于平衡。【I】若企业吸收能源成本而无法提价，利润及信用条件可能恶化；欧元利率支撑与增长压力可能相互抵消。",
+      "business": "向欧洲制造商供货的企业可将客户信用额度、应收账款期限与欧元汇兑风险分开评估；对能源密集型客户尤其关注成本转嫁能力及续贷条件。",
+      "watch": "关注12月18日ECB工资追踪数据及跨年工资协议；若能源成本下降或工资传导弱于预期，通胀压力可能减轻。未核验记者会前后盘中汇率。独立报道：https://www.reuters.com/markets/europe/lagarde-comments-ecb-press-conference-2026-12-17/",
+      "status": "primary_checked",
+      "evidence": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.sv.html"
     }
   }
 }
