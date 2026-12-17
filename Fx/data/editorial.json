@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T14:26:53.465Z",
+  "updated_at": "2026-12-17T15:29:21.522Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -1074,6 +1074,15 @@
         "https://www.reuters.com/markets/europe/view-ecb-raises-rates-third-time-this-year-2026-12-17/",
         "https://apnews.com/article/59351b1c2d7fcb6d5c946516bd9c9164"
       ]
+    },
+    "1c186776980674c9": {
+      "title_zh": "欧洲央行货币政策决议：三项关键利率上调25个基点",
+      "dek": "12月17日欧洲央行决定加息，存款机制利率将于12月23日起升至2.75%。",
+      "insight": "【F/P1】官方决议确认三项利率同步上调25基点，能源冲击持续时间超出此前判断。【O/P1】工作人员预计2027年总体通胀平均3.1%，属于预测而非实际数据；央行未承诺后续利率路径。【I】若能源成本进一步传导至工资和服务价格，欧元融资条件可能继续收紧；路透会前调查显示本次加息已被广泛预期，不能将决议直接等同于欧元升值。",
+      "business": "欧元浮息借款企业应区分12月23日政策生效日与自身合同重定价日；对欧洲客户提供固定价格及长账期的出口商，还需测算客户融资趋紧造成的回款延迟与能源成本上涨对订单利润的共同影响。",
+      "watch": "关注年初工资协议、能源价格与银行信贷条件。若能源价格回落且需求转弱，进一步加息的必要性可能下降。未核验决议后的盘中汇率。独立报道：https://www.reuters.com/business/ecb-hike-rates-again-investors-look-ahead-2027-2026-12-16/",
+      "status": "primary_checked",
+      "evidence": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/shared/pdf/ecb.ds261217~7bd3260d91.en.pdf#page=2"
     }
   }
 }
