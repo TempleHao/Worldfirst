@@ -1,8 +1,24 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T19:24:19.160702Z",
-  "attempted_at": "2026-12-17T19:24:19.160702Z",
+  "updated_at": "2026-12-17T22:04:47.632991Z",
+  "attempted_at": "2026-12-17T22:04:47.632991Z",
   "articles": [
+    {
+      "id": "93be2cb79eff2ce8",
+      "title": "加元创逾两周最佳单日表现，美元强势暂歇",
+      "url": "https://cn.investing.com/news/forex-news/article-3719562",
+      "source": "英为财情·外汇新闻",
+      "source_url": "https://cn.investing.com/rss/news_1.rss",
+      "published_at": "2026-12-17T19:49:18Z",
+      "topic": "外汇市场",
+      "pairs": [
+        "USD/CAD"
+      ],
+      "verification": "single_source",
+      "time_basis": "publisher_rss",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
     {
       "id": "39dd7edccff73767",
       "title": "美元指數持續走高股市反應完升息了。開始走升- 股市爆料同學會 - CMoney",
@@ -19,7 +35,7 @@
     },
     {
       "id": "15e8520af5cd8c4c",
-      "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement",
+      "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
       "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
       "source": "欧洲央行·官方发布",
       "source_url": "https://www.ecb.europa.eu/rss/press.html",
@@ -236,6 +252,20 @@
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     },
     {
+      "id": "2ae7c71ca91e3de7",
+      "title": "討論牆 | 美元指數創21個月新高 市場估聯準會1月升息機率逾八成 - LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wcTU2STJDb0NDRnBMRFU3LUIzNDhnYUlzMVVSb0hrbEJkNzFNYjE5Y1RKclk1WFdIbjB6dklqU1EwWEFaRVFKUlNjM0VCUjlwRzB0U2ZfOEVWNEQzWGtVV1l4amw?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-17T08:07:47Z",
+      "topic": "外汇市场",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
+    {
       "id": "2afed8d007f42966",
       "title": "外匯速報 - 近月美元指數(DXCON) 大漲0.87%，報106.303元 - TradingView",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XOXN1dERwZWtaeG82SGdYeGd2am5BNy1TRS1idWgwTXFCblM3MEpPOVdSa0tRb19Ya0NOOVBOemQxWHh4Q09ONUxhMVYtWGJobmpPeFVCeVNFMXVuaGRKM2JOQzk?oc=5",
@@ -258,22 +288,6 @@
       "published_at": "2026-12-17T07:00:25Z",
       "topic": "外汇市场",
       "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "41cbc5654653f712",
-      "title": "美元指數衝106.6 狂飆21個月高點！日元貶破162 日銀升息也擋不住！ - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9MdkFnVFBuYTBVLWE3RWw5Ul9JWnI5Z0xFS0JzM0pXNU53VDY3aGlKREV6U3VkTVYyR0pzajZ0ZmlHT2tDaXBwWVROZjhhX1NuTDFv?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-17T06:48:21Z",
-      "topic": "外汇市场",
-      "pairs": [
-        "USD/JPY"
-      ],
       "verification": "aggregated_unverified",
       "time_basis": "aggregator_listing",
       "analysis_mode": "rule_index",
@@ -376,6 +390,20 @@
       "time_basis": "aggregator_listing",
       "analysis_mode": "rule_index",
       "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
+    },
+    {
+      "id": "e5c6c8e14c7f3d92",
+      "title": "討論牆 | 美元指數逼近 106 關卡 聯準會偏鷹預期推升強勢美元資產 - LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtS1kzNmNsRndFMXJheS1xSmdDOUV2ZW45Z1ZjZ1pRNnNLTTh5Z1ZiamM2QlVRcjl4d2hKOFM3Rlk4bS1DUTlBUUtOU2N2Sng3dWIwYkEteFZCT3BiRG9lQ3dLUTc?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-17T04:22:35Z",
+      "topic": "外汇市场",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     },
     {
       "id": "a8c72f88e33eacc1",
@@ -539,6 +567,20 @@
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     },
     {
+      "id": "54be409c58576d07",
+      "title": "討論牆 | 《貴金屬》美元指數上漲 COMEX黃金下跌2.7% - LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wTUFKeU91dTdicV9IMGU4eEZJSkZYMENrS3RRNTBuYnB4RjVoa1drMHBROURfdHlfUWVCQXBKckhSNDB3dU9lRW9KMFZ6d0ttVkpQSHMzaXI5WDJURzJTb01YdHE?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-17T01:39:01Z",
+      "topic": "外汇市场",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
+    {
       "id": "828b3acbdccf478e",
       "title": "美元指數連漲8週 即將收復川普關稅政策以來全部跌幅 - 商傳媒 - SUN MEDIA",
       "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQVk56Q3RsWHU0dFZFd1hBYXc0NDJCcl9PMkd3aEFnc1NrYjNLS2gtT3o5bjdOTGpHQ3VINy1iYTlwbFFpX205RTJvTjh1cE9PcWk2cWk4RUdnT1JPZTRIVmM0T2JxRG55SUpPUmxfRVBiRi12Tm45Q3VPbHUxeHNkTHk0eVM4MTFDTWFDcG0xY1hPdXB3WFNsSl9mRVhZM2hqeUpHcUVWbWVIQXdZcHVhakdTdkd1c21VcWxpMHVULWZVbDhxOHQtNExsX0pHM1NHVzlRa2VROGdQbEhXNlVVdVNqU3RDSUpxR3lVdExScVJLZ09ra3dPOVpBemhuOFd3S25kVzVsaXo4Q04xWmVqejVrU1h4dTMwdFpyZjJVSEZ3anQwWmpMUVZMdE5ZNTZyLUtIZ2VYME5MWlpZb3ozN0g0WDVxLVp5a0RkR2pEdUFHX3V3ZDMxV25lR3JRQkdFQkptRzZXY3lxRWJ5UDFscU03NjNKZWFW?oc=5",
@@ -589,6 +631,22 @@
       "published_at": "2026-12-16T23:44:27Z",
       "topic": "外汇市场",
       "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
+    {
+      "id": "c04c00eb8569ec3d",
+      "title": "美元指數衝106.6 狂飆21個月高點！日元貶破162 日銀升息也擋不住！ - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE13M1A5Mjl3Ykg1aGljLTI1U0plZlI4QTd0Vk1hc1Vpdl9ZelNWMHN3SFNzTDBjTS1IQ3VqZWZJNDhwb2Z2X2V0OFk1LUZxNTg?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-16T23:41:05Z",
+      "topic": "外汇市场",
+      "pairs": [
+        "USD/JPY"
+      ],
       "verification": "aggregated_unverified",
       "time_basis": "aggregator_listing",
       "analysis_mode": "rule_index",
@@ -893,9 +951,9 @@
       "summary": "涉及宏观信息；其外汇影响需结合利差和市场预期核实。"
     },
     {
-      "id": "6ce81e58a7178293",
+      "id": "8e862ba993342db3",
       "title": "美聯儲連續加息預期升温，美元指數創21個月新高 - AAstocks",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMGMxSWtVVXUyWFMtelBVT2hTZm5SZ2JseHhUNFlmU0tZTjB3NmljN2VoTnZsRjg0ZnpHcTFoME9vVlR6bFFwcmlaRllISV9nMHFPd09IaVE4VGNKbUFkRFEwNDVIbzhoMUR4S3VldFlEdkczWld0NW5Sb0laMXl5dXZ3RFM?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQ0MyVC1wQUxFQjI2YW04VVJ0RElXdV9mZHJaMzQzdGRMenp1NmVXa2VDMVdWU3dKV185WlMteWJ0Q0FETFhoT3VJRlVXRmRyR054V25qZlE1UWRyQWF0cXFoQjJsakVSVGxteWMwVVRIUDEwU2ZjLWZUUk00TjBuS2lB?oc=5",
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
       "published_at": "2026-12-16T09:17:00Z",
@@ -921,9 +979,9 @@
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     },
     {
-      "id": "3e77c4ec53f64d74",
+      "id": "0d721323efbd7251",
       "title": "美元指數延續漲勢 美聯儲1月加息預期持續升温 - AAstocks",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTzk0WEZVbENlUkUtWUlOYkFjLURVMnduTkpMTmpUbDd0R0pTYlhrcnhEd3FfekFKSEZBdkJyYTFOS00ta0ZvMUNVTmxEUExObW9Cck9zZ3BXRy15Yi1KMHpRWlZ3Mlk2VFUwUmhzMmphR0RmeWJSRE1QcHRnYjR4U3Jkek8?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4wajVkQzJsaDZmYVVKVkQ4UVhzc1Q5bFNHSUtfdXl4dmxOaV9NRElrQnQweWgzVmMwVHBYeThVcDk1cVNyNDRFUDhHd1dEcVFaeG5pQUlXd0lyVXplZTVmVHZXNkRWS1piSzRQdFMxaw?oc=5",
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
       "published_at": "2026-12-16T07:54:00Z",
@@ -965,9 +1023,9 @@
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     },
     {
-      "id": "5601430f87b9bdbf",
+      "id": "bdda76bcbbc91d63",
       "title": "LGT下調美元兌日元匯率預測 預計日元長期走勢更具支撐 - AAstocks",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaU9GazNzbmdnY2JRMVdwbEdJYkdNMXp2MFNlNHNna0gwSEJPWFFDZU9UM1VleHJ2WEE5T3NaZURaRTRqTDZpb3FzTDk2LXB1R0U2UEtwZEFRQmxqMjh4eXo0TWNtTFU1OEdWa0JGWThqV3VMQjZDU05uQ2IzYWEybE9uYXo?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeXp3eEpRR0VTdlliTmdSU1NPTTBJeGd4MWI3dGtNeW0yZEVsLWdJWGx2Wl9zcEVLM0lLYS1XT0gxTmRxdmVhSUhPMklaUFBJQ1dKQW5uT0JLdk94TWpCOElGbl9xcEhyLXRrZUxsZDR4MXBmal9ZNnkxUk9SNmZZaEl3?oc=5",
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
       "published_at": "2026-12-16T05:52:00Z",
@@ -1778,12 +1836,12 @@
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     },
     {
-      "id": "571bc281b1b12c86",
+      "id": "e9bbe2025a8997f6",
       "title": "離岸人民幣：CNH同業拆息利率多數下跌，一周期拆息創逾三周新低 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9LV3pNZGlKTzBWenBnemJOUDk5aWtjdUZYb0VMOFdQOFpKbnVmTTVZVk5QSE92d0hXYzBkZXZCTDZvQ21vUGFLU3VaTjB4S1hjZm9MR0VsOFBRNGdTV2c2YklRNnU1V1dlbVRVdUcwcDNTVzNoZnQw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9tOXU0OTVyWUM2ZWsxSXQ3Yjgxa2U3VF9nYzRXZURsVEZkTlRpS2pfQmd1VXJfN3pXQ2gtQjgzR3RwWjhFRXJCbDdqX1hMRWVuQU83Y0h2Qy0wTE9RVWN0WDBYR0h0cnhFd0VlMjBDcEVnQkdlcWlISQ?oc=5",
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-15T03:24:12Z",
+      "published_at": "2026-12-15T03:24:00Z",
       "topic": "货币政策",
       "pairs": [
         "USD/CNH"
@@ -2118,6 +2176,20 @@
       "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
     },
     {
+      "id": "e86732da1041c9f0",
+      "title": "隔夜美股 | 三大指數下跌 英偉達(NVDA.US)跌至年內新低 美元指數創21個月新高 作者 智通財經 - Investing.com 香港 - 股市報價& 財經新聞",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBncWc5UExhdWFtTmVReGxrdXFlV3hsVWRTZ2hyYkc3WGlZaHNPZXpoT0xrODY5M0RfQzdtUHRHTVlKbTdfN1JvVThubElKV2cyQWZ1cUFYRFZHdGlYRnRRems5M2trbzl4akw0UkFrZV8?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-14T22:47:28Z",
+      "topic": "外汇市场",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
+    {
       "id": "3a14509aa58ec947",
       "title": "美元指數逼近106關鍵關卡 多頭ETF週一盤中微幅走高 - 商傳媒 - SUN MEDIA",
       "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQYkFLdXhnSnNIcVlubVM2SlFyeDB2eHFNVldLLTFtMVlvaGhnc1VIYV9zTTh5T2hIbmlUM3pUTmJmZEdqby0tMU1GUXFZNGpXeDc0T0VzNzBZa2x6a2FjME5xX2puNGxMeHdDalhtRHBSNlhHWTZMVHYtcnNlakhNUXAxYW03WUxNOTJYeTJ5bS1lUm9WRXVaaTFLMFdvQkdYd0ZnVHFVd3lGalVvbHNyOHFnRjUwbUI5Nk9FWXd6UE1YRWw0UkZSVmItNUViMTNvVDVVVW9BSlY0VmNyZnN4ZnJNRmtFNTM0bTNIT285ZFIzS3ZRcU90QWdtT1RiZzJoSk8wQUs2V1BDR0o2TE5NYUZaOUFMUGFNeUU4TUwzVDZURldmdGY3dnU5LXpXY0VIallXdVRjZ2VDeTNXZGFXc3NzbzhZUWVERDhrMm9YTTJLdkNMbjFWOUZNbw?oc=5",
@@ -2174,9 +2246,9 @@
       "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
     },
     {
-      "id": "b2086d1f25fe32a8",
+      "id": "d0c90968862b2017",
       "title": "《貴金屬》美元指數上漲 COMEX黃金下跌1.6% - MoneyDJ",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE04b2tuZVg0N08zWFI2SlptVkdyYmNxbE5NUzBTRVBMX2hxQWVQTnloeDRaTGNFZm9rMEV4cmdMSGl4QUVQdllveXFVY1hHY0Z3dFFCN3ZQSGRuM2xSZzVfNXNvZk1CWGFENGoweDdnSUtkZkV5S1VzVA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUHhnT1FGYk8yajI3VmxrVjJ6SnNQTEI0ODJfZkVZSFRHenNTT0l5NzNfTFo2TlFLUTZhenJldlZGbTN1Y0M2aFV2S1ZpclZiUzd6eTR4VWVBdW0tSWM1Y2YxV3FvODd2QVI2X0hCUWh5d1RYQUkyUGFMQ2lvR2lWOENsanFiY1RvT0ctbkdwWXQydw?oc=5",
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
       "published_at": "2026-12-14T22:16:00Z",
@@ -3804,78 +3876,6 @@
       "time_basis": "aggregator_listing",
       "analysis_mode": "rule_index",
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "c14e6b49ebaf1c01",
-      "title": "《全球匯市》美元指數勢創去年5月來最大單日漲幅，受加息預期刺激 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5OWXM0TG5jQ2V0ZzhtdGlNcUphMEoyV243cGhBRGhuM01hdFZoTEM4T2p6cktaOG9xckRJREprUGZKMlFET3pIQ1JGYW1kd2VQWWlrUmhhSHR1RE9kQk9tYTk3QVBpdU9vR0o1dGF3SlBWY28za0hmQg?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-10T21:10:54Z",
-      "topic": "货币政策",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
-    },
-    {
-      "id": "f3fe09c0a23d9058",
-      "title": "聯準會升息預期升溫 美元指數創數月新高強勢走高 - 民視新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jVnB3UlFSRzJROEpZdWp5VF9IQzdXMVAwUkFyUWZORHFTVzBuaWJhT0NUeGQtSzY2MGliYjVjUnU1czRreWtwSWJEcFpobklMVkUyS0g5X1QwS0JMaGJ1UA?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-10T21:05:03Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "00061d99d28d4600",
-      "title": "聯準會升息預期升溫 美元指數創數月新高強勢走高 - 民視財經網",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEZHpPTlFEZjd1bS15S1JUbExiLXZvbzhZZXNPeVhpeXByQ3VtZXhOQmRnTTk3eUZCMFB0ZjlrdFpCN0dfUnVZNHZjdWR1czd6RzVIbG82U1RZb1dwMWg5dWpmNGc1QQ?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-10T21:05:03Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "7c9e6c995bf934c4",
-      "title": "詳訊：東京匯市日元匯率在161前半區間波動 - 共同網",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1lbXpNcUNKYm9VU18zZEpIRFlia1AwUXdWYTh1QjRURVRzbjZ5RWhQMW43QVVFaUI5cmQxTm9QbGRxVW1FVmotTUh3Y19sc0gxUHZabTVCTW0?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-10T19:55:05Z",
-      "topic": "外汇市场",
-      "pairs": [
-        "USD/JPY"
-      ],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "c708ec44efd7d4f9",
-      "title": "焦點速報 - 美元指數(DXY) 大漲1%，報105.695點 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nZkdwMXRzMVQ0QTJncngzZlo5dUw2T0FIbFRBTmVTdjlCUk9SYXBFQkU2MUpCSGlIMnNkWG5BQlVRMTdXMFZrS0RmME91eERCNy1tZE40VDVzZjRhYlpvaWktTEw?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-10T19:50:20Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     }
   ],
   "sources": [
@@ -3904,7 +3904,7 @@
       "name": "英为财情·外汇新闻",
       "ok": true,
       "count": 10,
-      "latest_item_published_at": "2026-12-17T09:43:15Z",
+      "latest_item_published_at": "2026-12-17T19:49:18Z",
       "error": null
     },
     {
@@ -3931,13 +3931,13 @@
     {
       "name": "Google新闻·中文外汇聚合",
       "ok": true,
-      "count": 92,
-      "latest_item_published_at": "2026-12-17T14:42:59Z",
+      "count": 91,
+      "latest_item_published_at": "2026-12-17T13:00:25Z",
       "error": null
     }
   ],
-  "latest_article_published_at": "2026-12-17T14:42:59Z",
-  "new_article_count": 8,
+  "latest_article_published_at": "2026-12-17T19:49:18Z",
+  "new_article_count": 11,
   "analysis_mode": "rule_index",
   "window_hours": 168,
   "ai_brief": null,
