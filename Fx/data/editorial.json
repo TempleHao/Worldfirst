@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T18:25:40.000Z",
+  "updated_at": "2026-12-17T01:29:37Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -1045,6 +1045,15 @@
       "watch": "关注1月议息前的12月就业与通胀报告，以及能源成本向运输服务价格的传导、数据中心融资条件。若能源价格反弹或投资需求持续强劲，通胀缓解可能落空。未核验讲话前后盘中汇率，不归因于该讲话。路透社独立报道：https://www.reuters.com/markets/us/feds-bowman-says-closely-watching-inflation-clues-next-rate-move-2026-12-16/",
       "status": "primary_checked",
       "evidence": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
+    },
+    "e822d8f330974824": {
+      "title_zh": "美元走强，利率期货反映市场对美联储下月加息的预期升温",
+      "dek": "香港电台12月17日早间报道，美元走强，交易员对美联储下一次会议加息的预期升温。",
+      "insight": "【F/P2】香港电台原文与12月16日路透报道均提及利率期货反映的加息预期升温；该预期不是美联储决议，也不是客观概率保证。【I】若进一步加息已被市场充分计价，即使最终加息，美元也未必继续走强；英国、欧洲及日本央行政策相对变化同样可能改变利差。",
+      "business": "以欧元销售、美元采购的企业可分别测算欧元收入折算后的美元采购覆盖率与美元借款续期成本；若客户报价有效期跨越多家央行议息日，需评估固定报价下毛利对汇率变化的敏感性。",
+      "watch": "关注英国、欧洲、日本央行实际决议与会前预期的差异，以及美国后续通胀数据。若美国需求转弱或其他央行政策超预期收紧，美元利差优势可能减弱。未独立核验期货概率计算及盘中价格，不引用其数值。独立报道：https://www.reuters.com/world/africa/dollar-holds-ground-as-traders-brace-more-rate-rises-2026-12-16/",
+      "status": "secondary_checked",
+      "evidence": "https://news.rthk.hk/rthk/ch/component/k2/1881830-20261217.htm?spTabChangeable=0"
     }
   }
 }
