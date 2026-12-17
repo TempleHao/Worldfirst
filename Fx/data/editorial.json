@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T11:28:21Z",
+  "updated_at": "2026-12-17T14:26:53.465Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -1063,14 +1063,16 @@
       "status": "headline_context"
     },
     "4e94d0047d2bf257": {
-      "dek": "议息前报道关注欧英加息预期；12月17日英国央行实际决定维持利率4%，五票支持维持、四票支持加息。",
-      "insight": "英国央行12月调查的中位预期为加息，实际按兵不动意味着英镑利率预期可能重新定价；但四名委员仍支持加息，不能视为紧缩周期结束。欧央行决议另待官方确认。",
-      "business": "同时以英镑收款、欧元采购的企业，可将两地融资利率与交叉汇率分别纳入报价有效期及毛利压力测算；英国基准利率不变也不意味着银行授信报价不变。",
-      "watch": "关注英国工资、服务通胀及能源成本传导，以及2月会议；若通胀再度超预期，暂停加息带来的利差影响可能逆转。原报道全文未能打开，官方核验仅覆盖英国央行后续决议，不确认报道中的债券行情。",
+      "dek": "12月17日议息前报道关注欧英加息预期；随后英国央行维持利率4%，路透社及美联社报道欧洲央行加息25基点至2.75%。",
+      "insight": "【F/P1】英国央行以5比4维持利率；【F/P2】路透社及美联社报道欧洲央行如预期加息，官方决议正文尚未取得。【I】欧英政策结果分化，英镑相对欧元的短期利率支撑可能减弱，但欧央行加息已有预期，实际汇率还取决于后续政策路径及风险偏好。",
+      "business": "英镑收款、欧元采购的企业可分别测算英镑收入兑换欧元的成本及欧元浮息借款重定价；若收付款币种不同，即使两笔业务均不涉及美元，也存在交叉汇率敞口。",
+      "watch": "关注欧央行正式决议与预测、英国2月会议及两地工资和服务通胀。若欧洲增长转弱或英国再度加息，利差预期可能逆转。原报道全文未能打开，不确认其债券行情；未用12月16日参考汇率解释17日决议。",
       "status": "headline_context",
       "evidence": [
         "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
-        "https://www.reuters.com/world/uk/view-bank-england-surprises-with-decision-leave-rates-hold-2026-12-17/"
+        "https://www.reuters.com/world/uk/view-bank-england-surprises-with-decision-leave-rates-hold-2026-12-17/",
+        "https://www.reuters.com/markets/europe/view-ecb-raises-rates-third-time-this-year-2026-12-17/",
+        "https://apnews.com/article/59351b1c2d7fcb6d5c946516bd9c9164"
       ]
     }
   }
