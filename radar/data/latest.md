@@ -2,6 +2,7 @@
 
 搜索线索未经人工核验。此数据不等于全网舆情覆盖。
 
+- **2026-12-17｜连连国际** 连连数字（02598.HK）回购27.95万股-证券之星 … [原文](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NRTBhQTdNX01qMHJQWE44VmZiU0ltaEsxSmxRNDAzUDlNVHNCTEFlby1XLTdDbF9MQ09qQzV4cXVXb2ZPQUZyUFJIaVdVcXRZd2t6ZXhfZmprZ2dxY3c?oc=5)（unverified）
 - **2026-12-16｜派安盈** 派安盈亮相亚马逊全球开店跨境峰会，以AI赋能金融全栈助力商… [原文](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5LQXVJc21sNzBuR0xzaE9iR0x4eTdGMEFhY2h3TFpCUld2ek1hanhNUUlwZVJYTWJzSnlMaXN2TXlIRzJIbkEzTGFrRFdNUkVxenhRS0ZBX24tVWlHcVhDalJ3SQ?oc=5)（unverified）
 - **2026-12-16｜连连国际** 从AI经营到智能支付，连连数字携LianLian XWor… [原文](https://news.google.com/rss/articles/CBMifEFVX3lxTE5haDM2dzFDaW54dHQ5dUxyVXFQbDB5Rl90cUhhX2JlaGlwTFNrQ3BGSC15Sk1PZDljdWtJT3dSLURZVEVUOURSS3dvS1JRTFhqLWtJczkzSFBlVlhyeVFtNFk0VXRLakliYnNQZFlvaU0wQkw5SlVxbmxmQ0I?oc=5)（unverified）
 - **2026-12-16｜派安盈** 派安盈亮相亚马逊全球开店跨境峰会，以AI赋能金融全栈助力商… [原文](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ia1dKYVljbU40eGI2LTJsbEp1TVZzd29jZzNaNVgzajlYUm8tckJJOFhtRXdzSGJKaG9fQ2JHcTBQT0xUbzVHQ0kwZkhFWng3dGhRejMwZC1GbWw3d2dGdg?oc=5)（unverified）
@@ -121,4 +122,3 @@
 - **2026-11-19｜连连国际** Visa携手连连数字完成亚太首笔基于支付标记的B2B智能体… [原文](https://news.google.com/rss/articles/CBMibkFVX3lxTE50SThDei1hYTdrSWFpeDlrb1dIdWVha2JYaUtLLXhKNjcxOC15S2Uza1FyckZfaDloVGl6UlhFT00xdW1WT1dyRTZpbVdiWjVmTmlrTG90M1hQekg4c1dlU2FacDUxUzlKTjJhbkh3?oc=5)（unverified）
 - **2026-11-19｜派安盈** 拉美采购需求直达中国产业带，派安盈搭建对接渠道助力出海企业… [原文](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwNDIzUm9OSFR5NHdDSXRHZVNZUnVjSWw5ZnBFWXMta3NOamRPMmpvdFA1WmJjSXFVQWFvNm53RFowOERPVjdJYTYtY3dRUlFZZTk1dDlZMWFpMGZfcDhYVmpQR0o?oc=5)（unverified）
 - **2026-11-19｜XTransfer** XTransfer与越南VPBank、SmartPay达成… [原文](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9oWUM5Q0RVMDA5R2ZVTmp3WVZfVHBFOEpQRzk0SEhnVkhEU0taRnRfWi1QVEwtaDczMHd2SThfeWdmUEZnWlNKblBTNzMyb3FiR3UxRUVJcWJuYjZSa09VVWFpcw?oc=5)（unverified）
-- **2026-11-19｜XTransfer** XTransfer与VPBank、SmartPay在202… [原文](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBNWXZQc1c2QUY0UXdQUUFVTC0yZU5ycFVTYmczN21YZEpILW9UczZWUlhQZmUzSGc2S3ZzMlVVQUF0Um9VZVZvRWZIZFZZMTVKcTlyX2ttMnc?oc=5)（unverified）
