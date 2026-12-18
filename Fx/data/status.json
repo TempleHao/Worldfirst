@@ -1,6 +1,6 @@
 {
-  "attempted_at": "2026-12-18T05:21:43.506785Z",
-  "last_successful_at": "2026-12-18T05:21:43.506785Z",
+  "attempted_at": "2026-12-18T08:10:58.454786Z",
+  "last_successful_at": "2026-12-18T08:10:58.454786Z",
   "success_count": 8,
   "total_sources": 8,
   "sources": [
@@ -42,7 +42,7 @@
     {
       "name": "日本央行·官方发布",
       "ok": true,
-      "count": 15,
+      "count": 14,
       "latest_item_published_at": "2026-12-18T03:40:00Z",
       "error": null
     },
@@ -56,12 +56,12 @@
     {
       "name": "Google新闻·中文外汇聚合",
       "ok": true,
-      "count": 89,
-      "latest_item_published_at": "2026-12-18T03:30:43Z",
+      "count": 90,
+      "latest_item_published_at": "2026-12-18T07:09:47Z",
       "error": null
     }
   ],
   "article_count": 256,
-  "latest_article_published_at": "2026-12-18T04:06:25Z",
-  "new_article_count": 10
+  "latest_article_published_at": "2026-12-18T07:09:47Z",
+  "new_article_count": 7
 }
