@@ -1101,6 +1101,15 @@
       "watch": "关注1月会议前公布的12月就业与通胀报告，以及能源成本回落能否传导至运输服务价格、数据中心项目融资条件是否恶化。若能源价格反弹或投入品价格继续上涨，通胀缓和情景可能落空。BIS页面日期字段为17日，但正文与美联储原文均注明讲话于16日举行；未核验讲话时点的盘中汇率。",
       "status": "primary_checked",
       "evidence": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
+    },
+    "2f7b7675a3d62885": {
+      "title_zh": "美元指数回落，英国央行意外维持利率不变，英镑波动",
+      "dek": "英国央行12月17日以5比4票维持政策利率4%，四名委员支持加息；香港电台报道英镑随后出现双向波动。",
+      "insight": "【F/P1】官方会议纪要确认维持利率，近期能源价格回落且向工资和其他价格的传导证据仍有限。【O/P1】央行预计2027年中通胀约4%，属于预测。【I】路透报道会前多数投资者预期加息，暂停可能改变短端利率预期，但票数接近且美元自身波动，不能推断英镑持续下跌。",
+      "business": "英国站卖家若以英镑收款、美元支付广告及采购，需将跨年应收款的币种错配与英镑浮息融资重定价分开评估；政策暂停并不意味着银行授信成本立即下降。",
+      "watch": "关注2027年2月4日会议及此前能源账单、服务通胀和工资数据；若成本向工资传导增强，暂停可能结束。若需求走弱则可能继续维持。未核验盘中报价。原报道：https://news.rthk.hk/rthk/ch/component/k2/1881975-20261218.htm；独立报道：https://www.reuters.com/business/finance/bank-england-wrong-foots-investors-by-holding-rates-could-move-february-2026-12-17/",
+      "status": "primary_checked",
+      "evidence": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
     }
   }
 }
