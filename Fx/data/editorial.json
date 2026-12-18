@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T05:27:39Z",
+  "updated_at": "2026-12-18T13:28:31.788Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -1128,6 +1128,15 @@
       "watch": "关注下一次议息前工资、进口成本及前期加息的滞后影响。路透12月18日会后报道指出，植田和男认为此前加息节奏适当；这并非承诺下次会议加息或暂停。12月17日ECB参考价早于本次决议，不能证明决议后的行情。独立报道：https://uk.marketscreener.com/news/japan-yields-retreat-from-highs-yen-pares-gains-on-boj-s-measured-tone-ce7850ddd18cf327",
       "status": "primary_checked",
       "evidence": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf#page=1"
+    },
+    "1034956f8fa3a1d2": {
+      "title_zh": "欧洲央行工资追踪指标：2027年为2.7%",
+      "dek": "12月18日发布的已签工资协议数据显示，2027年主指标较2026年上升，但一次性支付的基数效应是重要原因。",
+      "insight": "【F/P1】主指标由2.3%升至2.7%，不平滑一次性支付的年度指标则持平于2.7%。【I】若新签协议推动持续性工资增长并传导至服务价格，欧元利率预期可能获得支撑；单纯基数变化不足以证明通胀重新加速。",
+      "business": "欧洲采购及本地履约企业可将供应商人工成本调价条款与欧元结算敞口分别测算，尤其区分一次性奖金和长期基本工资调整，避免把短期成本变化直接外推至全年报价。",
+      "watch": "2027年协议覆盖率仅30.6%，关注跨年新签协议及服务通胀；若新增协议温和或企业以利润吸收成本，利率传导可能较弱。该指标并非工资预测，未核验发布后汇率。独立报道：https://www.newsquawk.com/headlines/ecb-wage-tracker-27-in-2027-prev-23-in-2026-as-the-dampening-effect-of-2024-one-off-payments-fades",
+      "status": "primary_checked",
+      "evidence": "https://www.bancaditalia.it/media/bce-comunicati/documenti/2026/ecb.pr.20261218.pdf"
     }
   }
 }
