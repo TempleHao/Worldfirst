@@ -1119,6 +1119,15 @@
       "watch": "关注植田和男会后记者会对下一次调整节奏的解释，以及工资向售价传导、进口成本和前期加息的滞后影响。两名反对委员均主张维持利率以观察此前紧缩效果。12月17日ECB参考价早于本次决议，不能证明决议后的行情。独立报道：https://www.reuters.com/markets/asia/boj-raises-interest-rates-31-year-high-2026-12-18/",
       "status": "primary_checked",
       "evidence": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf#page=1"
+    },
+    "de4cbcd541135806": {
+      "title_zh": "日本央行调整货币市场操作指引，政策利率升至1.5%",
+      "dek": "日本央行12月18日以7比2票决定将无担保隔夜拆借利率目标提高至约1.5%，新指引12月21日生效。",
+      "insight": "【F/P1】官方决议确认新利率目标及生效日；路透确认加息25基点且符合市场普遍预期。【O/P1】央行认为金融条件仍宽松，企业间价格压力向消费价格扩散，未来将视经济、物价和金融条件继续调整利率。【I】若后续加息路径超出市场预期，日美预期利差可能收窄并支持日元；若美国利率预期同步上升，则该效应可能被抵消。",
+      "business": "有日元浮息贷款的企业需区分12月21日政策生效与合同实际重定价日；日本供应商若同时承担进口能源及原材料成本，可能调整日元报价，即使日元汇率不变也会影响采购预算。以美元收款、日元付款的企业可分别测算汇率变化和供应商调价对毛利的影响。",
+      "watch": "关注下一次议息前工资、进口成本及前期加息的滞后影响。路透12月18日会后报道指出，植田和男认为此前加息节奏适当；这并非承诺下次会议加息或暂停。12月17日ECB参考价早于本次决议，不能证明决议后的行情。独立报道：https://uk.marketscreener.com/news/japan-yields-retreat-from-highs-yen-pares-gains-on-boj-s-measured-tone-ce7850ddd18cf327",
+      "status": "primary_checked",
+      "evidence": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf#page=1"
     }
   }
 }
