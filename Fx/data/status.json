@@ -1,6 +1,6 @@
 {
-  "attempted_at": "2026-12-18T14:58:47.513248Z",
-  "last_successful_at": "2026-12-18T14:58:47.513248Z",
+  "attempted_at": "2026-12-18T19:42:58.746739Z",
+  "last_successful_at": "2026-12-18T19:42:58.746739Z",
   "success_count": 8,
   "total_sources": 8,
   "sources": [
@@ -14,7 +14,7 @@
     {
       "name": "美联储·讲话",
       "ok": true,
-      "count": 5,
+      "count": 4,
       "latest_item_published_at": "2026-12-16T14:00:00Z",
       "error": null
     },
@@ -61,7 +61,7 @@
       "error": null
     }
   ],
-  "article_count": 247,
+  "article_count": 249,
   "latest_article_published_at": "2026-12-18T14:06:57Z",
-  "new_article_count": 10
+  "new_article_count": 5
 }
