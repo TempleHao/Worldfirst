@@ -19,6 +19,37 @@
   },
   "items": [
     {
+      "id": "search-9d278a5e480f7d2926",
+      "company": "worldfirst",
+      "date": "2026-12-18",
+      "title": "万里汇在马来西亚发布东南亚首发的全球账户服务 - 移动支付网",
+      "summary": "万里汇在马来西亚发布东南亚首发的全球账户服务 - 移动支付…",
+      "category": "市场动态",
+      "priority": "normal",
+      "source": "移动支付网",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12RkF4SER6bWhQSmJFTmpuOGRGZ1NZU2NqM3pUalYtWVFjYW1lX29GSnBEMzFqVzFKRExmdFNaaTZlNGt1NFFtTXIxbVJ6OWE0LTlBd0FDT0JWOFptQ2t4ZnBOMA?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-51b55e1d81dc",
+        "distinct_publishers": 1,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
       "id": "search-0ae68381062cbf88d0",
       "company": "lianlian",
       "date": "2026-12-17",
@@ -5197,6 +5228,6 @@
       }
     }
   ],
-  "updated_at": "2026-12-18T05:21:14.935729+00:00",
+  "updated_at": "2026-12-18T12:44:08.027976+00:00",
   "coverage_notice": "已核实的历史样本与实验性公开搜索RSS线索；不包含全量社媒数据"
 }

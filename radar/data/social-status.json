@@ -1,19 +1,21 @@
 {
-  "generated_at": "2026-12-18T05:21:17.216235+00:00",
+  "generated_at": "2026-12-18T12:44:10.153372+00:00",
   "platforms": {
     "wechat": {
-      "index_requests_ok": 9,
-      "index_requests_failed": 0,
+      "index_requests_ok": 8,
+      "index_requests_failed": 1,
       "indexed_items": 0,
       "source_quality": "partial_public_index",
+      "last_error": "HTTP Error 429: Too Many Requests",
       "total_available_records": 0,
       "state": "connected_zero_matching_results"
     },
     "xiaohongshu": {
-      "index_requests_ok": 9,
-      "index_requests_failed": 0,
+      "index_requests_ok": 8,
+      "index_requests_failed": 1,
       "indexed_items": 0,
       "source_quality": "partial_public_index",
+      "last_error": "HTTP Error 429: Too Many Requests",
       "total_available_records": 0,
       "state": "connected_zero_matching_results"
     },
@@ -26,10 +28,11 @@
       "state": "connected_zero_matching_results"
     },
     "zhihu": {
-      "index_requests_ok": 9,
-      "index_requests_failed": 0,
+      "index_requests_ok": 8,
+      "index_requests_failed": 1,
       "indexed_items": 0,
       "source_quality": "partial_public_index",
+      "last_error": "HTTP Error 429: Too Many Requests",
       "total_available_records": 6,
       "state": "connected_zero_matching_results"
     }
