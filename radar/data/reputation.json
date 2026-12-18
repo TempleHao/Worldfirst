@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "model_version": "reputation-v1.1",
-  "generated_at": "2026-12-18T12:44:11.950998+00:00",
+  "generated_at": "2026-12-18T21:58:26.995202+00:00",
   "scope": "九家跨境支付公司，收录新闻和有限公开社交线索；不是平台全量覆盖",
   "limitations": [
     "当前仅分析标题和摘要，缺少正文、评论、浏览量和真实互动数据",
@@ -12,13 +12,13 @@
     "没有历史完整覆盖基线，不计算可信的同比/暴增百分比"
   ],
   "overview": {
-    "articles": 166,
-    "events": 109,
+    "articles": 170,
+    "events": 113,
     "sentiment": {
-      "中性": 166
+      "中性": 170
     },
     "crisis": {
-      "一般": 109
+      "一般": 113
     },
     "needs_review": 0,
     "high_risk_verified_events": 0
@@ -51,6 +51,64 @@
       ],
       "items": [
         "search-9d278a5e480f7d2926"
+      ]
+    },
+    {
+      "id": "event-779e9f1379d2",
+      "company": "lianlian",
+      "headline": "连连数字(02598)12月18日斥资约129.81万港元回购60.7万股 - 证券之星",
+      "date": "2026-12-18",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-700fd1218e9e94e8dd"
+      ]
+    },
+    {
+      "id": "event-8af7cd9ab94c",
+      "company": "lianlian",
+      "headline": "连连数字(02598.HK)12月18日耗资129.8万港元回购60.7万股_大风号 - 凤凰网",
+      "date": "2026-12-18",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-919eccb0c52e843150"
       ]
     },
     {
@@ -197,6 +255,35 @@
       ],
       "items": [
         "search-48e587fe2784c33168"
+      ]
+    },
+    {
+      "id": "event-297231fbe73c",
+      "company": "lianlian",
+      "headline": "从全球支付到智能体商业，连连数字的AI原生战略进阶 - Sohu",
+      "date": "2026-12-16",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-f82db85552b95bbe6c"
       ]
     },
     {
@@ -786,6 +873,35 @@
       ],
       "items": [
         "search-ada3c4f1c22e01cb5b"
+      ]
+    },
+    {
+      "id": "event-e8a329af5986",
+      "company": "airwallex",
+      "headline": "Airwallex 揭开了AI 出海赚钱的秘密 - 知乎专栏",
+      "date": "2026-12-08",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "zhihu"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "social-index-6fa85e9928d3613b34bc"
       ]
     },
     {
