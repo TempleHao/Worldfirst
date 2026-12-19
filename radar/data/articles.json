@@ -417,8 +417,39 @@
       "crisis": {
         "level": "一般",
         "score": 0,
-        "event_id": "event-297231fbe73c",
-        "distinct_publishers": 1,
+        "event_id": "event-d7add79cd4b5",
+        "distinct_publishers": 2,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
+      "id": "search-85aa6fb221b99e7347",
+      "company": "lianlian",
+      "date": "2026-12-16",
+      "title": "从全球支付到智能体商业，连连数字的AI原生战略进阶 - 移动支付网",
+      "summary": "从全球支付到智能体商业，连连数字的AI原生战略进阶 - 移…",
+      "category": "AI与产品",
+      "priority": "normal",
+      "source": "移动支付网",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBxZndXdFhYWkdzXy1yRTcycEhKV0tsNlFsUWNVc1dtSGM0SjV1bkp6cVpJQUFDeFd4ekVPX1piTlNSelRWd0JuU181cWhuVFFVUFhKNUtYWWZIMFppaURJZlAySQ?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-d7add79cd4b5",
+        "distinct_publishers": 2,
         "rationale": "未见标题级负面风险线索"
       }
     },
@@ -5142,6 +5173,6 @@
       }
     }
   ],
-  "updated_at": "2026-12-19T12:04:35.172505+00:00",
+  "updated_at": "2026-12-19T17:03:05.424684+00:00",
   "coverage_notice": "已核实的历史样本与实验性公开搜索RSS线索；不包含全量社媒数据"
 }
