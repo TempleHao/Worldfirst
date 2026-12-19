@@ -2,6 +2,7 @@
 
 搜索线索未经人工核验。此数据不等于全网舆情覆盖。
 
+- **2026-12-19｜万里汇** 手机登录界面背后，是马来西亚96% 中小企业的跨境生意|蚂… [原文](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WWmppMTNSU1J5VHMyYVlZaUU0T0FiaThRM0UteVMzNGJqS21QeHFGZDBGekVKY3QzQTJxdW5oVWtJZFJRTGRZSzU1cERHTWl1ZTFZTl9qaG9nWlAyNFdrRW1wNA?oc=5)（unverified）
 - **2026-12-18｜万里汇** 万里汇在马来西亚发布东南亚首发的全球账户服务 - 移动支付… [原文](https://news.google.com/rss/articles/CBMiY0FVX3lxTE12RkF4SER6bWhQSmJFTmpuOGRGZ1NZU2NqM3pUalYtWVFjYW1lX29GSnBEMzFqVzFKRExmdFNaaTZlNGt1NFFtTXIxbVJ6OWE0LTlBd0FDT0JWOFptQ2t4ZnBOMA?oc=5)（unverified）
 - **2026-12-18｜连连国际** 连连数字(02598)12月18日斥资约129.81万港元… [原文](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1abXlzZElCSnRRakhhMEpYaFpBY0tjY3JtcDRfRmFBS1NyMFNqTDVSRzhyQXltWVlGRjVTLWluZm1uNmpvSXJWck1rWDZ0N0ZUcjdkb2RSdERNUUZwY3c?oc=5)（unverified）
 - **2026-12-18｜连连国际** 连连数字(02598.HK)12月18日耗资129.8万港… [原文](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBoRE9hcVhUczFJMmctOVRsQk9jSDBtcUlhUnZYeTFNVjJkdXhOWEE1RFdhUFJCVGRjZl9xdW5rQ3lFRzc2c0VsVEJTZ0s?oc=5)（unverified）
@@ -43,6 +44,7 @@
 - **2026-12-08｜连连国际** 连连数字（02598.HK）回购28.10万股 - Moo… [原文](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTGI2aVBjMlRRSlpZaVhxMVZlcXJqM0VpUjhmd21Zd1Q4X3l5Mmt5cFM2MVlpT3Q4ZV9RYWtVZEI2bndIYVF4eElOLUFZWG44bHFZQVFvSEM0NzRrblVRbGtzWExvVC1McXRUc2hzNmNaeFRBTkw0V01jMEZxYXpsZUNNUXkxYl9iaVF4NW5qUGdtOVJ2dFRxUmtOMTItQ3JfVVFv?oc=5)（unverified）
 - **2026-12-08｜连连国际** 连连数字：12月8日斥资71万港元回购28.1万股 - 东… [原文](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtT0NHOFJkN1BDRzNRelNQNDNub0tVUkZSSFR4NUNWUWktWG9vUG1WcnFmM1p0MXBxU2JuR0preW1UYktrX1VWam5lZlpNUjVEd0ZxNzM1SS1ZbnptaXgxYzRvSFF1Zw?oc=5)（unverified）
 - **2026-12-08｜空中云汇** Airwallex 揭开了AI 出海赚钱的秘密 - 知乎专… [原文](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVM0hYUW1FcW9DVk1DUmJCNEp0aUI2cVhyQnB0Q2xYcHY5SE1SYUYtZ2NrZWE1TkFRSjVJV2toUkVUXzZKcUMtUEI4ZV9QeWVtbUNkSkhkYUlzUktL?oc=5)（unverified）
+- **2026-12-08｜连连国际** 连连数字：12月8日斥资71万港元回购28.1万股 - 东… [原文](https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2Vm5fXzNTbjFHelJmZzVlZWtINVhzSmw5OXFwTHU3THU2S240Yk54akt6ZjhkejF3bzU3QnlLY1pEaVpCUzE2ZUNzNGVoOHd0dWM5UFVBTWxYMm1aSEQxaw?oc=5)（unverified）
 - **2026-12-07｜连连国际** 连连数字(02598)12月7日斥资58.35万港元回购2… [原文](https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxdF9kdGhQcG5IY1Y4a0NEOGF6NFh4SUotM3FOT1VSeTczRzlkcTFXWGxrUGV6blR4U1U5THVrQWlYMkp4aHRHY3RMSEpvSGxxZ01ZaUd5NWJmdUlTYUdObw?oc=5)（unverified）
 - **2026-12-07｜连连国际** 连连数字(02598.HK)12月7日耗资58.35万港元… [原文](https://news.google.com/rss/articles/CBMia0FVX3lxTE9GQnhROTMzUE10Mm9GNzRYMWxEdnA1X2dMSFQ3d1dUcVhaSVhzMXZQWHRpZWFHbk5PVG9pSlc4QUlJNU5ESlUweW82ZGs2NXVhTDdOTFZrcEZwdjltZ2RMelllM29rd0FZdGtZ?oc=5)（unverified）
 - **2026-12-07｜连连国际** 连连数字(02598)12月7日斥资58.35万港元回购2… [原文](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9aYldSWHk4WWZBb1YzUF9SMDZfd1ZoVmtwenRxUWR0Vzl1WGlLQTVncmIxVWVsMkFrREQ3QnJ3ZzdLOTJoSFBpRHFKRko?oc=5)（unverified）
@@ -120,5 +122,3 @@
 - **2026-11-20｜连连国际** 连连数字(02598)11月20日斥资75万港元回购29.… [原文](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5kNXEwNndlWElOaS1FeU1LT1EzWXpmNE1OSDEtd2J4elQ2NDZ2TWgzWGVmLTF6N2tSdnVLaHVCbHVyTHhHTWZsU3I2eng?oc=5)（unverified）
 - **2026-11-20｜空中云汇** Airwallex空中云汇新加坡金融科技节发布《AI 重塑… [原文](https://news.google.com/rss/articles/CBMieEFVX3lxTE5BRDlsSTRmT0pqcjgyOE5qNGxVTXYyTGlxMkYwa0kxS0RFSFNrVDBLTWc2V1RBekJMeEY3V3BNeEV4bHhscWlPcGVRRHFvSF90TGFhY1ZKRjZ3b09pY1c0QTctWElhb0JyTGZ0QXVUUjg2ME1ZWTE4Yw?oc=5)（unverified）
 - **2026-11-20｜派安盈** Payoneer获OCC有条件批准设立稳定币国家信托银行 … [原文](https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzUjJ2V1hQcFVtM3JCdTZrZDhQTUtTZDExQ2ZYOElxNTdmdmVHbVAyRHBwT0RBRktHRFY5WnZ1bWE4cjJSNUNLUGoyODR2M1hPcnc?oc=5)（unverified）
-- **2026-11-20｜连连国际** 从AI工具到AI数字员工 连连数字发布LianLian X… [原文](https://news.google.com/rss/articles/CBMibkFVX3lxTE54UXR1clhMUXZkSmgyc0tQRGR2a1NjRnJDZ29CeHdXaHBIWHBGdFBJWHhHbGZIU1QzNE5maWE0dWh2aHdvckgydGp6Q214TWdORi1tNlVxdHUwbjZBaUdwRHBKQi1RQXF3aEh6aVJR?oc=5)（unverified）
-- **2026-11-20｜连连国际** 连连数字回购29.5万股H股 耗资约75万港元 - www… [原文](https://news.google.com/rss/articles/CBMiXEFVX3lxTE42NVNPcTN2cGp5aVVoaDlleHdCeTJuLWo2Tmt0RlZ2RlFwaUZVd0pVS3FwamZ6NmQ2c3EtSFc2TS1IaTEtUGFmdzk1eWZha0xUQnFXNElTMWdxOTJz?oc=5)（unverified）

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "model_version": "reputation-v1.1",
-  "generated_at": "2026-12-19T05:10:32.987779+00:00",
+  "generated_at": "2026-12-19T12:04:38.991284+00:00",
   "scope": "九家跨境支付公司，收录新闻和有限公开社交线索；不是平台全量覆盖",
   "limitations": [
     "当前仅分析标题和摘要，缺少正文、评论、浏览量和真实互动数据",
@@ -12,18 +12,47 @@
     "没有历史完整覆盖基线，不计算可信的同比/暴增百分比"
   ],
   "overview": {
-    "articles": 161,
-    "events": 109,
+    "articles": 163,
+    "events": 110,
     "sentiment": {
-      "中性": 161
+      "中性": 163
     },
     "crisis": {
-      "一般": 109
+      "一般": 110
     },
     "needs_review": 0,
     "high_risk_verified_events": 0
   },
   "events": [
+    {
+      "id": "event-9cb06c6a8c1d",
+      "company": "worldfirst",
+      "headline": "手机登录界面背后，是马来西亚96% 中小企业的跨境生意|蚂蚁国际|万里汇|马来西亚_新浪新闻 - 手机新浪网",
+      "date": "2026-12-19",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-30c246e603c1e83dfd"
+      ]
+    },
     {
       "id": "event-51b55e1d81dc",
       "company": "worldfirst",
@@ -819,17 +848,17 @@
       ]
     },
     {
-      "id": "event-0dcd53a4b50a",
+      "id": "event-51e0b892931d",
       "company": "lianlian",
       "headline": "连连数字：12月8日斥资71万港元回购28.1万股 - 东方财富网",
       "date": "2026-12-08",
       "risk_level": "一般",
       "risk_score": 0,
       "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
+      "independent_publishers": 2,
+      "publisher_count": 2,
       "official_sources": 0,
-      "mention_count": 1,
+      "mention_count": 2,
       "source_platforms_observed": [
         "news_web"
       ],
@@ -844,7 +873,8 @@
         "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
       ],
       "items": [
-        "search-aca32014a58caf0730"
+        "search-aca32014a58caf0730",
+        "search-1c53903facddeecb6a"
       ]
     },
     {

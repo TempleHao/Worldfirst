@@ -19,6 +19,37 @@
   },
   "items": [
     {
+      "id": "search-30c246e603c1e83dfd",
+      "company": "worldfirst",
+      "date": "2026-12-19",
+      "title": "手机登录界面背后，是马来西亚96% 中小企业的跨境生意|蚂蚁国际|万里汇|马来西亚_新浪新闻 - 手机新浪网",
+      "summary": "手机登录界面背后，是马来西亚96% 中小企业的跨境生意|蚂…",
+      "category": "市场动态",
+      "priority": "normal",
+      "source": "手机新浪网",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WWmppMTNSU1J5VHMyYVlZaUU0T0FiaThRM0UteVMzNGJqS21QeHFGZDBGekVKY3QzQTJxdW5oVWtJZFJRTGRZSzU1cERHTWl1ZTFZTl9qaG9nWlAyNFdrRW1wNA?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-9cb06c6a8c1d",
+        "distinct_publishers": 1,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
       "id": "search-9d278a5e480f7d2926",
       "company": "worldfirst",
       "date": "2026-12-18",
@@ -1264,8 +1295,8 @@
       "crisis": {
         "level": "一般",
         "score": 0,
-        "event_id": "event-0dcd53a4b50a",
-        "distinct_publishers": 1,
+        "event_id": "event-51e0b892931d",
+        "distinct_publishers": 2,
         "rationale": "未见标题级负面风险线索"
       }
     },
@@ -1305,6 +1336,37 @@
         "score": 0,
         "event_id": "event-e8a329af5986",
         "distinct_publishers": 1,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
+      "id": "search-1c53903facddeecb6a",
+      "company": "lianlian",
+      "date": "2026-12-08",
+      "title": "连连数字：12月8日斥资71万港元回购28.1万股 - 东方财富",
+      "summary": "连连数字：12月8日斥资71万港元回购28.1万股 - 东…",
+      "category": "市场动态",
+      "priority": "normal",
+      "source": "东方财富",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2Vm5fXzNTbjFHelJmZzVlZWtINVhzSmw5OXFwTHU3THU2S240Yk54akt6ZjhkejF3bzU3QnlLY1pEaVpCUzE2ZUNzNGVoOHd0dWM5UFVBTWxYMm1aSEQxaw?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-51e0b892931d",
+        "distinct_publishers": 2,
         "rationale": "未见标题级负面风险线索"
       }
     },
@@ -5080,6 +5142,6 @@
       }
     }
   ],
-  "updated_at": "2026-12-19T05:10:29.757623+00:00",
+  "updated_at": "2026-12-19T12:04:35.172505+00:00",
   "coverage_notice": "已核实的历史样本与实验性公开搜索RSS线索；不包含全量社媒数据"
 }
