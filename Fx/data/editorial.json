@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T13:30:13.308Z",
+  "updated_at": "2026-12-19T22:24:32.160Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -1154,6 +1154,15 @@
       "watch": "等待立场文件正式发布，区分政策建议、立法及生效日期；观察不同成员国资本缓冲安排及银行企业贷款条件。若改革仅涉及程序协调，实际融资影响可能有限。",
       "status": "primary_checked",
       "evidence": "https://www.ecb.europa.eu/press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html"
+    },
+    "767e99c6b808b9aa": {
+      "title_zh": "日本央行货币市场操作指引调整（2026年12月会议参考文件）",
+      "dek": "日本央行12月18日参考文件指出，加息后金融条件预计仍宽松，基础通胀存在超过目标的风险。",
+      "insight": "【O/P1】央行将中东局势、AI需求及外汇变化列为经济物价风险，并指出生产者价格压力正向消费价格扩散。【I】若进口成本持续向终端售价传导，进一步收紧的理由可能增强；若需求受损、企业无法转嫁成本，政策节奏则可能放缓。路透同日报道加息符合预期，不能仅凭加息推断日元升值。",
+      "business": "日本市场卖家可将当地售价调整与日元回款折算分开测算：若物流和进口投入成本上涨而售价受竞争约束，即使日元走强，经营毛利也未必改善。对日本本地浮息融资另设利息成本情景。",
+      "watch": "关注企业物价向消费价格的传导、实际消费及基础通胀是否偏离央行目标；若能源成本回落或AI相关需求减弱，风险评估可能变化。独立报道：https://www.reuters.com/business/yen-sags-markets-brace-boj-hike-dollar-eyes-best-run-since-2023-2026-12-18/",
+      "status": "primary_checked",
+      "evidence": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf"
     }
   }
 }
