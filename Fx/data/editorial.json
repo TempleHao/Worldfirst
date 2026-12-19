@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T09:27:37.523Z",
+  "updated_at": "2026-12-19T13:30:13.308Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -1145,6 +1145,15 @@
       "watch": "关注12月23日首次七天期人民币流动性招标的实际投标及分配结果。该安排于12月7日已公布，并非本周新决策；彭博12月18日报道的初期参与意愿偏弱仍属市场判断。若日间资金需求在结算后消退，不能据此推断持续紧张。原报道发布时间及拆息定盘仍待核对。",
       "status": "headline_context",
       "evidence": "https://www.hkma.gov.hk/eng/data-publications-and-research/data-and-statistics/daily-monetary-statistics/"
+    },
+    "b3c0dd7ff87b09e1": {
+      "title_zh": "欧洲央行公布12月非利率决议：批准宏观审慎监管改革立场文件",
+      "dek": "欧洲央行12月18日公布，管理委员会于16日批准有关宏观审慎框架改革及资本要求协调的立场文件，具体文本尚待发布。",
+      "insight": "【F/P1】批准的是拟公开的政策立场文件，并非已经生效的资本要求调整。【I】若后续改革减少银行跨境资本管理摩擦，可能改善信贷资源配置；若监管缓冲要求提高，融资供给反而可能收紧。当前无法判断欧元利差或汇率方向。",
+      "business": "在欧洲多国经营、依赖银行授信或贸易融资的企业，可关注银行集团内部资本配置变化是否影响授信额度、担保要求和信用点差；不宜将监管简化预先计入融资成本节省。",
+      "watch": "等待立场文件正式发布，区分政策建议、立法及生效日期；观察不同成员国资本缓冲安排及银行企业贷款条件。若改革仅涉及程序协调，实际融资影响可能有限。",
+      "status": "primary_checked",
+      "evidence": "https://www.ecb.europa.eu/press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html"
     }
   }
 }
