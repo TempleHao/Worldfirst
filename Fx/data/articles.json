@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T21:11:41.627202Z",
-  "attempted_at": "2026-12-19T21:11:41.627202Z",
+  "updated_at": "2026-12-19T21:17:11.901605Z",
+  "attempted_at": "2026-12-19T21:17:11.901605Z",
   "articles": [
     {
       "id": "c429974a8daf423b",
@@ -3820,7 +3820,7 @@
     }
   ],
   "latest_article_published_at": "2026-12-19T14:41:32Z",
-  "new_article_count": 3,
+  "new_article_count": 0,
   "analysis_mode": "rule_index",
   "window_hours": 168,
   "ai_brief": null,
