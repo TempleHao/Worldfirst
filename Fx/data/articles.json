@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T17:56:43.270667Z",
-  "attempted_at": "2026-12-19T17:56:43.270667Z",
+  "updated_at": "2026-12-19T21:11:41.627202Z",
+  "attempted_at": "2026-12-19T21:11:41.627202Z",
   "articles": [
     {
       "id": "c429974a8daf423b",
@@ -119,6 +119,20 @@
       "id": "b80e119207f12435",
       "title": "聯準會升息預期推升美元指數衝上106 日圓創4週連跌 - 樂聯網",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9jQ2x5bDFPMTFmVmZ5Q0FBSG1UNzRPdDFBOVE5ZGRnNEtmbTBDWS1tMGZTcnlGRjFJekx1NDJ0c0MwNENkNUhscjg1UQ?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-18T22:36:24Z",
+      "topic": "外汇市场",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
+    {
+      "id": "89949b24a7674efd",
+      "title": "聯準會升息預期推升美元指數衝上106 日圓創4週連跌 - PChome Online 新聞",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNR25lQjE2MENCa2RVZ1lEQVNrOW9GOW00Qy1mNTUyVzFOSm9aWjVpeXNScWh0NzdZemFHMnRPX3o0V0RlVjMyeEFpZm9XaFRGU2ZULXlXY0RhbG1MM3o3NkMwc180SFRnTjRCVGNxWngzaDZaVEJFMUxzb3pkYml1eXJHcDY0ZXNuNlBQcg?oc=5",
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
       "published_at": "2026-12-18T22:36:24Z",
@@ -770,12 +784,12 @@
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     },
     {
-      "id": "4e11d4ae4ed707f8",
+      "id": "88cb01ef7ad195ef",
       "title": "美元指數回檔至106.20附近，展望依然穩健 - www.tmgm.com",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPS1drZURsMWdHNGkxemljQVotZTFGTkNNNmJaTGxNR1FGOFFNNzU5aHU0cWpXMTE0eWc2WTVTVGh0QV9HVFhmbUlSZ09LaEgyaFh0N2lQWlZHWDhJekpFdTM3bVRnSFUzakdMZEhURno3bnJESGs5MzVpd2NUTlZrVFNGTnZLRzdxMmJlemVTWVNLRVEyUDk5V0Y1MWZ6UXlNbWpobEhJbDNkU3Q5UmgyRnR1ekNVQ3E5bHN5UUs1MjY5RFJhU3dBM0VrZmdjYmpWM1NV?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPb29ZUUtJalhMeDRXUWRaQnVJZV9xdUxJTmEzNktqdUVTdkRZOWhyTGd2WTNQMUFLaU44YmZjaHQ4OFBycTlwMXdXeHMtOUZoNXpuNW9PT3EyNkFEc3UwcnlwRHlrWnhJX2RsSk9mcXNWbWIzOFUtTk02a3lOVDhnZHBra0Y0Y19lZUNHZ3dnUjFlSEtGdWducS13VDJKbTNrNi1sQ3Rfd01SNGhBNTlNcHA5OHU5a185RXpaRFlIMThadUluQk00NXQzV2ktVVR2SE80dU96Wjk?oc=5",
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-17T11:39:44Z",
+      "published_at": "2026-12-17T11:43:44Z",
       "topic": "外汇市场",
       "pairs": [],
       "verification": "aggregated_unverified",
@@ -989,6 +1003,20 @@
       "id": "7533e405d1a4972b",
       "title": "外匯速報 - 近月美元指數(DXCON) 大漲0.87%，報106.303元 - 鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5nUmh0czJoNjFDeFpaVjJRamtLZk5pZm50WXJTb01pckgyZjBmdUlMWFBoVkVfNWpncjROa1NTWU9ZLXdUNjFJcHhxdw?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-17T07:00:25Z",
+      "topic": "外汇市场",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
+    {
+      "id": "4373d1d6aa5be541",
+      "title": "外匯速報 - 近月美元指數(DXCON) 大漲0.87%，報106.303元 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ER05lYzlxZnJmVFVzd0RicXJtekFIeWU3cHh2RkZTWDVnSXJEaUtwNGtDSTBLUm5JYjItaFJHNlpHX2o1RWswbl80TGVtOUhXVGNmVmJsZ0pqWFdxT3NoYmYwYXY?oc=5",
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
       "published_at": "2026-12-17T07:00:25Z",
@@ -1491,20 +1519,6 @@
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
       "published_at": "2026-12-16T22:00:00Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "a79989bf53723e33",
-      "title": "外匯速報 - 近月美元指數(DXCON) 大漲0.87%，報106.303元 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBXZ2FpUHRWRENudUNsZDE3d0Z0aTJJZ21vRk5wNGpvWWNaQWQtNmhGemprRXhCZ2d5OVBvVnBMaWJwYU5RX3ExcmRtNkZCSDdZVE4yc0R6Ry0wNmIzOEFHanB1Z18?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-16T20:30:23Z",
       "topic": "外汇市场",
       "pairs": [],
       "verification": "aggregated_unverified",
@@ -3800,7 +3814,7 @@
     {
       "name": "Google新闻·中文外汇聚合",
       "ok": true,
-      "count": 90,
+      "count": 87,
       "latest_item_published_at": "2026-12-19T14:41:32Z",
       "error": null
     }
