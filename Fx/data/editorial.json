@@ -1163,6 +1163,15 @@
       "watch": "关注企业物价向消费价格的传导、实际消费及基础通胀是否偏离央行目标；若能源成本回落或AI相关需求减弱，风险评估可能变化。独立报道：https://www.reuters.com/business/yen-sags-markets-brace-boj-hike-dollar-eyes-best-run-since-2023-2026-12-18/",
       "status": "primary_checked",
       "evidence": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf"
+    },
+    "91b4a34d1d31c40d": {
+      "title_zh": "美元据报保持强势，日欧英央行决议后的汇率表现分化",
+      "dek": "12月18日英为财情与路透均报道日元加息后承压；英国央行维持利率与日欧加息形成对照。",
+      "insight": "【F/P2】两家媒体报道方向一致，但盘中行情及利率预期未独立复核。【O/P2】报道将美元韧性部分归因于美国政策预期。【I】若美国预期利率上修幅度超过其他经济体，即使当地央行加息，本币也可能承压；避险需求和提前定价亦可能影响结果。",
+      "business": "同时收取欧元、英镑或日元而以美元支付广告、采购或运费的企业，可按各币种净应收与美元付款到期日分别测算利润敏感度；不要把各央行加息直接视作当地回款折算改善。",
+      "watch": "关注美国PCE发布及美英、美日预期利差变化；若美国通胀弱于预期或避险需求消退，美元支撑可能减弱。原页面发布时间与文中行情时点存在疑问，暂不引用盘中价格或据此推断因果。独立报道：https://www.reuters.com/business/yen-sags-markets-brace-boj-hike-dollar-eyes-best-run-since-2023-2026-12-18/",
+      "status": "secondary_checked",
+      "evidence": "https://cn.investing.com/news/forex-news/article-3720104"
     }
   }
 }
