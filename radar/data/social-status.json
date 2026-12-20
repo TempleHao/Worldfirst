@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-20T17:21:02.673863+00:00",
+  "generated_at": "2026-12-20T21:36:00.395376+00:00",
   "platforms": {
     "wechat": {
-      "index_requests_ok": 7,
-      "index_requests_failed": 2,
+      "index_requests_ok": 8,
+      "index_requests_failed": 1,
       "indexed_items": 0,
       "source_quality": "partial_public_index",
       "last_error": "HTTP Error 429: Too Many Requests",
@@ -29,13 +29,13 @@
       "state": "connected_zero_matching_results"
     },
     "zhihu": {
-      "index_requests_ok": 7,
-      "index_requests_failed": 2,
-      "indexed_items": 1,
+      "index_requests_ok": 8,
+      "index_requests_failed": 1,
+      "indexed_items": 0,
       "source_quality": "partial_public_index",
       "last_error": "HTTP Error 429: Too Many Requests",
       "total_available_records": 7,
-      "state": "public_index_leads_only"
+      "state": "connected_zero_matching_results"
     }
   },
   "notes": "公开新闻搜索索引≠平台全文/评论/真实声量。API未授权的不作联网API成功声称。",
