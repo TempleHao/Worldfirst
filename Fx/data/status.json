@@ -1,6 +1,6 @@
 {
-  "attempted_at": "2026-12-20T21:36:42.531432Z",
-  "last_successful_at": "2026-12-20T21:36:42.531432Z",
+  "attempted_at": "2026-12-20T22:39:29.682977Z",
+  "last_successful_at": "2026-12-20T22:39:29.682977Z",
   "success_count": 8,
   "total_sources": 8,
   "sources": [
@@ -61,7 +61,7 @@
       "error": null
     }
   ],
-  "article_count": 263,
+  "article_count": 267,
   "latest_article_published_at": "2026-12-20T09:11:00Z",
-  "new_article_count": 2
+  "new_article_count": 5
 }
