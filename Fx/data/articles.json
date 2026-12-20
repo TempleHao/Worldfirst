@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T08:35:55.557531Z",
-  "attempted_at": "2026-12-20T08:35:55.557531Z",
+  "updated_at": "2026-12-20T12:14:15.127312Z",
+  "attempted_at": "2026-12-20T12:14:15.127312Z",
   "articles": [
     {
       "id": "5270961377a041fc",
@@ -421,12 +421,12 @@
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     },
     {
-      "id": "b161a2bccfc9743b",
+      "id": "fbabcc1bc2206f21",
       "title": "《匯市簡訊》美元兌離岸人民幣跌破6.71 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1fNTZDY1JHLWFmRFZxTEdlTFFXS3NNaTItZk1TdVJaT1ppbkU2UmYwajE1MHlLZHFGRzlnc2NNXzJEZGV0bjM5TUlsejRpZWN6YnBkSHhhMTg5VFlqbkc2Sk9xa2RnSTh0X1hNUE1pdFZDYzRabGdN?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5PdVNkSjJkSjE0T3YzcWc0Mmhib2tYT0VfdzkyOUd5WThEd28yMXFFcGl2T1dWWHd6SXdqQy1IZzUzYXdBNGxUcFJqSnN5UFFzTkQyb3hFM3ktaDItM0VPSERKeFpwR3N0MEd3bm1RZzlQdmdRaHE5SQ?oc=5",
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-18T07:05:52Z",
+      "published_at": "2026-12-18T06:54:00Z",
       "topic": "外汇市场",
       "pairs": [],
       "verification": "aggregated_unverified",
@@ -479,12 +479,12 @@
       "summary": "涉及宏观信息；其外汇影响需结合利差和市场预期核实。"
     },
     {
-      "id": "f37616c9044954ca",
+      "id": "e58c82e3779a11db",
       "title": "離岸人民幣：CNH同業拆息利率漲跌互現，HKMA日間回購協議流動性被用逾四成 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0tWTBhbnFMTEVGZmNya05QcU5HSzZseC1MczZoMVRFbmlOaWpIbGdGSmxUMG1HSmY5LWRKUG1FVU1ybE5ISU14RHZvaWdBcEktdF9TOHJhUF9Ucm9XWVNYNmsxQkZheUxkVE1sVUVZUzFNUndWeFFF?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwMHVFb3NWbmFmWGlFOWFyZlZhV3FFbzlkdkxHY2RXay1JYlZTQ2lyWTQtZ1JnMC1IRk1BRjYzaGhfUU5TcHZjeVNpellGTV9zaUJBSl8tV2RfbXhMNXZJaHM3anhBRnZLbTY1d2JWVzhxUXJ1OXhlQw?oc=5",
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-18T03:30:43Z",
+      "published_at": "2026-12-18T03:23:00Z",
       "topic": "货币政策",
       "pairs": [
         "USD/CNH",
@@ -3787,34 +3787,6 @@
       "time_basis": "aggregator_listing",
       "analysis_mode": "rule_index",
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "e2b99a6bda52f4a0",
-      "title": "高盛解析：如何在外汇市场布局以应对更频繁的增长冲击",
-      "url": "https://cn.investing.com/news/forex-news/article-3712042",
-      "source": "英为财情·外汇新闻",
-      "source_url": "https://cn.investing.com/rss/news_1.rss",
-      "published_at": "2026-12-13T11:00:00Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "single_source",
-      "time_basis": "publisher_rss",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "44ebd68e99fd671a",
-      "title": "花旗FOMC后外汇策略：两种货币将对美元走弱",
-      "url": "https://cn.investing.com/news/forex-news/article-3712035",
-      "source": "英为财情·外汇新闻",
-      "source_url": "https://cn.investing.com/rss/news_1.rss",
-      "published_at": "2026-12-13T10:23:51Z",
-      "topic": "货币政策",
-      "pairs": [],
-      "verification": "single_source",
-      "time_basis": "publisher_rss",
-      "analysis_mode": "rule_index",
-      "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
     }
   ],
   "sources": [
@@ -3870,13 +3842,13 @@
     {
       "name": "Google新闻·中文外汇聚合",
       "ok": true,
-      "count": 51,
+      "count": 43,
       "latest_item_published_at": "2026-12-19T14:41:32Z",
       "error": null
     }
   ],
   "latest_article_published_at": "2026-12-19T14:41:32Z",
-  "new_article_count": 0,
+  "new_article_count": 2,
   "analysis_mode": "rule_index",
   "window_hours": 168,
   "ai_brief": null,
