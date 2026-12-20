@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T17:21:33.594107Z",
-  "attempted_at": "2026-12-20T17:21:33.594107Z",
+  "updated_at": "2026-12-20T19:16:11.153891Z",
+  "attempted_at": "2026-12-20T19:16:11.153891Z",
   "articles": [
     {
       "id": "e763749f17a80fbb",
@@ -9,7 +9,7 @@
       "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPS2V1Rmw5SFl3NGhkRzlOaHhuNDBTQjVUdFowMlNUUzA5M2swNUFVYk83MHBTQ2lRWVprTDg2TGdqelhEaTVNRUp5LXVpRzRxR1pSY25JcWtDNEhKZThDekZ4T1VIak1EVjJ1S0pmY3JORkY2WnpIZVNYUjlldXFnVUhNUjZqanU5UVREVjJ0Z1Nfd2JGY2NINWJmU3Z1NkU5VFoxSGZ2UVdEZF92NFlCdkp1TmlOMmt2T3hqY1NLZ243SzJTRU5hMVU4Uk40Rm1qNklnWkhpeWE0TmgtSjBwWVJrNXRnekRVb0xQM0hmdGFIbl9BVFV1U1dIT0JwUFp1SFpEeDFKNGYyYjk5Q193YVpNR3J3MUhlZFJ4cTVSRG5kV0FVUXRkX1BtdmFJbk9lQVZ4bkZPdGVxMWl5R0l5RDgyWWxqcTgwUVlyaFZyQldpZw?oc=5",
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-20T12:24:56Z",
+      "published_at": "2026-12-20T09:11:00Z",
       "topic": "外汇市场",
       "pairs": [],
       "verification": "aggregated_unverified",
@@ -493,9 +493,9 @@
       "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
     },
     {
-      "id": "4f42d24d681098ab",
+      "id": "de4cbcd541135806",
       "title": "Change in the Guideline for Money Market Operations",
-      "url": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+      "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
       "source": "日本央行·官方发布",
       "source_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
       "published_at": "2026-12-18T03:40:00Z",
@@ -524,9 +524,9 @@
       "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
     },
     {
-      "id": "767e99c6b808b9aa",
+      "id": "a027f83986089eda",
       "title": "(Reference) Change in the Guideline for Money Market Operations (December 2026 MPM)",
-      "url": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
+      "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
       "source": "日本央行·官方发布",
       "source_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
       "published_at": "2026-12-18T02:53:00Z",
@@ -3842,13 +3842,13 @@
     {
       "name": "Google新闻·中文外汇聚合",
       "ok": true,
-      "count": 41,
-      "latest_item_published_at": "2026-12-20T12:24:56Z",
+      "count": 40,
+      "latest_item_published_at": "2026-12-20T09:11:00Z",
       "error": null
     }
   ],
-  "latest_article_published_at": "2026-12-20T12:24:56Z",
-  "new_article_count": 0,
+  "latest_article_published_at": "2026-12-20T09:11:00Z",
+  "new_article_count": 2,
   "analysis_mode": "rule_index",
   "window_hours": 168,
   "ai_brief": null,
