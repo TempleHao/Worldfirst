@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T23:51:27.587261Z",
-  "attempted_at": "2026-12-19T23:51:27.587261Z",
+  "updated_at": "2026-12-20T02:26:53.491802Z",
+  "attempted_at": "2026-12-20T02:26:53.491802Z",
   "articles": [
     {
-      "id": "c429974a8daf423b",
+      "id": "5270961377a041fc",
       "title": "聯準會釋出鷹派訊號 美元指數強勢偏多格局 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORG1SOE9odDBmdlUyQ0QxaFBIQ0JpcHYycDR1ZlNYWnVHRHBkb3R4Nzl1U0F1eDVoakJJS1pQeHBvazlCQWhvTlQ0VHl5WkdfRmJSSTJpMUpJVTNpeEgxd3ZTa0RSLUVUREd5bUotbTdrMXVuanRpRl9aOHJBbXUwdtIBX0FVX3lxTE5JOVZLNl95cXppYktsVEljOXJrSTFwZjdlQ2l4Z1ZxS000RUZlV2kyQklhYURHdGJIdEJKc1pKdHFUbGNLV1hjR08zQWlPeXI5bVMxQWc3OS1vT0V0S3RR?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CVDBxRXBHOFJtOHdIWU5IdGh2TG1hM1BtejA2SkRObHc5VFRKam1zM3FFTE5ob2FkS1YzSFh5WXhGb2Vwd2tjVjY2WWFoWlNUUlFoRFZRX2l2UdIBX0FVX3lxTE5JOVZLNl95cXppYktsVEljOXJrSTFwZjdlQ2l4Z1ZxS000RUZlV2kyQklhYURHdGJIdEJKc1pKdHFUbGNLV1hjR08zQWlPeXI5bVMxQWc3OS1vT0V0S3RR?oc=5",
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
       "published_at": "2026-12-19T14:41:32Z",
@@ -1044,20 +1044,6 @@
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     },
     {
-      "id": "39dd7edccff73767",
-      "title": "美元指數持續走高股市反應完升息了。開始走升- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5yTmI0eEhZc3l5S3h5RHNMT3U3YnNqR0VGUHdTVFRYOERtMHlQWE1DMkxKZnNUaU5sYVE2YTdTZ0NsbHJ6RkpBLUUxWnBabWdvdUEyM1BmWU8?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-17T06:35:45Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
       "id": "ef3a10b4cb0c0e44",
       "title": "美元指數進一步上漲，印度盧比持續回檔 - www.tmgm.com",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMmp0cTlIX1AtSFNaYS0zaEtmc3B2dE1LYXI4eG8yRjZZOXhEeTRYeVVYSE9xT2FXSVB6TW9OMzJJQXhuTGhLRWVldF8yR09TbWVxcHowUXhQQkFKSk4zbS13eVpCZVByLTRHLW5xa2JKelFqYVBadkxDSTd2SGIxV19tZWVmbG42cTUzSVZiNEN6U1BKTGwzWDZMb1hYZ3FmOUhQREtfV0hFM1hkMVRxYzd5S0tXbTV2TjJORTRRNnNQNVdERjdEUA?oc=5",
@@ -1200,6 +1186,20 @@
       "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
     },
     {
+      "id": "39dd7edccff73767",
+      "title": "美元指數持續走高股市反應完升息了。開始走升- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5yTmI0eEhZc3l5S3h5RHNMT3U3YnNqR0VGUHdTVFRYOERtMHlQWE1DMkxKZnNUaU5sYVE2YTdTZ0NsbHJ6RkpBLUUxWnBabWdvdUEyM1BmWU8?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-17T03:26:25Z",
+      "topic": "外汇市场",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
+    {
       "id": "faa356bf3b1011f6",
       "title": "美元指數創逾一年新高 芝加哥小麥期貨週三重挫近3% - 商傳媒 - SUN MEDIA",
       "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxNSXRCdF9BSTFKNmE4UGNocF91TFFGZ2JJcG85Y1pWcEVBRnI0UlZ1V2gyNWJxc0xxYmo0YWhzY2hRMUJLend4aE1RTHFybExOM3JfSll3REdtX1E0Yk5hd3hxOFdVV1BVcnZDbDdoaXN6aVNNZl9jaERxV0x4ZnhiNzhUOHlYZDR2blpTQ0ZseTJWQTl5TDhXMURSX3gwWHdtdGx2azRfaVdjaVJmWkNIUXR1cC1za0VHMW1NTm9reTEyLWFZbVYwbGEzRWtsTkxGNlRfVkdhZGRWbGV4SGM2Wm5fVHpTNmduaEQ5aGY0cDRXUlpiZWs0dmN6MUNXM3hxYkYwM2V3SllGdGJwUUllcmtQbDlQNW5ON0hEb2s2b2p4SlE5Ui1pTkF5bUYwN3N3R3RwU0hnV3ltSm1UOGdBUHVvdDZYV1ZCanYwNVZOSUM0MG5wdmZIVFJDSHpkdk83WVpZNm5DaWU3ekp1WW1FOA?oc=5",
@@ -1262,6 +1262,20 @@
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
       "published_at": "2026-12-17T02:51:34Z",
+      "topic": "外汇市场",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
+    {
+      "id": "3e4a93261855455a",
+      "title": "美元指數連漲8週 即將收復川普關稅政策以來全部跌幅 - ENN台灣電報",
+      "url": "https://news.google.com/rss/articles/CBMiOkFVX3lxTFBRSS1Qb2ZVVEdSWXBvcVNaWkFBTEt6VDhxSlpaUTZqR1RvZjJKSkcxR20xVWtxTXQ5cWc?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-17T02:47:08Z",
       "topic": "外汇市场",
       "pairs": [],
       "verification": "aggregated_unverified",
@@ -3856,13 +3870,13 @@
     {
       "name": "Google新闻·中文外汇聚合",
       "ok": true,
-      "count": 83,
+      "count": 76,
       "latest_item_published_at": "2026-12-19T14:41:32Z",
       "error": null
     }
   ],
   "latest_article_published_at": "2026-12-19T14:41:32Z",
-  "new_article_count": 4,
+  "new_article_count": 2,
   "analysis_mode": "rule_index",
   "window_hours": 168,
   "ai_brief": null,
