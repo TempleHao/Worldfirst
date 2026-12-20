@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T02:26:53.491802Z",
-  "attempted_at": "2026-12-20T02:26:53.491802Z",
+  "updated_at": "2026-12-20T04:58:58.094365Z",
+  "attempted_at": "2026-12-20T04:58:58.094365Z",
   "articles": [
     {
       "id": "5270961377a041fc",
@@ -1000,6 +1000,20 @@
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     },
     {
+      "id": "f80bbd190d8d1366",
+      "title": "美元指數逼近 106 關卡 聯準會偏鷹預期推升強勢美元資產 - ENN台灣電報",
+      "url": "https://news.google.com/rss/articles/CBMiOkFVX3lxTE5nS3BGaTdHbE9uemlzVUU3MmlfVE1SVmlqcmlVc1RlUDVaZ2NOeW1vWDA3dWR4RlJzcFE?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-17T08:05:14Z",
+      "topic": "外汇市场",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
+    {
       "id": "7533e405d1a4972b",
       "title": "外匯速報 - 近月美元指數(DXCON) 大漲0.87%，報106.303元 - 鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5nUmh0czJoNjFDeFpaVjJRamtLZk5pZm50WXJTb01pckgyZjBmdUlMWFBoVkVfNWpncjROa1NTWU9ZLXdUNjFJcHhxdw?oc=5",
@@ -1038,6 +1052,20 @@
       "pairs": [
         "USD/JPY"
       ],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
+    {
+      "id": "39dd7edccff73767",
+      "title": "美元指數持續走高股市反應完升息了。開始走升- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5yTmI0eEhZc3l5S3h5RHNMT3U3YnNqR0VGUHdTVFRYOERtMHlQWE1DMkxKZnNUaU5sYVE2YTdTZ0NsbHJ6RkpBLUUxWnBabWdvdUEyM1BmWU8?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-17T06:35:45Z",
+      "topic": "外汇市场",
+      "pairs": [],
       "verification": "aggregated_unverified",
       "time_basis": "aggregator_listing",
       "analysis_mode": "rule_index",
@@ -1184,20 +1212,6 @@
       "time_basis": "aggregator_listing",
       "analysis_mode": "rule_index",
       "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
-    },
-    {
-      "id": "39dd7edccff73767",
-      "title": "美元指數持續走高股市反應完升息了。開始走升- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5yTmI0eEhZc3l5S3h5RHNMT3U3YnNqR0VGUHdTVFRYOERtMHlQWE1DMkxKZnNUaU5sYVE2YTdTZ0NsbHJ6RkpBLUUxWnBabWdvdUEyM1BmWU8?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-17T03:26:25Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     },
     {
       "id": "faa356bf3b1011f6",
@@ -3870,13 +3884,13 @@
     {
       "name": "Google新闻·中文外汇聚合",
       "ok": true,
-      "count": 76,
+      "count": 62,
       "latest_item_published_at": "2026-12-19T14:41:32Z",
       "error": null
     }
   ],
   "latest_article_published_at": "2026-12-19T14:41:32Z",
-  "new_article_count": 2,
+  "new_article_count": 1,
   "analysis_mode": "rule_index",
   "window_hours": 168,
   "ai_brief": null,
