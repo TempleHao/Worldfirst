@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T04:58:58.094365Z",
-  "attempted_at": "2026-12-20T04:58:58.094365Z",
+  "updated_at": "2026-12-20T08:35:55.557531Z",
+  "attempted_at": "2026-12-20T08:35:55.557531Z",
   "articles": [
     {
       "id": "5270961377a041fc",
@@ -3815,20 +3815,6 @@
       "time_basis": "publisher_rss",
       "analysis_mode": "rule_index",
       "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
-    },
-    {
-      "id": "45003ed0872de7b5",
-      "title": "SGX美元/離岸人民幣期貨2701合約信息| 交易時間、費用 - Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0U0xQUWljUXZoU2p5VWFPWnhHR1J0RE0xck93VENseUF2ZW9CSnVKd3dPdWIxaTl3OXNndF9hZVF3bGJHRDJ6cmhTU0JUa1VpZHlLdEsyODVsR3RiMGZvcFZiNVpzU0I4d0lBYw?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-13T05:01:10Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     }
   ],
   "sources": [
@@ -3884,13 +3870,13 @@
     {
       "name": "Google新闻·中文外汇聚合",
       "ok": true,
-      "count": 62,
+      "count": 51,
       "latest_item_published_at": "2026-12-19T14:41:32Z",
       "error": null
     }
   ],
   "latest_article_published_at": "2026-12-19T14:41:32Z",
-  "new_article_count": 1,
+  "new_article_count": 0,
   "analysis_mode": "rule_index",
   "window_hours": 168,
   "ai_brief": null,
