@@ -1,8 +1,8 @@
 {
   "latest_outcome": "ok",
-  "last_attempt_at": "2026-12-20T12:13:41.490237+00:00",
-  "last_success_at": "2026-12-20T12:13:41.490237+00:00",
-  "succeeded_sources": 9,
+  "last_attempt_at": "2026-12-20T17:20:59.878288+00:00",
+  "last_success_at": "2026-12-20T17:20:59.878288+00:00",
+  "succeeded_sources": 6,
   "attempted_sources": 9,
   "new_items": 0,
   "sources": {
@@ -24,23 +24,23 @@
     },
     "lianlian": {
       "ok": true,
-      "matched": 13
+      "matched": 12
     },
     "pingpong": {
-      "ok": true,
-      "matched": 0
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "coral": {
       "ok": true,
       "matched": 0
     },
     "sunrate": {
-      "ok": true,
-      "matched": 0
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "skyee": {
-      "ok": true,
-      "matched": 0
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     }
   },
   "notes": "公开 Google News RSS 实验性采集，不能推算全网声量。"
