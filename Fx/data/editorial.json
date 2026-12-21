@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T22:24:32.160Z",
+  "updated_at": "2026-12-21T03:26:08.337Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -1172,6 +1172,15 @@
       "watch": "关注美国PCE发布及美英、美日预期利差变化；若美国通胀弱于预期或避险需求消退，美元支撑可能减弱。原页面发布时间与文中行情时点存在疑问，暂不引用盘中价格或据此推断因果。独立报道：https://www.reuters.com/business/yen-sags-markets-brace-boj-hike-dollar-eyes-best-run-since-2023-2026-12-18/",
       "status": "secondary_checked",
       "evidence": "https://cn.investing.com/news/forex-news/article-3720104"
+    },
+    "209186d8f64d9ce5": {
+      "title_zh": "美元徘徊高位，亚洲汇市等待主要央行决议",
+      "dek": "12月17日英为财情报道，市场在主要央行议息前关注美国经济数据与各国政策预期的分化。",
+      "insight": "【F/P2】已阅读原报道，文中英国、欧洲及日本央行加息均为当时的市场预期，并非已公布决定。【I】即使多国同时收紧政策，汇率仍取决于实际决定相对预期的差异；若美国需求走弱导致美元利率预期下修，可能抵消其他央行政策对美元的影响。未独立核验报道所列盘中价格及其因果。",
+      "business": "同时向日本采购、向美国销售的企业，应分开核算美元回款与日元应付款的净敞口。若日元相对美元升值，同样的美元收入可覆盖的日元采购额会减少；美元融资成本则取决于贷款基准与信用点差，不能由日元走势直接推定。",
+      "watch": "区分议息前预期与正式决议，关注各央行后续指引及美国消费数据是否持续走弱；若市场已提前定价，政策落地后汇率可能反向变化。报道中的干预价位说法未经官方确认，不作为政策触发线。",
+      "status": "secondary_checked",
+      "evidence": "https://cn.investing.com/news/forex-news/article-3718154"
     }
   }
 }
