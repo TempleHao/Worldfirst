@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T10:22:14Z",
+  "updated_at": "2026-12-21T15:28:30.674Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -1197,6 +1197,17 @@
       "watch": "核对核心PCE月率与年率、实际消费及GDP修订；若数据符合预期，美元可能不出现明显方向变化。关注银行假期服务公告，勿将媒体盘中报价当作可成交价。官方证据仅确认公布安排，不确认行情或尚未公布的数据。",
       "status": "secondary_checked",
       "evidence": "https://www.fxstreet.com/news/us-dollar-index-softens-below-10650-as-traders-await-us-pce-inflation-release-202612210258"
+    },
+    "ad963c87380ae469": {
+      "dek": "12月21日香港金管局与印尼央行宣布启动印尼盾与离岸人民币直接兑换和结算安排，指定香港19家、印尼17家银行参与。",
+      "insight": "【F/P1】双方官方公告确认框架已实施，覆盖贸易及投资交易。【I】若直接货币对形成足够流动性，企业可能减少经美元中转的兑换环节；但直接报价点差可能抵消节省，不能据此判断人民币升值或美元需求必然下降。",
+      "business": "印尼盾回款、人民币采购的企业可向指定银行了解IDR/CNH直接结算的准入、到账币种及费用，并与IDR→USD→CNH路径按同一金额和时点比较净到账额。若合同仍以美元计价，直接结算不自动消除美元敞口。",
+      "watch": "观察指定银行实际开通范围、报价深度、结算截止时间及贸易单据要求；若直接市场流动性不足，传统美元中转仍可能更便宜。官方公告未披露实际成交规模或节省幅度；聚合媒体原文未单独核对。",
+      "status": "primary_checked",
+      "evidence": [
+        "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261221-5/",
+        "https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2827426.aspx"
+      ]
     }
   }
 }
