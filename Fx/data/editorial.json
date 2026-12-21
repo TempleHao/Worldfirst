@@ -1208,6 +1208,15 @@
         "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261221-5/",
         "https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2827426.aspx"
       ]
+    },
+    "db2f9ecb793ed233": {
+      "title_zh": "欧洲央行更新银行宏观审慎策略，支持提前建立可释放资本缓冲",
+      "dek": "12月21日欧洲央行公布更新后的银行宏观审慎策略，支持各国提前、逐步建立可在压力时期释放的资本缓冲。",
+      "insight": "【F/P1】官方策略强调银行抵御系统性风险并维持信贷供给，资本缓冲可在广泛损失或资本约束导致信贷收缩风险上升时及时释放。【I】提前积累缓冲可能影响资本余量较小银行的资产配置；压力时期释放缓冲则可能减轻被迫缩贷。该策略并非政策利率调整，也不等于各国立即提高资本要求。",
+      "business": "依赖欧洲银行信用证、保函或应收账款融资的企业，可区分基准利率变化与银行资本约束带来的授信额度、担保条件及信用点差变化。跨国经营企业尤其需要关注各开户银行所在国的具体实施安排。",
+      "watch": "观察各国监管机构公布的缓冲比例、生效日期以及银行资本余量。若银行盈利和资本充足，提前建立缓冲未必明显增加企业融资成本；经济下行也不自动触发缓冲释放。",
+      "status": "primary_checked",
+      "evidence": "https://www.ecb.europa.eu/press/pubbydate/2026/html/ecb.macroprudentialps_keyprinciples202612.en.html"
     }
   }
 }
