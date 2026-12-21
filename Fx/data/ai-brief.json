@@ -2,15 +2,27 @@
   "schema_version": 1,
   "method": "chatgpt_review_with_cited_sources",
   "reviewed": true,
-  "generated_at": "2026-12-20T05:22:07.216Z",
-  "coverage": "12月18日日本央行政策参考文件专题，复核官方原文与路透同期报道；不涉及盘中价格核验。官方：https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
+  "generated_at": "2026-12-21T12:29:14.155Z",
+  "coverage": "12月18日日本央行官方政策参考文件重新核验，修复当前七天资讯库证据关联；新增政策利率调整事实，不涉及盘中价格。官方：https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
   "claims": [
+    {
+      "type": "F",
+      "statement": "日本央行12月18日政策参考文件显示，无担保隔夜拆借利率目标由约1.25%提高至约1.5%。",
+      "grade": "P1",
+      "evidence_ids": [
+        "a027f83986089eda"
+      ],
+      "uncertainty": "政策目标不等于企业实际贷款利率。",
+      "counter_evidence": [
+        "固定利率合同及银行信用点差可能使企业融资成本变化不同于政策利率。"
+      ]
+    },
     {
       "type": "F",
       "statement": "日本央行政策参考文件明确表示调整利率后金融条件预计仍宽松，后续调整时机与节奏取决于经济、物价及金融条件。",
       "grade": "P1",
       "evidence_ids": [
-        "767e99c6b808b9aa"
+        "a027f83986089eda"
       ],
       "uncertainty": "政策指引并非固定加息日程。",
       "counter_evidence": [
@@ -22,7 +34,7 @@
       "statement": "日本央行认为生产者价格压力正在向消费价格扩散，基础通胀存在高于目标的风险。",
       "grade": "P1",
       "evidence_ids": [
-        "767e99c6b808b9aa"
+        "a027f83986089eda"
       ],
       "uncertainty": "央行风险评估，不是已实现的未来通胀。",
       "counter_evidence": [
@@ -34,7 +46,7 @@
       "statement": "日元融资企业应分别测算浮息负债成本和日元回款折算风险；日本加息本身不能确定日元方向。",
       "grade": "P1",
       "evidence_ids": [
-        "767e99c6b808b9aa"
+        "a027f83986089eda"
       ],
       "uncertainty": "未核验企业具体贷款条款、盘中价格及因果。",
       "counter_evidence": [
