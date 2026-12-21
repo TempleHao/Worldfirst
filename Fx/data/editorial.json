@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T03:26:08.337Z",
+  "updated_at": "2026-12-21T06:24:50Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -1181,6 +1181,13 @@
       "watch": "区分议息前预期与正式决议，关注各央行后续指引及美国消费数据是否持续走弱；若市场已提前定价，政策落地后汇率可能反向变化。报道中的干预价位说法未经官方确认，不作为政策触发线。",
       "status": "secondary_checked",
       "evidence": "https://cn.investing.com/news/forex-news/article-3718154"
+    },
+    "54b8f8d3b7c1270c": {
+      "dek": "聚合标题提示离岸人民币拆息与香港金管局日间回购使用情况值得关注；12月21日具体数据尚未核实。",
+      "insight": "【U】未取得当日报道全文及同日定盘数据，不能确认拆息方向或额度使用比例。【I】若短期CNH资金需求集中且银行可用流动性不足，离岸融资和掉期成本可能上升；日间回购使用增加也可能只是支付结算集中，不能直接推断人民币即期升值或贬值。",
+      "business": "香港主体以美元收款、离岸人民币付款时，可分别核算换汇报价、短期垫资成本和付款截止时间；即使境内人民币贷款基准不变，离岸资金成本也可能变化。",
+      "watch": "关注12月21日各期限CNH拆息定盘及金管局同日分时回购余额，区分日间与隔夜资金需求。若日间用量回落且隔夜资金平稳，结算高峰解释更有说服力。金管局统计页面目前核对到12月18日，不能用于证实21日标题：https://www.hkma.gov.hk/eng/data-publications-and-research/data-and-statistics/daily-monetary-statistics/",
+      "status": "headline_context"
     }
   }
 }
