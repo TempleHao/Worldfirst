@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T15:28:30.674Z",
+  "updated_at": "2026-12-21T19:25:01Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -1217,6 +1217,18 @@
       "watch": "观察各国监管机构公布的缓冲比例、生效日期以及银行资本余量。若银行盈利和资本充足，提前建立缓冲未必明显增加企业融资成本；经济下行也不自动触发缓冲释放。",
       "status": "primary_checked",
       "evidence": "https://www.ecb.europa.eu/press/pubbydate/2026/html/ecb.macroprudentialps_keyprinciples202612.en.html"
+    },
+    "bd34df89ad77a8a6": {
+      "dek": "12月21日多家媒体报道离岸人民币拆息多数上行；香港金管局当日统计确认上午11时日间回购额度使用超过四成。",
+      "insight": "【F/P1】香港金管局当日统计显示，日间回购在上午11时使用额度超过四成，隔夜回购在当日四个观察时点均未使用。【F/P2】观点网及新华财经报道CNH拆息多数上行，尚未核对TMA原始定盘数据。【I】日间支付周转需求与跨夜融资压力并非同一概念；不能仅凭回购用量认定出现持续资金短缺，也不能据此预测CNH汇率方向。",
+      "business": "有香港人民币付款义务的企业，可将当日到账与跨夜融资分开管理：若客户回款晚于供应商付款截止时间，即使日终资金足够，也可能需要日间授信；跨圣诞假期的浮息借款则需关注实际计息天数及合同重定价期限。",
+      "watch": "观察节前一周及两周CNH拆息、日间与隔夜回购使用是否同步上升。若日间用量增加但隔夜需求仍低，可能主要反映支付时点错配。官方统计为时点余额而非累计成交；聚合报道全文及TMA定盘未核对。",
+      "status": "secondary_checked",
+      "evidence": [
+        "https://www.hkma.gov.hk/eng/data-publications-and-research/data-and-statistics/daily-monetary-statistics",
+        "https://www.guandian.hk/article/20261221/10104093.html",
+        "https://www.cnfin.com/kx/detail/20261221/4511699_1.html"
+      ]
     }
   }
 }
