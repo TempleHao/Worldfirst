@@ -1,14 +1,14 @@
 {
   "latest_outcome": "ok",
-  "last_attempt_at": "2026-12-21T05:39:17.766847+00:00",
-  "last_success_at": "2026-12-21T05:39:17.766847+00:00",
+  "last_attempt_at": "2026-12-21T15:17:34.530447+00:00",
+  "last_success_at": "2026-12-21T15:17:34.530447+00:00",
   "succeeded_sources": 9,
   "attempted_sources": 9,
-  "new_items": 0,
+  "new_items": 5,
   "sources": {
     "worldfirst": {
       "ok": true,
-      "matched": 2
+      "matched": 3
     },
     "airwallex": {
       "ok": true,
@@ -16,7 +16,7 @@
     },
     "payoneer": {
       "ok": true,
-      "matched": 1
+      "matched": 2
     },
     "xtransfer": {
       "ok": true,
@@ -24,7 +24,7 @@
     },
     "lianlian": {
       "ok": true,
-      "matched": 10
+      "matched": 11
     },
     "pingpong": {
       "ok": true,
