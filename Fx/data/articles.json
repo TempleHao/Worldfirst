@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T05:39:48.046485Z",
-  "attempted_at": "2026-12-21T05:39:48.046485Z",
+  "updated_at": "2026-12-21T07:56:51.502475Z",
+  "attempted_at": "2026-12-21T07:56:51.502475Z",
   "articles": [
+    {
+      "id": "0dd1913cab42b39d",
+      "title": "核心PCE決定美聯儲下一步！美元指數、黃金交易邏輯 - 風火輪傳媒有限公司",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1uRk9tenBoMlRVUEEzbGRJQUVNLUY5RlBHVkZSMHd3NzdITjNzQ19DM2ROWGVpaWNwQlhYU3FKRHgzWi1KSE10akZlNWJIOEFlUXRzMEp2MzNrVEVmSHI1b1lIWUhtcVIxVVVSU2R2anlJTDNt?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-21T06:30:25Z",
+      "topic": "通胀与就业",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及经济指标；需先核对统计口径、实际值、预期值及前值。"
+    },
     {
       "id": "27dff795a77e89e9",
       "title": "亚洲货币涨跌互现，美元回落，韩元仍承压",
@@ -49,9 +63,9 @@
       "summary": "涉及经济指标；需先核对统计口径、实际值、预期值及前值。"
     },
     {
-      "id": "8ddf189b7af089ee",
+      "id": "24f41e116a079986",
       "title": "(Research Paper) IMES DPS: Supply Shocks and Inflationary Pressures in Global Value Chains: The Role of Network Centrality",
-      "url": "http://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm",
+      "url": "https://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm",
       "source": "日本央行·官方发布",
       "source_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
       "published_at": "2026-12-21T02:00:00Z",
@@ -82,7 +96,7 @@
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tMWlVYzkwRFp5ckExM0x1MXJKekZDVVhfNUpFMzlQWHg1R1hPWW5DWXp3Vm1tcV9YUmZZYkVjUDJ5TkJ0blNPYkw5R1hEZHZ0UW9yNkJsUWVyMHVESHVuWWpvZlM4WEk?oc=5",
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-21T01:17:52Z",
+      "published_at": "2026-12-21T01:22:24Z",
       "topic": "外汇市场",
       "pairs": [
         "USD/JPY",
@@ -130,6 +144,20 @@
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
       "published_at": "2026-12-20T23:28:00Z",
+      "topic": "外汇市场",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
+    {
+      "id": "16c97e84cefd39e4",
+      "title": "《金屬》美元指數上漲LME基本金屬多數下跌- 新聞 - MoneyDJ",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbm9pS1dNaHRVTHFrcWRMQlNoUk9oOTNJTnZaSkJ5SzVSbmNXVlJLZkhJRTJpS3dkbVB3dFNyUFV4amRwb0dmTGxHQXFyZlJpNDEzejVfT09Za3VVMm50R2pYN2kzeU1zaFlDSWdkSFJNYlBibmtmYmRSWXlGX0hnaS1WWldocERjZmhOUjU1S0FqQQ?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-20T22:33:00Z",
       "topic": "外汇市场",
       "pairs": [],
       "verification": "aggregated_unverified",
@@ -756,9 +784,9 @@
       "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
     },
     {
-      "id": "767e99c6b808b9aa",
+      "id": "a027f83986089eda",
       "title": "(Reference) Change in the Guideline for Money Market Operations (December 2026 MPM)",
-      "url": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
+      "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
       "source": "日本央行·官方发布",
       "source_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
       "published_at": "2026-12-18T02:53:00Z",
@@ -3668,48 +3696,6 @@
       "time_basis": "aggregator_listing",
       "analysis_mode": "rule_index",
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "2d54485c1daed251",
-      "title": "美元指數價格預測：上揚勢頭似乎將延續至106.00以上 - FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMEEtNmhPa00xbXh1ZlZmQUpFdm8zR2tQZ3pGSUFBN1AyVUpfYzhOeFdKRHBNSlcyMDRmb0pmaF8yRjlGZzNVeGxmUFRRbVE1aXloc2t2bzlpM2FsTFdEbEkzNVp2UFlNTEN1V0RNVmJTQTNybjRoZEZtQTdVWmE4WGdaTTNTOWx3R3hndUg1MVNHa0w1SDQ1dWRJQmtBRUQxMEdOYm5xUDF3ci1ZNVpTd2JIMTc0SU9I?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-14T07:52:37Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "e9bcbd8a97ea79bb",
-      "title": "紐元/美元價格預測：下傾的20日EMA支持進一步下跌。 - FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPU2l0ZUJDVEFYZU1oOHIxZFV3ZWdwb0tvc1gtT0U2N2lKZk9wRVZnZEJuZ0lsWDA0RWZyWjZBVWhPOGc1bGt5azZoaWZibWFHVC1VRkZ0Z3Y0bXcyeGJyRXZWSUx2TUg1OENCbFhwaURsSGZaV2JscFlNRkNqa1phbEVsSVkwYkZDeldfTUJYSEtJbmkxT0RoQTB2M2JGRjZlSEJudUozZFZxanhGWExXQlROWTJYZw?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-14T06:43:19Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "b2ac9a6c7ed15374",
-      "title": "《匯市簡訊》美元兌離岸人民幣持穩，等待中國11月經濟活動數據出爐 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5HSEloRHktMTgxUHNwZGJ1TUkya1ZtdnVPTWhNdmgtSlpFNGdkVzlJZVZQSWl0NmtyQ1VjSkRNbGhUNU1lNGxOOXN3cWo2eE5kMEk1bUt2V0lxRS1VSjZNWGNsSER3TDJXRlRjaDBOMmxYSXl2ZHVv?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-14T06:15:44Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     }
   ],
   "sources": [
@@ -3751,7 +3737,7 @@
     {
       "name": "日本央行·官方发布",
       "ok": true,
-      "count": 15,
+      "count": 14,
       "latest_item_published_at": "2026-12-21T02:00:00Z",
       "error": null
     },
@@ -3765,13 +3751,13 @@
     {
       "name": "Google新闻·中文外汇聚合",
       "ok": true,
-      "count": 36,
-      "latest_item_published_at": "2026-12-21T03:36:01Z",
+      "count": 33,
+      "latest_item_published_at": "2026-12-21T06:30:25Z",
       "error": null
     }
   ],
-  "latest_article_published_at": "2026-12-21T05:04:33Z",
-  "new_article_count": 5,
+  "latest_article_published_at": "2026-12-21T06:30:25Z",
+  "new_article_count": 4,
   "analysis_mode": "rule_index",
   "window_hours": 168,
   "ai_brief": null,
