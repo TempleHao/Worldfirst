@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T06:24:50Z",
+  "updated_at": "2026-12-21T10:22:14Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -1188,6 +1188,15 @@
       "business": "香港主体以美元收款、离岸人民币付款时，可分别核算换汇报价、短期垫资成本和付款截止时间；即使境内人民币贷款基准不变，离岸资金成本也可能变化。",
       "watch": "关注12月21日各期限CNH拆息定盘及金管局同日分时回购余额，区分日间与隔夜资金需求。若日间用量回落且隔夜资金平稳，结算高峰解释更有说服力。金管局统计页面目前核对到12月18日，不能用于证实21日标题：https://www.hkma.gov.hk/eng/data-publications-and-research/data-and-statistics/daily-monetary-statistics/",
       "status": "headline_context"
+    },
+    "fd14465d117ace60": {
+      "title_zh": "美元指数回落，市场等待美国PCE通胀数据",
+      "dek": "12月21日FXStreet报道美元走软；美国经济分析局日程确认，11月个人收入与支出报告将于12月23日公布。",
+      "insight": "【F/P1】BEA日程确认12月23日美东时间8:30公布11月个人收入与支出，同时公布第三季度GDP第三次估计。【O/P2】FXStreet报道市场关注核心PCE及后续加息预期，盘中美元走势未独立核验。【I】若核心通胀高于预期而消费仍强，美元短端利率预期可能上修；若通胀和实际消费同时走弱，传导可能相反。同一时点GDP修订亦可能影响市场，不能把价格变动全部归因于PCE。",
+      "business": "北京时间23日21:30的数据窗口接近圣诞假期。对美元收款、人民币发薪或欧元采购企业，宜将报价有效期、银行付款截止时间及美元浮息融资重定价日分开核算；即使参考汇率不变，假期点差和到账延迟也可能增加实际成本。",
+      "watch": "核对核心PCE月率与年率、实际消费及GDP修订；若数据符合预期，美元可能不出现明显方向变化。关注银行假期服务公告，勿将媒体盘中报价当作可成交价。官方证据仅确认公布安排，不确认行情或尚未公布的数据。",
+      "status": "secondary_checked",
+      "evidence": "https://www.fxstreet.com/news/us-dollar-index-softens-below-10650-as-traders-await-us-pce-inflation-release-202612210258"
     }
   }
 }
