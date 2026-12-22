@@ -1,8 +1,36 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T23:06:16.660742Z",
-  "attempted_at": "2026-12-22T23:06:16.660742Z",
+  "updated_at": "2026-12-22T23:55:16.810079Z",
+  "attempted_at": "2026-12-22T23:55:16.810079Z",
   "articles": [
+    {
+      "id": "1583c50add8d5c14",
+      "title": "Minutes of the Monetary Policy Meeting on October 29 and 30, 2026",
+      "url": "http://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
+      "source": "日本央行·官方发布",
+      "source_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+      "published_at": "2026-12-22T23:50:00Z",
+      "topic": "货币政策",
+      "pairs": [],
+      "verification": "official",
+      "time_basis": "publisher_rss",
+      "analysis_mode": "rule_index",
+      "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
+    },
+    {
+      "id": "1a34eac0df6268f3",
+      "title": "市場靜待美國PCE數據公布 美元指數同美債息表現平穩 - www.5news.com.hk",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iM1VXNzl3TnB2bFFxQ242bG4wdXNRWHU1Zk9PTXJhQi15aHJ3SmRzYzV5R1otUWFHNTJkWnNUSTRrelp1VDFJOFZaNU0zdFBVM0xDVHBRMzFTcVJWX0JQVi1VZndzMmlEWC1kc1J5OWp4MDNWWUE?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-22T23:40:47Z",
+      "topic": "通胀与就业",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及经济指标；需先核对统计口径、实际值、预期值及前值。"
+    },
     {
       "id": "15a0a33f4298819f",
       "title": "美元和美債息基本持平 - 香港電台新聞網",
@@ -148,6 +176,20 @@
       ],
       "verification": "single_source",
       "time_basis": "publisher_rss",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
+    {
+      "id": "47a6804766a00084",
+      "title": "討論牆 | 美元指數假突破翻黑 金價反彈訊號浮現 - LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xdFFhRkxSMTAyVS1TdXJqOGtFcDEwVUZjaG1RWTF6LVZaZVZoTzlITzMtUUZhN0NXWll5TFA3UjZNOElzQjFXQkFEdmlnR1pTb3RETWo4dmFuaDVGUG51R1o0T1Q?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-22T07:32:36Z",
+      "topic": "外汇市场",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
       "analysis_mode": "rule_index",
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     },
@@ -496,9 +538,9 @@
       "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
     },
     {
-      "id": "ec0a7abe25ee7723",
+      "id": "f886578dae83850c",
       "title": "香港金管局與印尼央行正式實施印尼盾與離岸人民幣雙邊貨幣交易框架財經新聞Financial News - AAstocks",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVTJwX3JRVGFSWmJ4bElaWEIteDdWa2l4bGs1Y190QWtkTTcwMHpZUWJqNkQ4RHZxQ2NYT3ZPYkI2OHVxS3FPTlpOeVozODhHNmJOeTRDYk5CaVFzZFlhZW8yRlNhODcyVmtyTURMSFVTMkl3WjQ4Smw0VHREd2p2TlhFSl82cmc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWGtiZkxHMVJOQUY5bW9LYTBsVm1aMUpVX25vVEVic0psVTVIRmRmV1N5b0dlYUtDcFJUSTl5LWtXcHhwYlpxNHpqanQzc2luc09qckI1X05LWkpyR0R3YzZ6WjA2MHZNek5vTGllX2E5aktNdEZFRTV5Sy1DZWJyVXc0MnlxZ3pnalNYWm9EZlpBcWtSSjI0?oc=5",
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
       "published_at": "2026-12-21T12:53:00Z",
@@ -511,7 +553,7 @@
     },
     {
       "id": "1ba7ad261ffbabf8",
-      "title": "香港金管局與印尼央行正式實施印尼盾與離岸人民幣雙邊貨幣交易框架 - AAstocks",
+      "title": "香港金管局與印尼央行正式實施印尼盾與離岸人民幣雙邊貨幣交易框架 - AASTOCKS.com",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcS10OGFVR2dfSGd3VzFlNXMtSFhycEVSeWZMcU1ueVBvRWdNZWZ3Sk1jY1duNHJBWEhkMkFqWExwUF9TcURzNUF5Vi02cE41VzhxYVlfTWI5UHBKR0tKSlROSjZxbEdVOGF3T2ViakgyVDBHa05uYjZOVU96WU5idDktTVlfYVE?oc=5",
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
@@ -3186,78 +3228,6 @@
       "time_basis": "publisher_rss",
       "analysis_mode": "rule_index",
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "c56d31b9b1f46f62",
-      "title": "《汇市简讯》美元/离岸人民币上看下一阻力位；看涨交叉料很快出现 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OMDVmeVkteXo4dW15bWN5Ti1nMU5IVUJMbjRmX045S3ZlZ3FLWnhpMy1JLUNTNmstVmt0X2Z2S2N1ZGhkLUJjRGZwSlhjOFowNEdXU3F5c2JObDRVeEg0NElodXZyTXlqTHZfMG9RTjNGY0hJYmww?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-15T23:39:02Z",
-      "topic": "人民币",
-      "pairs": [
-        "USD/CNH"
-      ],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及人民币；应区分中间价、在岸与离岸汇率及新闻时点。"
-    },
-    {
-      "id": "aae51c778f178756",
-      "title": "《匯市簡訊》美元/離岸人民幣上看下一阻力位；看漲交叉料很快出現 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40UnR3eFVJVHowUEJSV0xZWHl3ZjZhSk1seVc0eXN1V3hIYnJhYkVTam1hVDBtRHpSYk16MmJlcS0tWWpfRnpyeE0zMUZFdVdoSkh5M1RtTjB6b0pWVHVjeVIyUDVhUzIxWnRSOF91ZV83NU9aS2dydA?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-15T23:39:02Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "fa4de80555d623e8",
-      "title": "美元指數衝上 21 個月新高 比特幣週二跌破 4.4 萬美元關卡 - 商傳媒 - SUN MEDIA",
-      "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxPZ3pZVWZxVjFHb19JMjNQRkVQaEhOcjRKSXdNVlRkbnVXbjlzdGYwMlJUeFZLdXlmaVF3R0cwQ0RCRE45Y19uQVBnLVlZcHJTX1FYWDdId2x4LW9OcmVkMmRNT1dqQ2V3ZkJUOW9XaHdKbTNhcVg2ZFJ4RDRzVnU2TFI3Sm1SQzFXOUR0d0w2MWlOVFREZDJSN1N1WWZyTUZCMnhPcUJHUDBLVjA2dU9QRWJ2d1pxaENfSWluTjc3Y2tONGlmRjlmYXpvVFlsRGNJWk51anRTRXR0R28tVHVidVdmUkJ2M09HbjRZQWI3ZFhZNDVIVTZDQm9nZTdXSnoySWRrQVYxaXhSdWllNmxhVHB1UzlOeXVCSGd6SGo5dVRtMHFWdU1lQkFxV3BsdGF0c1BOUzE5ZHhmUmxtM1Y5VWRMUDRYVmJxRGZoUmtBdEZxU1lfMVVFejhyaUFfY0hQZzlUR25LUEl6T2x4ZTdVa2lWVllBTjduSFZVSUt6LWJNQQ?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-15T23:32:37Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "a25363492ea5ff8e",
-      "title": "美元指數衝上 21 個月新高 比特幣週二跌破 4.4 萬美元關卡 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOSVcyZ1djWWEwZldaa3JESzZidG1IU08tZGNLcmZsaFJCb2U1ZE5NNndwWTFVQ19jeHhUVlFGTmpqYU9uc1N3U2JiVGkwWHhHazlSWUdKMFFaYjl2WGpMOEZQVDdPbmRYOXFzUm8tUE5Ydy1ZZGhFZl9TMlJySThRdlNLem1KMmExOVNyalZBMk1wZ2UxQ3BpZnh1MkFhQU5SdmRTbFVNMWk1SFZZMnlESzU0ZU54UzYwc2tJdW9lUWdsWWo5MjV0V0diMHVqUDY4ZmloTDZTOEphQjFXbmdPWUxxLVRhbVNQR1kzR25aVGRUNlR0VnFFdjRDVDJfS3REUmdScEpkODJVcXBrS0FDS3NJUEUwbTNxcGxPYkQ3NHp0SHV6aHdSV09HUEtfTHNS?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-15T23:32:37Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "28c38eb26c8edb68",
-      "title": "美元指數衝上21 個月新高比特幣週二跌破4.4 萬美元關卡- 財經新聞 - PChome Online 新聞",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdkp3THpOLVRMSW41YklSNWdqS3dLd3JWclBMWG9iTjFabjlGQ04ybW5uTC1yT1RHeExqdkZ2R1p6OVBwTnBkcXYydXNzR01fSlhKOEstUHhsQ1I2ZDhxemlFNHZlSmJVczk1Uk9RemFaU0c2TkF2VExLZDlZaUFtQ3RBb3U0ZnJrLXhyNw?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-15T23:32:37Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     }
   ],
   "sources": [
@@ -3299,8 +3269,8 @@
     {
       "name": "日本央行·官方发布",
       "ok": true,
-      "count": 13,
-      "latest_item_published_at": "2026-12-22T05:00:00Z",
+      "count": 14,
+      "latest_item_published_at": "2026-12-22T23:50:00Z",
       "error": null
     },
     {
@@ -3313,12 +3283,12 @@
     {
       "name": "Google新闻·中文外汇聚合",
       "ok": true,
-      "count": 47,
-      "latest_item_published_at": "2026-12-22T22:32:00Z",
+      "count": 46,
+      "latest_item_published_at": "2026-12-22T23:40:47Z",
       "error": null
     }
   ],
-  "latest_article_published_at": "2026-12-22T22:32:00Z",
+  "latest_article_published_at": "2026-12-22T23:50:00Z",
   "new_article_count": 4,
   "analysis_mode": "rule_index",
   "window_hours": 168,
