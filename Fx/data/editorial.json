@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T12:28:16.192Z",
+  "updated_at": "2026-12-22T14:28:34.357Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -1257,6 +1257,17 @@
       "watch": "关注英国后续消费与工资数据、英美短端利率预期以及美国PCE公布后的同时间窗口汇率；若英国通胀持续偏高，增长下修未必带来利率预期下降。",
       "status": "primary_checked",
       "evidence": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/quarterlynationalaccounts/julytoseptember2026"
+    },
+    "7e4265b1c5d6dc1f": {
+      "dek": "美国经济分析局安排12月23日同时公布11月个人收入与支出及三季度GDP第三次估值，美元面临节前双重数据检验。",
+      "insight": "【F/P1】BEA发布日程确认两份报告均在美国东部时间上午8:30公布。【O/P2】路透社12月22日报道市场已计入进一步加息预期。【I】通胀与增长若同时超预期，可能强化美元利率预期；若两者背离，不能将汇率反应单独归因于PCE。【U】英为财情原文无法打开，不核实标题所述盘中高位。",
+      "business": "北京时间23日21:30公布数据，处于亚洲多数银行常规营业时间之后。跨境企业可核对节前美元付款的报价有效期、银行受理截止时间与价值日，区分汇率风险和假期到账延迟；已有固定汇率合同仍需考虑履约资金是否及时到位。",
+      "watch": "关注核心与整体PCE、GDP修订及消费分项是否同向，以及数据公布后利率预期变化。若通胀符合预期，已计入的加息预期可能限制美元反应；年末资金流也可能主导短期波动。",
+      "status": "primary_checked",
+      "evidence": [
+        "https://www.bea.gov/news/schedule",
+        "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/"
+      ]
     }
   }
 }
