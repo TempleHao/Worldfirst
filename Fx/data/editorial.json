@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T03:29:48.756Z",
+  "updated_at": "2026-12-22T12:28:16.192Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -1249,6 +1249,14 @@
         "https://cn.investing.com/news/forex-news/article-3723527",
         "https://www.marketscreener.com/news/canadian-dollar-hits-one-week-high-as-risk-appetite-improves-ce7850d3da8cf121"
       ]
+    },
+    "0d5afef05e3361e7": {
+      "dek": "12月22日英国国家统计局将三季度实际GDP环比增速由0.7%下修至0.6%，但仍高于二季度的0.5%。",
+      "insight": "【F/P1】官方季度国民账户确认下修0.1个百分点，实际人均家庭可支配收入环比持平。【I】增长下修若降低英国利率预期，可能压制英镑，但增长仍为正且较二季度加快；美国通胀预期变化也可能抵消英国因素。【U】原媒体全文未能打开，标题所述英镑盘中表现及因果未核实。",
+      "business": "英国消费客户的实际收入停滞提示订单增长与回款能力需单独评估；英镑收款、美元采购的企业可区分订单毛利与GBP/USD折算风险，不能把GDP下修直接换算为汇兑损失。",
+      "watch": "关注英国后续消费与工资数据、英美短端利率预期以及美国PCE公布后的同时间窗口汇率；若英国通胀持续偏高，增长下修未必带来利率预期下降。",
+      "status": "primary_checked",
+      "evidence": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/quarterlynationalaccounts/julytoseptember2026"
     }
   }
 }
