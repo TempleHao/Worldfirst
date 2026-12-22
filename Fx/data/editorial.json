@@ -1200,13 +1200,15 @@
     },
     "ad963c87380ae469": {
       "dek": "12月21日香港金管局与印尼央行宣布启动印尼盾与离岸人民币直接兑换和结算安排，指定香港19家、印尼17家银行参与。",
-      "insight": "【F/P1】双方官方公告确认框架已实施，覆盖贸易及投资交易。【I】若直接货币对形成足够流动性，企业可能减少经美元中转的兑换环节；但直接报价点差可能抵消节省，不能据此判断人民币升值或美元需求必然下降。",
-      "business": "印尼盾回款、人民币采购的企业可向指定银行了解IDR/CNH直接结算的准入、到账币种及费用，并与IDR→USD→CNH路径按同一金额和时点比较净到账额。若合同仍以美元计价，直接结算不自动消除美元敞口。",
+      "insight": "【F/P1】双方官方公告确认框架已实施，覆盖贸易及投资交易。【I】若直接货币对形成足够流动性，企业可能减少经美元中转的兑换环节；但直接报价点差可能抵消节省，不能据此判断人民币升值或美元需求必然下降。【F/P1】印尼央行12月17日公布的第41号规则进一步区分内地CNY与香港CNH账户，并调整指定银行的远期及掉期业务规则；这属于结算基础设施变化，不等于所有企业自动获得相关产品。",
+      "business": "印尼盾回款、人民币采购的企业可向指定银行了解IDR/CNH直接结算的准入、到账币种及费用，并与IDR→USD→CNH路径按同一金额和时点比较净到账额。若合同仍以美元计价，直接结算不自动消除美元敞口。 对需要远期锁定印尼盾采购成本的企业，可另行确认指定银行是否提供符合基础交易要求的远期产品，以及交割账户、期限和提前终止费用。",
       "watch": "观察指定银行实际开通范围、报价深度、结算截止时间及贸易单据要求；若直接市场流动性不足，传统美元中转仍可能更便宜。官方公告未披露实际成交规模或节省幅度；聚合媒体原文未单独核对。",
       "status": "primary_checked",
       "evidence": [
         "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261221-5/",
-        "https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2827426.aspx"
+        "https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2827426.aspx",
+        "https://www.bi.go.id/id/publikasi/peraturan/Pages/PADG_412026.aspx",
+        "https://ekonomi.bisnis.com/read/20261222/9/2031392/17-bank-ri-dan-19-bank-hongkong-bakal-fasilitasi-transaksi-rupiah-renminbi"
       ]
     },
     "db2f9ecb793ed233": {
