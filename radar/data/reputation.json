@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "model_version": "reputation-v1.1",
-  "generated_at": "2026-12-22T13:59:15.844030+00:00",
+  "generated_at": "2026-12-22T23:05:46.780986+00:00",
   "scope": "九家跨境支付公司，收录新闻和有限公开社交线索；不是平台全量覆盖",
   "limitations": [
     "当前仅分析标题和摘要，缺少正文、评论、浏览量和真实互动数据",
@@ -12,10 +12,10 @@
     "没有历史完整覆盖基线，不计算可信的同比/暴增百分比"
   ],
   "overview": {
-    "articles": 171,
+    "articles": 172,
     "events": 113,
     "sentiment": {
-      "中性": 170,
+      "中性": 171,
       "负面": 1
     },
     "crisis": {
@@ -92,10 +92,10 @@
       "risk_level": "一般",
       "risk_score": 0,
       "materiality": 0,
-      "independent_publishers": 2,
-      "publisher_count": 2,
+      "independent_publishers": 3,
+      "publisher_count": 3,
       "official_sources": 0,
-      "mention_count": 2,
+      "mention_count": 3,
       "source_platforms_observed": [
         "news_web"
       ],
@@ -111,7 +111,8 @@
       ],
       "items": [
         "search-02e5ad5e4e91c60aaa",
-        "search-f9dcfd1f5c7b7a4db4"
+        "search-f9dcfd1f5c7b7a4db4",
+        "search-4be3e1b2ccdf3722c6"
       ]
     },
     {
