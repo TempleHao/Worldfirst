@@ -19,6 +19,99 @@
   },
   "items": [
     {
+      "id": "search-7299b81d6138d1afca",
+      "company": "worldfirst",
+      "date": "2026-12-22",
+      "title": "万里汇全球账户在马来西亚如何核对收付款币种 - 全球定制网",
+      "summary": "万里汇全球账户在马来西亚如何核对收付款币种 - 全球定制网",
+      "category": "市场动态",
+      "priority": "normal",
+      "source": "全球定制网",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE96UnMtblZ4aXQtM1BiUlJwQjZuM2dUd1VlWllQRFhNMWRpVy15THZrUW40RDNTV01pZTgtTW9JSERBZE4xb1FvcHpzRDduZw?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-6c2201d8c1df",
+        "distinct_publishers": 1,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
+      "id": "search-02e5ad5e4e91c60aaa",
+      "company": "lianlian",
+      "date": "2026-12-22",
+      "title": "连连数字(02598)12月22日斥资约19.96万港元回购9.2万股_股市直播_市场 - 中金在线",
+      "summary": "连连数字(02598)12月22日斥资约19.96万港元回…",
+      "category": "市场动态",
+      "priority": "normal",
+      "source": "中金在线",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9QaUxPSGNVZkR2X2s4UjJzTVphYUU1S3RRRTBzX0haaXZpN01ZUUwtcWJPdnJVZkpxZWVaNlpXbGN3MHlVX2dyYnFkbzdMRThGUnJBSjRfWEFObFZVNmlfNW5nRVBqeGhyVGEwcFJR?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-721c45b563ca",
+        "distinct_publishers": 2,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
+      "id": "search-f9dcfd1f5c7b7a4db4",
+      "company": "lianlian",
+      "date": "2026-12-22",
+      "title": "连连数字(02598)12月22日斥资约19.96万港元回购9.2万股 提供者 智通财经 - 英为财情 Investing.com",
+      "summary": "连连数字(02598)12月22日斥资约19.96万港元回…",
+      "category": "市场动态",
+      "priority": "normal",
+      "source": "英为财情 Investing.com",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iNW0tanFMNDVreE5iRVlCc1lSaHRZbnUtbHB2T3FZRklpdWczdVdkUTVkS0UyWVVkQllqcTdiTFlqX1N5S1JyQmJVdzJobi1kcm1LVkhScFcxUGJZdWJoLUpkYTRoelNTRENwQWNwcVo?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-721c45b563ca",
+        "distinct_publishers": 2,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
       "id": "search-85cff558bb89c05729",
       "company": "worldfirst",
       "date": "2026-12-21",
@@ -929,6 +1022,37 @@
       "source": "TradingView",
       "source_type": "search",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yalFrcUFVbDl0SWZibWkxa2lYczc2M3JxNXkxRXJ6WE9yOWxzN0g0WWk0dGg3NzZwWjdMQ1ZRSFQ0YkNLSmp1cnRTMEF5akdIRXlPOEN5amo5UlRoS3VmalRVcVQ2UQ?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-144485b67a13",
+        "distinct_publishers": 1,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
+      "id": "search-e2146d00a04d35ec15",
+      "company": "airwallex",
+      "date": "2026-12-13",
+      "title": "代币化金融产品结算网络Metal完成种子轮融资，Airwallex和Capital49联合领投 - TradingView",
+      "summary": "代币化金融产品结算网络Metal完成种子轮融资，Airwa…",
+      "category": "AI与产品",
+      "priority": "normal",
+      "source": "TradingView",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBkcGY0dnV6M0s1Y0x0T0p5MXZhOGVPMGNGTm40Mm9FVl9FUDFPeTZYSU1Nbi0zUThhTjByUmZQRzR4eW5pV1lEd0xnbmNnQzlXWkhLZkI3QVhxVEY5OHNJT1d5QVBHQQ?oc=5",
       "status": "unverified",
       "sentiment": {
         "label": "中性",
@@ -5266,6 +5390,6 @@
       }
     }
   ],
-  "updated_at": "2026-12-22T00:34:19.013811+00:00",
+  "updated_at": "2026-12-22T13:59:11.769011+00:00",
   "coverage_notice": "已核实的历史样本与实验性公开搜索RSS线索；不包含全量社媒数据"
 }

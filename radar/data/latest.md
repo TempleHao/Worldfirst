@@ -2,6 +2,9 @@
 
 搜索线索未经人工核验。此数据不等于全网舆情覆盖。
 
+- **2026-12-22｜万里汇** 万里汇全球账户在马来西亚如何核对收付款币种 - 全球定制网 [原文](https://news.google.com/rss/articles/CBMiTkFVX3lxTE96UnMtblZ4aXQtM1BiUlJwQjZuM2dUd1VlWllQRFhNMWRpVy15THZrUW40RDNTV01pZTgtTW9JSERBZE4xb1FvcHpzRDduZw?oc=5)（unverified）
+- **2026-12-22｜连连国际** 连连数字(02598)12月22日斥资约19.96万港元回… [原文](https://news.google.com/rss/articles/CBMibkFVX3lxTE9QaUxPSGNVZkR2X2s4UjJzTVphYUU1S3RRRTBzX0haaXZpN01ZUUwtcWJPdnJVZkpxZWVaNlpXbGN3MHlVX2dyYnFkbzdMRThGUnJBSjRfWEFObFZVNmlfNW5nRVBqeGhyVGEwcFJR?oc=5)（unverified）
+- **2026-12-22｜连连国际** 连连数字(02598)12月22日斥资约19.96万港元回… [原文](https://news.google.com/rss/articles/CBMicEFVX3lxTE9iNW0tanFMNDVreE5iRVlCc1lSaHRZbnUtbHB2T3FZRklpdWczdVdkUTVkS0UyWVVkQllqcTdiTFlqX1N5S1JyQmJVdzJobi1kcm1LVkhScFcxUGJZdWJoLUpkYTRoelNTRENwQWNwcVo?oc=5)（unverified）
 - **2026-12-21｜万里汇** 蚂蚁国际万里汇在马来西亚推出全球账户服务 - 手机新浪网 [原文](https://news.google.com/rss/articles/CBMiS0FVX3lxTE8tX3lPdmlnTFQzRmpjMmRQT3pZdGJGVnhfWk91SlNJdDlSUmJ4M1VscDBkMWY4aE56NmNRc1REN1RtMlRZWDczM1AyZw?oc=5)（unverified）
 - **2026-12-21｜万里汇** 万里汇在马来西亚推出全球账户服务 - 电商派 [原文](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1paVEyTEVKZll3cEJaM0tuRWVKZ0JPT0xVOUxLMm9NMW1FdzE1blFZRThxSFlrRm1ZeVR5NC1OVG9ZeFRSc3BLR1B0dFJEdEdDUXVlQTd3MjlXdnJGZ2lsQg?oc=5)（unverified）
 - **2026-12-21｜连连国际** 连连数字(02598)12月21日斥资约87.66万港元回… [原文](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FcFBrQWFZQzdVamJaRG90c05CWEJBajREQmN3Sm5mTmFDeHlibFNWbTAxWmtCaUlHUGFNRzVnaktYcDlaZkdhdUpwakxtRHpWVzhzV01YNzQydHc5bHc?oc=5)（unverified）
@@ -32,6 +35,7 @@
 - **2026-12-14｜连连国际** 连连数字(02598)12月14日斥资约101.96万港元… [原文](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tREUwdVVBczBMaUg1MVBXbkt2TkpiMHhDMV85bV9GUlFjWmk0Qk9vUkJfV3NGM2FyMjhPS2R4UlhxZllNcE4tallIaFRCRHNoQnRQdGxUWEc1enRCdHMtQQ?oc=5)（unverified）
 - **2026-12-14｜连连国际** 连连数字(02598)12月14日斥资约101.96万港元… [原文](https://news.google.com/rss/articles/CBMiTEFVX3lxTE8zeGxUdlkwSGltZm5jRVR0bGZMTm5oZ2x4MHM0MklpaWFQd3V0ZmtfY2ZfV3hLQ1FtMVlqY3g3VGdNZTlwU2M5aVB5bF8?oc=5)（unverified）
 - **2026-12-13｜空中云汇** 代币化金融产品结算网络Metal完成种子轮融资，Airwa… [原文](https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yalFrcUFVbDl0SWZibWkxa2lYczc2M3JxNXkxRXJ6WE9yOWxzN0g0WWk0dGg3NzZwWjdMQ1ZRSFQ0YkNLSmp1cnRTMEF5akdIRXlPOEN5amo5UlRoS3VmalRVcVQ2UQ?oc=5)（unverified）
+- **2026-12-13｜空中云汇** 代币化金融产品结算网络Metal完成种子轮融资，Airwa… [原文](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBkcGY0dnV6M0s1Y0x0T0p5MXZhOGVPMGNGTm40Mm9FVl9FUDFPeTZYSU1Nbi0zUThhTjByUmZQRzR4eW5pV1lEd0xnbmNnQzlXWkhLZkI3QVhxVEY5OHNJT1d5QVBHQQ?oc=5)（unverified）
 - **2026-12-12｜连连国际** 连连数字(02598.HK)：翌日披露报表内容摘要_公告简… [原文](https://news.google.com/rss/articles/CBMiYkFVX3lxTE93TkQ2aUR5NHp4TE8xM3NRdjhUa1hmMXlIc2p4ZGdkOTM2eHVRdWdzTkYxWU5fYi1rcHhXbXBGZmw4dVhVMF9BWmNBaE5OU3QzZW0tVGh1Rm9lMVlNZEVvOUln?oc=5)（unverified）
 - **2026-12-12｜万里汇** 万里汇提款是属于公转私还是私转私呢？ - 云登指纹浏览器的… [原文](https://news.google.com/rss/articles/CBMia0FVX3lxTFBxak1SS0thcG5qeHlsVlV6NEFyY056bTA1RTZaaldlVjRqWGt0amVxZVpsMXd3ZElaaFRvUTUySElxM1ZHM3d4MlF4aERONFloQkRaV2NtbVB1VWRXZjZLaDRsOElWTjc0amFv?oc=5)（unverified）
 - **2026-12-11｜连连国际** 连连数字：12月11日斥资63.14万港元回购27.85万… [原文](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xbm5TQXlxbElwa0JzeDBiV08yaDJ5TGNxd0pzRGFpVFZRQl9XZXA1cGhhRmRvVmw3M2JFb2w1Q1pYR3NQTHNhZHpFaGR5Z0Z0cmoyT3lkdEVvZXZmVERXS3gySldmUQ?oc=5)（unverified）
@@ -118,7 +122,3 @@
 - **2026-11-23｜连连国际** 连连数字(02598)11月23日耗资约80.33万港元回… [原文](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RSjFaakVVc1VKOFF4ZVNuOWlHZnozMTA5d2Y2RFVYd21VVTNheWVVVHFMZkliSllZU1RYdDFqc284QXBuMENFTW5VM0N3X2RDYkVqRUZfekJnaVdUY1pWUA?oc=5)（unverified）
 - **2026-11-23｜连连国际** 连连数字：11月23日斥资80.33万港元回购31.7万股… [原文](https://news.google.com/rss/articles/CBMiZkFVX3lxTE14cHpyY2FiZnF2Y3NIT0tUUGo1OEx2akptU0NGUDlzc1pyWnllMzhkRXh3MmtBSjh4QWQ1WVRqVlFyZ3gycjdHRG5QUHMyUUlRWExoM25TNWlpSXNISDlPbFJ0OEJ5QQ?oc=5)（unverified）
 - **2026-11-23｜连连国际** 连连数字(02598)11月23日耗资约80.33万港元回… [原文](https://news.google.com/rss/articles/CBMicEFVX3lxTE9QaGktSTl0R1V5VmY1bV91TWxMOVNDVVVtT0o1a3FVelF6NlVoMS1QUGFteVRzRnRNeWV0YzhKQnBUX2hORjl3V2Y4OV81WUtmLWsxRXRIZjFaVmd6VGdobk5pOTcwTDNBdlRCMUEzejk?oc=5)（unverified）
-- **2026-11-23｜连连国际** 连连数字回购31.7万股H股 耗资约80.33万港元 - … [原文](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUaXgwM2hsR2F0MmJ3QkZzbDNFTWZZa0x2alFTQktKeGh6cGJZMENFUElTX2doMlctT0ZzRG92Tl9HcEQwYWlGb0FMeXlKYjBqenNlZFRqLXdRWkRn?oc=5)（unverified）
-- **2026-11-23｜连连国际** 连连数字(02598)11月23日耗资约80.33万港元回… [原文](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9sSzdpMzliSklSTWhUYTQ1TVE2ekVQM1RwcWJnSWRXWjZ1Y194cUpzN1hfNk9jekZ5VnFpWExEMkNtbksxbGh0WC0xXzU?oc=5)（unverified）
-- **2026-11-23｜空中云汇** Airwallex 播客 | 云汇 FM - 知乎 [原文](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9panNnRWNZQnczdzlqQlBCc29scFRfSXVjSW4yY0Z1THRzQ3BjRy1meThNeGlzdmwzR3JmenZPUUV1dTB2cEppQ0JPWEpCbFpVNUJKa1BYeUtDYnl5NnVNY3Nyb3dtbklq?oc=5)（unverified）
-- **2026-11-20｜空中云汇** Airwallex 空中云汇新加坡金融科技节发布《AI 重… [原文](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9GUUVqd01xY0xNT1JwdXNEb2oyX2xXelh6MjhvMXBkeHFxQ09NRHRKSDFFYzh5c003SnFFb0QxQlFPeFBrQWc?oc=5)（unverified）
