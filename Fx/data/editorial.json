@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T01:29:29.090Z",
+  "updated_at": "2026-12-22T03:29:48.756Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -1238,6 +1238,17 @@
       "watch": "关注欧盟立法文本、各国缓冲校准及杠杆率附加要求的最终选择。若统一缓冲在部分国家要求更高，或银行仍受其他资本约束，融资条件未必改善。不能由监管提案推断欧元汇率方向。",
       "status": "primary_checked",
       "evidence": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html"
+    },
+    "19a166aee736e730": {
+      "dek": "12月21日北美交易时段，加元走强；市场关注本周加拿大经济数据与美国通胀数据。",
+      "insight": "【F/P2】英为财情原文与路透社独立报道均描述加元走强。【O/P2】受访市场人士将其与美元回落、油价及风险偏好联系起来；这些因素的独立贡献尚无法确认。【I】加拿大出口收入与美国利率预期可能同时影响加元，不能把单日反弹视为趋势反转。",
+      "business": "以加元收款、美元采购的企业，在加元相对美元走强时，同额加元收入可覆盖更多美元成本；但若主要成本也以加元计价，净敞口可能较小。跨年报价宜区分合同币种、实际结算币种与回款日期。",
+      "watch": "关注加拿大10月GDP、央行审议摘要与美国PCE公布后的相对利率预期。若美国通胀超预期或油价回落，加元反弹可能逆转。未核对官方统计原文，不采用媒体盘中数值。",
+      "status": "secondary_checked",
+      "evidence": [
+        "https://cn.investing.com/news/forex-news/article-3723527",
+        "https://www.marketscreener.com/news/canadian-dollar-hits-one-week-high-as-risk-appetite-improves-ce7850d3da8cf121"
+      ]
     }
   }
 }
