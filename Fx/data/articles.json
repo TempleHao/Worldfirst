@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T11:57:15.194680Z",
-  "attempted_at": "2026-12-22T11:57:15.194680Z",
+  "updated_at": "2026-12-22T13:59:48.761643Z",
+  "attempted_at": "2026-12-22T13:59:48.761643Z",
   "articles": [
     {
       "id": "0d5afef05e3361e7",
@@ -18,6 +18,20 @@
       "time_basis": "publisher_rss",
       "analysis_mode": "rule_index",
       "summary": "涉及经济指标；需先核对统计口径、实际值、预期值及前值。"
+    },
+    {
+      "id": "b8adbfe87d8a21e3",
+      "title": "美元指數站穩106關口，延續多頭運行，等待前高壓力測試 - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYVJ2TGJnanFPUllJTnYxelAwUTJwazVoUTNKSjh4S1hfNWY2MEpfSW1DZEpsRndJNkh3bnBHblZTRV9BUXcyUldmZnMtYlJSdWNDRjlPQ3BnUlpSb3IzS2RaNXFsY3VLR3B2Sm4zbTB4S3RDZEJ5eUd3MFk1ZWxCQk43RVZJdGQ5RE5BNFl4OTZDd2FYVFNlUjJNSWsxQQ?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-22T09:49:17Z",
+      "topic": "外汇市场",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     },
     {
       "id": "a785cfc9bedf3806",
@@ -81,7 +95,7 @@
     },
     {
       "id": "7e4265b1c5d6dc1f",
-      "title": "亚洲外汇市场趋稳，美元静待通胀数据，韩元涨势回落",
+      "title": "美元在21个月高位附近企稳，市场静待美国通胀数据",
       "url": "https://cn.investing.com/news/forex-news/article-3724038",
       "source": "英为财情·外汇新闻",
       "source_url": "https://cn.investing.com/rss/news_1.rss",
@@ -150,12 +164,12 @@
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     },
     {
-      "id": "cab75b28eb9ce625",
+      "id": "aa024628076ef202",
       "title": "離岸人民幣：CNH同業拆息利率多數續升，一周期拆息創五個半月新高 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZQ0VtdVZsZ2tjYk1JeXVRam5oM2hzMUNsc3BGaWlpVWpGODZ6WGNUVHlLY010YjFVYVpiX2FxejZVWVpVdi1tbWRXT2NmWTU1cGRFd1RkZVhMd3JJaHJVTzM4bFlXdDA0dWVPNUtyX0lhUXBNQ2Jv?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA4Y3U2YXhILUZZQkd2ZEdjelJaUVVETU14dWVvSkpYeXZoQklRWVJRUG01OUMxZ253TFp6TzNDODNPUDk0M1lPZmhqZGJkUV8zNXY5amZ2dzVEV1FiSGhRakZzcUw1QnZYaTFZTW9BU2xLcV9BaV84?oc=5",
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-22T03:37:54Z",
+      "published_at": "2026-12-22T03:29:08Z",
       "topic": "货币政策",
       "pairs": [
         "USD/CNH"
@@ -380,6 +394,20 @@
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     },
     {
+      "id": "f8818e7227898f94",
+      "title": "香港金管局與印尼央行正式實施印尼盾與離岸人民幣雙邊貨幣交易框架 - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZW9lVHc0aTRwSUFweVc0WEJaZUJiMlNkbmt2WHp0Y3p5YWRlRkowR1Z2dDJLY3U1OTJJeGx3NVl5YTg5ekNiQWNMZy12NUxxc2Z4T0tiSDk2b1hFTml6WUhxa0ZNM0lYSWFNYnc4TW1lZWVnenZWSGJFZFVyN2psQ3ppSEh1X1l2T09JcTdwX2lWcUxBNno2VFJSZXYzTkQtSVp2TWlJRF84ajRkV2t6Z0YyZW5LQQ?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-21T12:53:51Z",
+      "topic": "货币政策",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
+    },
+    {
       "id": "ec0a7abe25ee7723",
       "title": "香港金管局與印尼央行正式實施印尼盾與離岸人民幣雙邊貨幣交易框架財經新聞Financial News - AAstocks",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVTJwX3JRVGFSWmJ4bElaWEIteDdWa2l4bGs1Y190QWtkTTcwMHpZUWJqNkQ4RHZxQ2NYT3ZPYkI2OHVxS3FPTlpOeVozODhHNmJOeTRDYk5CaVFzZFlhZW8yRlNhODcyVmtyTURMSFVTMkl3WjQ4Smw0VHREd2p2TlhFSl82cmc?oc=5",
@@ -482,12 +510,12 @@
       "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
     },
     {
-      "id": "afb553199684b516",
+      "id": "846effc3ca7d2d4a",
       "title": "金管局與印尼央行實施印尼盾和離岸人民幣雙邊貨幣交易框架 - 信報網站",
-      "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxNTGtNUzVmcTFxZWoyRGViNjhUMnRnQ0xQcXlNQ1MwcExPeHJSTjJaWkkxMmJ5ZVpWNExkbzNNczlmaFI1TUlreEtTa0JOMlFIV2hKcFZhb1g2cHEzcE1rU1poSUlHYkg1SHdYR2taaXR3ZHBnbUFvUVRDOUJjOEltd0J2dGRHU29uNWhZRmhWcU11SnhwaF95RFFrQnlFODdURmVEdmFHWlRBNVBRS2VEYjA1c3FGNmhEcTJGQmhmZmVvcWRWWHcySXhXY1JINlZnNm5wSjFxeHRqeXBXNEw5UXdZQk1YdEppM0xRdUItU3FtZURYSkVFV1NiOW5vVU5WaDhqUG83aDY4ckFzeWpralQwTVVVTS0ySlpWdmtfZjlWM1NNY3k3RUMzQllkdW1kSE0tczhMRUNXa28yYjlYTWltNU1WLUFmcVdmcHRUa2hVMkFjcjdsVnpJMmdLdDE2UFFjdjNiY2NTVFZLWFNkMHM1M3RXTEg1VzRYZUVVVXZGaFkxVURBNjJ4enpwS1VRTjBMR25iZm1oby1tMWZBUlNoTDBBLWVKNzgwcGhR?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxQby1IOUxtRm5TY1g3STQwVmxmbDJOSTRlMHQ3OV9FWUpQbTNqVmhTNXByQ3BXNm40QUxQUVJoQzl0MTBQRTVOU0lWTE1RTmF0SUxhT3Vjcklnd3pJRmhVbmdsYmVZa0lpWnNjQTMzSmdkbE9RUlpCdXphcmFlRVM4RUYzZWtIOVFTdmtGQTkzamRwWi1IRk1YMHJVNW94d1g1X25tUkpFQ1JZZVowNEsyWXVvLWNZelZSdkplT05QQ3JOakZHMTFBcEZDTE9TZzhCdlBwSzRjbzg0ejZzY1dPeWgxV1FIbVlxT1ZpdFVUdW5iNXJNOC1NR2lsT1k0SHNreUNWeHVITzFucTg3eXRpX1JjaXpxOTQ0WWR1YUdROXExQkM3NTYycFV1ZG5Ia0luX0hCRVFXUndoMkhiZGlvY25IRC05SVVtVVIxR191SmNBOUw4eFBRQVlvRTNPVl9HenBSaHdDcjFhS0hBdmlydjhMZjZRMzVSYjhCZkt4V2hTNjBtNmV1aFdRYnhEbVVSanZHZ0taWEJpODRMRk41RVE0RQ?oc=5",
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-21T10:48:46Z",
+      "published_at": "2026-12-21T10:57:10Z",
       "topic": "货币政策",
       "pairs": [],
       "verification": "aggregated_unverified",
@@ -3244,24 +3272,6 @@
       "time_basis": "aggregator_listing",
       "analysis_mode": "rule_index",
       "summary": "涉及人民币；应区分中间价、在岸与离岸汇率及新闻时点。"
-    },
-    {
-      "id": "af385c8908da60c4",
-      "title": "币安上线欧元、英镑、日元外汇TradFi永续合约，最高杠杆100倍 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BUHZsM3VoZW1nMnpuaFBTdDlpQnRaVDJqbFI2dllxVnJaN1cyVFNUV2Jmb1VpVmZrdzBlTlFXQVIxbUhGajhqcFpyakdqcGJrNTRtQVI4a3pCU3E0Q2Rmb2wwcTVQUQ?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-15T13:14:00Z",
-      "topic": "外汇市场",
-      "pairs": [
-        "EUR/USD",
-        "USD/JPY",
-        "GBP/USD"
-      ],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     }
   ],
   "sources": [
@@ -3317,13 +3327,13 @@
     {
       "name": "Google新闻·中文外汇聚合",
       "ok": true,
-      "count": 44,
-      "latest_item_published_at": "2026-12-22T08:29:21Z",
+      "count": 45,
+      "latest_item_published_at": "2026-12-22T09:49:17Z",
       "error": null
     }
   ],
   "latest_article_published_at": "2026-12-22T10:24:09Z",
-  "new_article_count": 14,
+  "new_article_count": 4,
   "analysis_mode": "rule_index",
   "window_hours": 168,
   "ai_brief": null,
