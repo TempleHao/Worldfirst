@@ -1,8 +1,52 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T13:59:48.761643Z",
-  "attempted_at": "2026-12-22T13:59:48.761643Z",
+  "updated_at": "2026-12-22T19:13:56.197895Z",
+  "attempted_at": "2026-12-22T19:13:56.197895Z",
   "articles": [
+    {
+      "id": "cdd79abcc3639a87",
+      "title": "交易員靜待美國 PCE 通膨數據，美元指數持平震盪 - www.tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONm9kWVlrWTlWZU03cmt6RUtaNXhyLWlpY2x3TXc1alp5V2dBSjlPRktNWkk4RWxBczd4eldMZmZKZ0NUTlJlNENMX2RtcWNDeEhMc1NDOXFaXzBoTzVkNTQwZkNFbUVFQWhJeXJ6RmY1cFU1bFhFeXhJZnEyYUkzYTRscVBBSUtDS2VLUDJfOGJmYzJBQ1V5TUY3VlRYWTNJaWlFUTZXWG1CUnhYZG1nMjJnSXVIck5vdWowb3ZjalN5Z1BaT2hmYVp4aTJ3UU1TTkR6Y1d4MjFMSzhQWVE?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-22T18:07:33Z",
+      "topic": "通胀与就业",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及经济指标；需先核对统计口径、实际值、预期值及前值。"
+    },
+    {
+      "id": "62f0a3738fde88fa",
+      "title": "美國美元指數橫盤整理，交易員等待美國 PCE 通脹數據。 - FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaGpaVGJuSnQyMDk0UV9SRUdpYjEzMlFaMXNJMzB4R3kwMVU5dnlqdFo3d2tHdUR5bTlRM2x4b2tJUTltLXFqX2plTW5iTjMwVFc4NWRza29uRHM2ZXZYNlRQb2xRM3BFRkJRUFhhel9SMDZZU0p6U1k3OGtpOWlsSGVaNExUOHdfNVJGVzZEZW4tX0hYRjAwVEE3akhqQ3A5OEN2dkFTSkt4TnFIY0I5TzhhT3hUeThUOWpYWmFvVFZNc2xtVWloSDdGc3JnT1hCc1E?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-22T18:02:08Z",
+      "topic": "通胀与就业",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及经济指标；需先核对统计口径、实际值、预期值及前值。"
+    },
+    {
+      "id": "e9fe3f727e91b566",
+      "title": "加元三连涨后企稳，油价走势与美联储利率前景构成双重压力",
+      "url": "https://cn.investing.com/news/forex-news/article-3725148",
+      "source": "英为财情·外汇新闻",
+      "source_url": "https://cn.investing.com/rss/news_1.rss",
+      "published_at": "2026-12-22T16:02:09Z",
+      "topic": "货币政策",
+      "pairs": [
+        "USD/CAD"
+      ],
+      "verification": "single_source",
+      "time_basis": "publisher_rss",
+      "analysis_mode": "rule_index",
+      "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
+    },
     {
       "id": "0d5afef05e3361e7",
       "title": "英镑小幅走强，市场静待美国通胀数据，英国GDP下修影响有限",
@@ -224,12 +268,12 @@
       "summary": "涉及经济指标；需先核对统计口径、实际值、预期值及前值。"
     },
     {
-      "id": "2268ed4c4455fc4f",
+      "id": "8c49333bbc4877e4",
       "title": "香港金管局稱與印尼落實印尼盾和離岸人民幣雙邊貨幣交易框架 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HYTBwRkY0dFdNdmt3eFdkUWdzOFcwNENnZWdVZEFJZ1EtYTVOWHhHc3VSUFR4N0ZESnlzTUM0ZHFUZGU0d3IyZUdKSlJNSzh0VHpGcm96NXpXczhvbmJvNWk3Yzdoek5Ld2dXX01XOEw5MXVRcHB2aA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9KeUJtanJyWEUzLWxMLWlTRXpJTC1sazNicnRBMVdXQXBTU19WcW5NZExVc1RDWXNGVGVaSHFVbVFJV0xjTzU1VUp4VkM1T2Y1cUZBcW10LUtHMllBOWdSQkVYUlJBSGlYNDZGc1c5bzlKREVMd0ZZ?oc=5",
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-22T00:13:00Z",
+      "published_at": "2026-12-22T00:13:57Z",
       "topic": "港币机制",
       "pairs": [],
       "verification": "aggregated_unverified",
@@ -602,6 +646,20 @@
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
       "published_at": "2026-12-21T08:04:11Z",
+      "topic": "外汇市场",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
+    {
+      "id": "facac29e98e6d393",
+      "title": "Invesco德銀做多美元指數ETF - 績效 - ETF - MoneyDJ理財網",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9BMHN5OWVwUVBEdjdlZjd0MDVlS1lVWG16NkVDZWluZ2UwemdwR3VJNURjazh3ZFFndFdldlZkbWh0OFlSc2lsM0FWbXBGTmRoU3J3?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-21T08:00:00Z",
       "topic": "外汇市场",
       "pairs": [],
       "verification": "aggregated_unverified",
@@ -3198,80 +3256,6 @@
       "time_basis": "aggregator_listing",
       "analysis_mode": "rule_index",
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "10c9166d88eea733",
-      "title": "美元因美国生产者通胀数据喜忧参半而走软，加元小幅上涨",
-      "url": "https://cn.investing.com/news/forex-news/article-3715634",
-      "source": "英为财情·外汇新闻",
-      "source_url": "https://cn.investing.com/rss/news_1.rss",
-      "published_at": "2026-12-15T18:53:41Z",
-      "topic": "通胀与就业",
-      "pairs": [
-        "USD/CAD"
-      ],
-      "verification": "single_source",
-      "time_basis": "publisher_rss",
-      "analysis_mode": "rule_index",
-      "summary": "涉及经济指标；需先核对统计口径、实际值、预期值及前值。"
-    },
-    {
-      "id": "cd7d0d3df6210baa",
-      "title": "英偉達年內新低，美元指數創21個月新高，甲骨文業績：AI 產業鏈何去何從 - Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc01Xckl6aHU5d191UGFuSkZfNFpxdWZvTnpySDdQNlRLTHpjTzdNdVRvOW9VVFBRN19LcUVWdDNkaHZYcjlxVDJjeTVHNEFnVno5OHRGaGxXY0RUYWp3anhxcG9TeG93LTFzRm1LM0JXX3JWWk5BdjdOSUcybTZ4WEVCa1RxTXZJdnh1X3BLWjh1d2ZNSnJPdTFTVW4tcHRH?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-15T16:06:25Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "ae11f687a35f9252",
-      "title": "Aurra Markets：【欧元兑美元走势预测】收益率差扩大，空头剑指 1.0675",
-      "url": "https://cn.investing.com/analysis/article-200503009",
-      "source": "英为财情·外汇分析",
-      "source_url": "https://cn.investing.com/rss/forex.rss",
-      "published_at": "2026-12-15T14:45:00Z",
-      "topic": "外汇市场",
-      "pairs": [
-        "EUR/USD"
-      ],
-      "verification": "single_source",
-      "time_basis": "publisher_rss",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "c390d6ec773a943f",
-      "title": "美元指數攀21個月高點，比特幣跌破4.4萬美元，市場緊盯央行決策 - BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE03Z0JPSXJnV0p6THNkYUNyd1AwV29tbmgyTGdNU1FFclBPMkpfOVZQVjlJTzM2S0ZXRG04dFcydHB3UVpwZTFHWWhldjBFVXk1QUVFZ05iZHFVYjlac1hxTzh6Nmx2MFNmOG8zN3QwcFdQMFdGd1g3Z0xR?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-15T14:35:00Z",
-      "topic": "货币政策",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
-    },
-    {
-      "id": "0a01227d871bfdf1",
-      "title": "禾盛新材(002290.SZ)子公司拟开展总额不超过2亿美元（或等值人民币）的外汇套期保值业务交易 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1a1RfMXZtcXdJMGxEeW40enJVV040THVaVG5NTUJyTHpyN0NSUkFPZkpLT3FBQVpmeTRyaFJIWFRIZ0hGQ1JLN3hVUnViS3ZHY2k3cWY2SkJmbW1GZ2J5anBBOUJRMEZTOGc?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-15T14:00:22Z",
-      "topic": "人民币",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及人民币；应区分中间价、在岸与离岸汇率及新闻时点。"
     }
   ],
   "sources": [
@@ -3300,7 +3284,7 @@
       "name": "英为财情·外汇新闻",
       "ok": true,
       "count": 9,
-      "latest_item_published_at": "2026-12-22T10:24:09Z",
+      "latest_item_published_at": "2026-12-22T16:02:09Z",
       "error": null
     },
     {
@@ -3328,12 +3312,12 @@
       "name": "Google新闻·中文外汇聚合",
       "ok": true,
       "count": 45,
-      "latest_item_published_at": "2026-12-22T09:49:17Z",
+      "latest_item_published_at": "2026-12-22T18:07:33Z",
       "error": null
     }
   ],
-  "latest_article_published_at": "2026-12-22T10:24:09Z",
-  "new_article_count": 4,
+  "latest_article_published_at": "2026-12-22T18:07:33Z",
+  "new_article_count": 5,
   "analysis_mode": "rule_index",
   "window_hours": 168,
   "ai_brief": null,
