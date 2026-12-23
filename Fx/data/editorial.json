@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T11:27:40Z",
+  "updated_at": "2026-12-23T14:19:53Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -1261,14 +1261,15 @@
       "evidence": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/quarterlynationalaccounts/julytoseptember2026"
     },
     "7e4265b1c5d6dc1f": {
-      "dek": "美国经济分析局安排12月23日同时公布11月个人收入与支出及三季度GDP第三次估值，美元面临节前双重数据检验。",
-      "insight": "【F/P1】BEA发布日程确认两份报告均在美国东部时间上午8:30公布。【O/P2】路透社12月22日报道市场已计入进一步加息预期。【I】通胀与增长若同时超预期，可能强化美元利率预期；若两者背离，不能将汇率反应单独归因于PCE。【U】英为财情原文无法打开，不核实标题所述盘中高位。",
-      "business": "北京时间23日21:30公布数据，处于亚洲多数银行常规营业时间之后。跨境企业可核对节前美元付款的报价有效期、银行受理截止时间与价值日，区分汇率风险和假期到账延迟；已有固定汇率合同仍需考虑履约资金是否及时到位。",
-      "watch": "关注核心与整体PCE、GDP修订及消费分项是否同向，以及数据公布后利率预期变化。若通胀符合预期，已计入的加息预期可能限制美元反应；年末资金流也可能主导短期波动。",
+      "dek": "更新：12月23日美国11月整体PCE同比3.8%、核心同比3.4%，核心环比0.2%。",
+      "insight": "【F/P1】BEA正式报告显示整体PCE环比0.1%，核心环比0.2%，实际消费环比增长0.3%；10月数据亦有修订。【O/P2】路透公布前调查预计整体同比3.7%、核心3.4%；MUFG预计核心环比0.2%。【I】整体同比高于调查预期，但核心符合上述预期，不能据此认定加息预期必然上升或美元必然走强。",
+      "business": "美国实际消费恢复增长对面向美国消费者的卖家有需求参考价值，但总体消费并非单一品类销量。美元浮息负债与美元回款应分别测算，避免将汇兑收益视为融资成本下降。",
+      "watch": "关注核心服务价格、后续就业和CPI，以及同一公布窗口的利率预期变化；若需求降温或市场已充分计价，美元反应可能有限。未核验公布后官方汇率，不判断即时价格方向。",
       "status": "primary_checked",
       "evidence": [
-        "https://www.bea.gov/news/schedule",
-        "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/"
+        "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+        "https://www.marketscreener.com/news/dollar-holds-near-21-month-high-ahead-of-final-us-inflation-reading-of-the-year-ce7959dadd8dfe26",
+        "https://www.mufgresearch.com/fx/fx-daily-snapshot-23-december-2026/"
       ]
     },
     "8c35ab384cf793a4": {
