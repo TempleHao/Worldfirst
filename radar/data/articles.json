@@ -174,6 +174,68 @@
       }
     },
     {
+      "id": "search-365a612ebebdebf3eb",
+      "company": "lianlian",
+      "date": "2026-12-23",
+      "title": "连连数字(02598.HK)12月23日耗资38.22万港元回购18.1万股 - TradingView",
+      "summary": "连连数字(02598.HK)12月23日耗资38.22万港…",
+      "category": "市场动态",
+      "priority": "normal",
+      "source": "TradingView",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WREo0RUJ1cG1jT2pzaHVBNUZXY0VpR3NHTjBxdWR4S2JQQ1I5NHlIRlhQMDFWUF8wOFlscjdpTGFZWW1ZZF9wTTlDbzA4XzRfVFQ3dTBEM3lOcXR6c05UVl94ZzZ3WkhTaWc?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-f465160e1104",
+        "distinct_publishers": 1,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
+      "id": "search-eaca1e39cfe64b3677",
+      "company": "lianlian",
+      "date": "2026-12-23",
+      "title": "连连数字(02598)12月23日斥资约38.22万港元回购18.05万股 - 凤凰网",
+      "summary": "连连数字(02598)12月23日斥资约38.22万港元回…",
+      "category": "市场动态",
+      "priority": "normal",
+      "source": "凤凰网",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5oeXJFd0FQY2o2XzJobEt1bm1wZDNjNzRaLVBfVkdiR2F2azlPQWpYbFpZVHpNMnA1akpieHZZMUdxSW1FSnlCVjR2dzE?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-171903d07720",
+        "distinct_publishers": 1,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
       "id": "search-7299b81d6138d1afca",
       "company": "worldfirst",
       "date": "2026-12-22",
@@ -416,8 +478,8 @@
       "crisis": {
         "level": "一般",
         "score": 0,
-        "event_id": "event-c283d679dbc1",
-        "distinct_publishers": 1,
+        "event_id": "event-84b0d124d25c",
+        "distinct_publishers": 2,
         "rationale": "未见标题级负面风险线索"
       }
     },
@@ -541,6 +603,37 @@
         "level": "一般",
         "score": 0,
         "event_id": "event-b749e7d9f5d3",
+        "distinct_publishers": 2,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
+      "id": "search-2d2f27518a1c30f2bf",
+      "company": "lianlian",
+      "date": "2026-12-21",
+      "title": "连连数字(02598)12月21日斥资约87.66万港元回购39.5万股 - 凤凰网",
+      "summary": "连连数字(02598)12月21日斥资约87.66万港元回…",
+      "category": "市场动态",
+      "priority": "normal",
+      "source": "凤凰网",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9kWmlQaXR6WVdlajMxeGY3TEQzN283SGx2VnRIQ1hzQUFKbVY2eUNrUy01YnNVQTdVNDdYUmVYaU1TS2dvRkdkNHBkdkE?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-84b0d124d25c",
         "distinct_publishers": 2,
         "rationale": "未见标题级负面风险线索"
       }
@@ -1069,6 +1162,37 @@
         "level": "一般",
         "score": 0,
         "event_id": "event-0eb5c3765e54",
+        "distinct_publishers": 1,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
+      "id": "search-8d26e75d32c0692652",
+      "company": "lianlian",
+      "date": "2026-12-15",
+      "title": "连连数字：12月15日斥资43.06万港元回购18.85万股 - 东方财富",
+      "summary": "连连数字：12月15日斥资43.06万港元回购18.85万…",
+      "category": "市场动态",
+      "priority": "normal",
+      "source": "东方财富",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vdmg3X2FZSEdDZHZsZG9USC1Tejc4ODFrOHBVcmpfMWhkRU5RaUNuMHB6TU1mbFp3T0FwNEdFY0ZTQjN3VFlRQWxTRmhlWktRY1hNVHdCdThpcHVmOXQ5TA?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-9f924bd49070",
         "distinct_publishers": 1,
         "rationale": "未见标题级负面风险线索"
       }
@@ -5390,6 +5514,6 @@
       }
     }
   ],
-  "updated_at": "2026-12-23T13:47:01.600259+00:00",
+  "updated_at": "2026-12-23T22:55:30.225967+00:00",
   "coverage_notice": "已核实的历史样本与实验性公开搜索RSS线索；不包含全量社媒数据"
 }
