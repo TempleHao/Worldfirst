@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T05:51:43.900729Z",
-  "attempted_at": "2026-12-23T05:51:43.900729Z",
+  "updated_at": "2026-12-23T05:59:43.444838Z",
+  "attempted_at": "2026-12-23T05:59:43.444838Z",
   "articles": [
     {
       "id": "da17230eae0d5705",
@@ -3096,38 +3096,6 @@
       "time_basis": "aggregator_listing",
       "analysis_mode": "rule_index",
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "c7272f10b1be0d53",
-      "title": "LGT下調美元兌日元匯率預測預計日元長期走勢更具支撐財經新聞Financial News - AAstocks",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNalI1bjdKNnBoWFdFWU9xRl85cHBZN1lzMVFwNFJrenhqS0Z4LXc5WHQxY0tFU3hPZ2VNY3Y2T01zWVNnTkxKRVVhWHBibVEtSWlKcTFkWGluSkNzZkhWc1RPSXhXOThpM0hGUFFRcG9TME5VLUcycTZHdXV5NExZbFFOYVk?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-16T05:52:00Z",
-      "topic": "外汇市场",
-      "pairs": [
-        "USD/JPY"
-      ],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "bdda76bcbbc91d63",
-      "title": "LGT下調美元兌日元匯率預測 預計日元長期走勢更具支撐 - AAstocks",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeXp3eEpRR0VTdlliTmdSU1NPTTBJeGd4MWI3dGtNeW0yZEVsLWdJWGx2Wl9zcEVLM0lLYS1XT0gxTmRxdmVhSUhPMklaUFBJQ1dKQW5uT0JLdk94TWpCOElGbl9xcEhyLXRrZUxsZDR4MXBmal9ZNnkxUk9SNmZZaEl3?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-16T05:52:00Z",
-      "topic": "外汇市场",
-      "pairs": [
-        "USD/JPY"
-      ],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     }
   ],
   "sources": [
@@ -3189,7 +3157,7 @@
     }
   ],
   "latest_article_published_at": "2026-12-23T04:33:49Z",
-  "new_article_count": 9,
+  "new_article_count": 0,
   "analysis_mode": "rule_index",
   "window_hours": 168,
   "ai_brief": null,
