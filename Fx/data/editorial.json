@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T14:28:34.357Z",
+  "updated_at": "2026-12-23T11:27:40Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -1270,6 +1270,15 @@
         "https://www.bea.gov/news/schedule",
         "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/"
       ]
+    },
+    "8c35ab384cf793a4": {
+      "title_zh": "欧洲央行执委莱恩：2026年12月货币政策决议",
+      "dek": "12月21日莱恩在都柏林展示欧洲央行经济预测及能源价格的多种情景。",
+      "insight": "【F/P1】官方演示文稿第2页区分油气价格基准、温和、不利及严重情景，基准假设截点为11月27日，最新观察截至12月18日。【I】若能源冲击持续，欧洲进口成本与通胀压力可能同时增加；利率预期上升与增长受损对欧元的影响可能相互抵消。情景并非政策承诺。",
+      "business": "对以欧元收款、以美元采购能源相关原料的企业，应分别测算原料涨价和欧元折算变化对毛利的影响；欧洲客户的融资压力还可能延长回款周期。",
+      "watch": "比较后续油气期货曲线与11月27日基准假设，并观察运输燃料、服务价格及客户信用条件。若能源回落或需求收缩，紧缩压力可能减弱。未核验演讲时点行情。",
+      "status": "primary_checked",
+      "evidence": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf"
     }
   }
 }
