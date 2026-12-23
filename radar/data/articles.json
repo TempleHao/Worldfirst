@@ -19,6 +19,37 @@
   },
   "items": [
     {
+      "id": "search-a3d886255fa6333498",
+      "company": "sunrate",
+      "date": "2026-12-23",
+      "title": "跨境支付的“全局调度员”：寻汇发布Payment Agent - 移动支付网",
+      "summary": "跨境支付的“全局调度员”：寻汇发布Payment Agen…",
+      "category": "AI与产品",
+      "priority": "normal",
+      "source": "移动支付网",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYbTZITTM1SXMxTjB0MEdURDZkM1g5aG1TcjMyWEZWX2x6TkFyWHRhWG80ZHkwem0tNWdOOXRxWXM0dmo3OFVlQkxZOTRUM1dyemt6Qk1mV2h1VTJhVGxhSE5QOA?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-b30da7d2e29c",
+        "distinct_publishers": 1,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
       "id": "search-7299b81d6138d1afca",
       "company": "worldfirst",
       "date": "2026-12-22",
@@ -5165,223 +5196,6 @@
       }
     },
     {
-      "id": "search-cab96ba5db6ee4ffc4",
-      "company": "lianlian",
-      "date": "2026-11-17",
-      "title": "连连数字携手ClearBank，拓展英镑及欧元本地支付服务能力 - 移动支付网",
-      "summary": "连连数字携手ClearBank，拓展英镑及欧元本地支付服务…",
-      "category": "市场动态",
-      "priority": "normal",
-      "source": "移动支付网",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RRmt4RW1KSWpMWkJIQmRrb3d6ck5nYmlkMU93SkxNZmlNQ0UzeG1kdTMzYmZlYXo3dDBuR1ptZ003N2NUUk5xMDZUX3h3QmthUmU2STUyR1dXcmI2c0V0WFdHYw?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-248adf3b1684",
-        "distinct_publishers": 1,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-fef3c011e2dd28dfd3",
-      "company": "lianlian",
-      "date": "2026-11-17",
-      "title": "连连数字(02598)11月17日斥资约26.22万港元回购9.2万股 - Moomoo",
-      "summary": "连连数字(02598)11月17日斥资约26.22万港元回…",
-      "category": "市场动态",
-      "priority": "normal",
-      "source": "Moomoo",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM1ZEanpiYmVxejVPa1lBQXRldTlyUlJkNTNwU01RbVF3S2dwNVhnWXhDV0ZZbGotTmJhZkljUU1VU0ltQkVVNk15OS1Ua1J3TVRrZmZkSTUwc1BQRkQ0T2dfbXFVZU1venR6aWVtS3pmYUNDVzE5RjItRlc3ckN1cHUxT1dtejJyMDBFSV92bXUtbTJud2psMlJ4ZFl5OU90R3ZjckJnUE9ZTm1YM2dz?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-29b0b9ba7763",
-        "distinct_publishers": 2,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-f3b0281e7f68f7e0e9",
-      "company": "lianlian",
-      "date": "2026-11-17",
-      "title": "连连数字(02598.HK)：翌日披露报表内容摘要_公告简述_数据解析 - 证券之星",
-      "summary": "连连数字(02598.HK)：翌日披露报表内容摘要_公告简…",
-      "category": "市场动态",
-      "priority": "normal",
-      "source": "证券之星",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wOENrVzlvVTgzQjVYYWJ6RHI5VlROTk1tRGdrVHZHNnEwOUZ2WHVpNUxGMW5CaW1xdzc0dGlvZFlERlFiOTJQTzI0bng3b3JWcW9tSGFVSm9ZSldheXJfWDh3?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-14b361da6716",
-        "distinct_publishers": 1,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-9b7093181cc46f2301",
-      "company": "lianlian",
-      "date": "2026-11-17",
-      "title": "连连数字(02598)11月17日斥资约26.22万港元回购9.2万股 - 凤凰网",
-      "summary": "连连数字(02598)11月17日斥资约26.22万港元回…",
-      "category": "市场动态",
-      "priority": "normal",
-      "source": "凤凰网",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5YRmIwdVViUVBCQjdWNWtkU1NRM2V4WGtmaG5FYzdkSUlGR0RFLTljYm1qMnZDVWl4RjBiRnhRY0JBS09GMTgyVVN4ek0?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-29b0b9ba7763",
-        "distinct_publishers": 2,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-d87ffcee6687218e00",
-      "company": "lianlian",
-      "date": "2026-11-17",
-      "title": "连连数字：11月17日斥资26.22万港元回购9.2万股 - 东方财富网",
-      "summary": "连连数字：11月17日斥资26.22万港元回购9.2万股 …",
-      "category": "市场动态",
-      "priority": "normal",
-      "source": "东方财富网",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oZ29URGltMmlIZm1yWDhOczg5dFV5ZmhKV3N2aUx1R01PUU5GRkNzVEVvR3ZEbVZFT3NVUGo1YWo0RERjMTZQemI2TTBnZjJYWmZ0dXlaTWQ0QTk0aHNBaQ?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-7c6f12813c4c",
-        "distinct_publishers": 1,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-b597d92633399466bf",
-      "company": "lianlian",
-      "date": "2026-11-17",
-      "title": "连连数字（02598.HK）披露股份购回公告，11月17日股价上涨3.06%_个股动态_数据解析 - 证券之星",
-      "summary": "连连数字（02598.HK）披露股份购回公告，11月17日…",
-      "category": "市场动态",
-      "priority": "normal",
-      "source": "证券之星",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBoX1NNRHZ1ZUJqNGZ0RmF1LWhoUVpzZkNmdjlyU2ZIeWNabXhjaXlnV2c1dkMzcER5MjZQaU1wZDFKa3BZUTVGRmtPZlpPS3VXd2ZVd0NWNUgteXRkSmpxOVh3?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-69e93cfcf0a4",
-        "distinct_publishers": 1,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-7169d738f07b026627",
-      "company": "lianlian",
-      "date": "2026-11-17",
-      "title": "Visa与连连数字合作落地亚太首笔B2B智能体真实交易 - 36氪",
-      "summary": "Visa与连连数字合作落地亚太首笔B2B智能体真实交易 -…",
-      "category": "AI与产品",
-      "priority": "normal",
-      "source": "36氪",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fNF9HSEtfdkNjSWJHcmJjTVRFb2l1cElHSlVsVDB2Nml4bk52WTZKZThnOHAwYlp2Mmc5NU51M2k3bmJfWUlZTmZGVjMzVkItcTR4aEh5YkNBMTg?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-b441ddeb7788",
-        "distinct_publishers": 1,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
       "id": "social-curated-douyin-xtransfer-20261017",
       "company": "xtransfer",
       "date": "2026-10-17",
@@ -5421,6 +5235,6 @@
       }
     }
   ],
-  "updated_at": "2026-12-22T23:05:42.099765+00:00",
+  "updated_at": "2026-12-23T05:59:08.500997+00:00",
   "coverage_notice": "已核实的历史样本与实验性公开搜索RSS线索；不包含全量社媒数据"
 }

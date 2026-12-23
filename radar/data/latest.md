@@ -2,6 +2,7 @@
 
 搜索线索未经人工核验。此数据不等于全网舆情覆盖。
 
+- **2026-12-23｜寻汇** 跨境支付的“全局调度员”：寻汇发布Payment Agen… [原文](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYbTZITTM1SXMxTjB0MEdURDZkM1g5aG1TcjMyWEZWX2x6TkFyWHRhWG80ZHkwem0tNWdOOXRxWXM0dmo3OFVlQkxZOTRUM1dyemt6Qk1mV2h1VTJhVGxhSE5QOA?oc=5)（unverified）
 - **2026-12-22｜万里汇** 万里汇全球账户在马来西亚如何核对收付款币种 - 全球定制网 [原文](https://news.google.com/rss/articles/CBMiTkFVX3lxTE96UnMtblZ4aXQtM1BiUlJwQjZuM2dUd1VlWllQRFhNMWRpVy15THZrUW40RDNTV01pZTgtTW9JSERBZE4xb1FvcHpzRDduZw?oc=5)（unverified）
 - **2026-12-22｜连连国际** 连连数字(02598)12月22日斥资约19.96万港元回… [原文](https://news.google.com/rss/articles/CBMibkFVX3lxTE9QaUxPSGNVZkR2X2s4UjJzTVphYUU1S3RRRTBzX0haaXZpN01ZUUwtcWJPdnJVZkpxZWVaNlpXbGN3MHlVX2dyYnFkbzdMRThGUnJBSjRfWEFObFZVNmlfNW5nRVBqeGhyVGEwcFJR?oc=5)（unverified）
 - **2026-12-22｜连连国际** 连连数字(02598)12月22日斥资约19.96万港元回… [原文](https://news.google.com/rss/articles/CBMicEFVX3lxTE9iNW0tanFMNDVreE5iRVlCc1lSaHRZbnUtbHB2T3FZRklpdWczdVdkUTVkS0UyWVVkQllqcTdiTFlqX1N5S1JyQmJVdzJobi1kcm1LVkhScFcxUGJZdWJoLUpkYTRoelNTRENwQWNwcVo?oc=5)（unverified）
@@ -121,4 +122,3 @@
 - **2026-11-24｜连连国际** 连连数字(02598.HK)11月24日耗资39.86万港… [原文](https://news.google.com/rss/articles/CBMia0FVX3lxTFBpcDltOFEzYnZaaF9LLVFtUC1EMkF0dk00SUVKNnNmeFAzZnh6S1R5ejQ0d180ZldoLWRjOWFzaGFSODFMT0l2V0tsS3k3R05BdzBIUG5ULU16cWE4RjVNMmZwMnl2V1NQNzM0?oc=5)（unverified）
 - **2026-11-23｜空中云汇** Airwallex 空中云汇入选2026福布斯中国全球化物… [原文](https://news.google.com/rss/articles/CBMiZEFVX3lxTE50UzNnZnp2RHRhZnBjMHk5a0JZaThhek5CQ3hGUXJfMFBqY3lMc1NYLXpLOGdIT1pmUlJmam80QWtna3VwRUh1d2pULVlObzQtU05zRjJyYmNYRU4wSGtEcjBJSmI?oc=5)（unverified）
 - **2026-11-23｜连连国际** 连连数字(02598)11月23日耗资约80.33万港元回… [原文](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RSjFaakVVc1VKOFF4ZVNuOWlHZnozMTA5d2Y2RFVYd21VVTNheWVVVHFMZkliSllZU1RYdDFqc284QXBuMENFTW5VM0N3X2RDYkVqRUZfekJnaVdUY1pWUA?oc=5)（unverified）
-- **2026-11-23｜连连国际** 连连数字：11月23日斥资80.33万港元回购31.7万股… [原文](https://news.google.com/rss/articles/CBMiZkFVX3lxTE14cHpyY2FiZnF2Y3NIT0tUUGo1OEx2akptU0NGUDlzc1pyWnllMzhkRXh3MmtBSjh4QWQ1WVRqVlFyZ3gycjdHRG5QUHMyUUlRWExoM25TNWlpSXNISDlPbFJ0OEJ5QQ?oc=5)（unverified）
