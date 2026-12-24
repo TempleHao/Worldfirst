@@ -236,6 +236,37 @@
       }
     },
     {
+      "id": "search-85b4c2a299da80df1a",
+      "company": "lianlian",
+      "date": "2026-12-23",
+      "title": "连连数字斥资38.22万港元回购18.05万股 - 搜狐网",
+      "summary": "连连数字斥资38.22万港元回购18.05万股 - 搜狐网",
+      "category": "市场动态",
+      "priority": "normal",
+      "source": "搜狐网",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT293Sml5WHotdl9GeU44NWhhalNYQ3RONTFENnZUeTNCWllOM2ljZ3hwc0dhTHJxamNNallpZGQzQWF2RHJtdjZJUzNUUV91UWItTHV1WEtZMXpUWGhwVktEeVFnX3k2VmNGSzN6YzRJRVlGV0x1QTlNT0pNZ0p3S1FzS0wxaXdk?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-63c27f8ef5e1",
+        "distinct_publishers": 1,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
       "id": "search-7299b81d6138d1afca",
       "company": "worldfirst",
       "date": "2026-12-22",
@@ -4261,7 +4292,7 @@
         "level": "一般",
         "score": 0,
         "event_id": "event-7968ea84ab28",
-        "distinct_publishers": 3,
+        "distinct_publishers": 2,
         "rationale": "未见标题级负面风险线索"
       }
     },
@@ -4354,7 +4385,7 @@
         "level": "一般",
         "score": 0,
         "event_id": "event-b3ea920cfed4",
-        "distinct_publishers": 7,
+        "distinct_publishers": 4,
         "rationale": "未见标题级负面风险线索"
       }
     },
@@ -4509,7 +4540,7 @@
         "level": "一般",
         "score": 0,
         "event_id": "event-7968ea84ab28",
-        "distinct_publishers": 3,
+        "distinct_publishers": 2,
         "rationale": "未见标题级负面风险线索"
       }
     },
@@ -4633,7 +4664,7 @@
         "level": "一般",
         "score": 0,
         "event_id": "event-b3ea920cfed4",
-        "distinct_publishers": 7,
+        "distinct_publishers": 4,
         "rationale": "未见标题级负面风险线索"
       }
     },
@@ -4726,7 +4757,7 @@
         "level": "一般",
         "score": 0,
         "event_id": "event-b3ea920cfed4",
-        "distinct_publishers": 7,
+        "distinct_publishers": 4,
         "rationale": "未见标题级负面风险线索"
       }
     },
@@ -4850,7 +4881,7 @@
         "level": "一般",
         "score": 0,
         "event_id": "event-b3ea920cfed4",
-        "distinct_publishers": 7,
+        "distinct_publishers": 4,
         "rationale": "未见标题级负面风险线索"
       }
     },
@@ -4974,7 +5005,7 @@
         "level": "一般",
         "score": 0,
         "event_id": "event-b3ea920cfed4",
-        "distinct_publishers": 7,
+        "distinct_publishers": 4,
         "rationale": "未见标题级负面风险线索"
       }
     },
@@ -5041,440 +5072,6 @@
       }
     },
     {
-      "id": "search-b61cada4e63e40b85e",
-      "company": "lianlian",
-      "date": "2026-11-18",
-      "title": "连连数字荣膺福布斯中国“全球化物流行业服务商”荣誉 - Sohu",
-      "summary": "连连数字荣膺福布斯中国“全球化物流行业服务商”荣誉 - S…",
-      "category": "市场动态",
-      "priority": "normal",
-      "source": "Sohu",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZFpoVnNlM2ktU0x1c3BQc3FEeDVaa1huLVFFN1Jfd3RDQWV3VUQ2clFDRkJPMkkyNkJjQm1kUU5wdXNBRjlHVEJZVWljb0NyMHRoLWNMYk1vM1AwQk1SOG1sRWdlN09zOXJYRzd3WTRjbFlTVmNpQjZ0Ym01RURtLTBfMnljNExSbkd5dA?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-d241d655bad0",
-        "distinct_publishers": 2,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-cb0cc9bf4850337726",
-      "company": "pingpong",
-      "date": "2026-11-18",
-      "title": "PingPong Currentz升级为全球银行服务方案 - 移动支付网",
-      "summary": "PingPong Currentz升级为全球银行服务方案 …",
-      "category": "市场动态",
-      "priority": "normal",
-      "source": "移动支付网",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE93T0xLeHJwM1NlTzhlRU1IbkgtYnhZRDNYQm1QOVBiUXlnQnp5Zy1KX2RLMU5HWDIwUDU5UXlKNXhLX0dXMjhCdnpXODI3ZmliQ040TkdRV25LNUFBU3VMbHZGRQ?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-6dfba8113d24",
-        "distinct_publishers": 1,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-72d23e28c02bae9196",
-      "company": "lianlian",
-      "date": "2026-11-18",
-      "title": "Visa携手连连数字完成亚太首笔基于支付标记的B2B智能体真实交易，助力中小企业智能化经营 - 每日经济新闻",
-      "summary": "Visa携手连连数字完成亚太首笔基于支付标记的B2B智能体…",
-      "category": "AI与产品",
-      "priority": "normal",
-      "source": "每日经济新闻",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5GYWs5c2s5QmdRSEl4M2tsdzQtOEhOdjVwREU1TlNKa0ZGaERaTXk3T01YeFczOTJhQkJlYjRnaHRDRUU0MGxBTDdHcHJkdFQxSzRVWlB3dk5ybnBtVFFaNDFabnBJQQ?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-b3ea920cfed4",
-        "distinct_publishers": 7,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-6e6194a48b602f79d4",
-      "company": "lianlian",
-      "date": "2026-11-18",
-      "title": "Visa携手连连数字完成亚太首笔基于支付标记的B2B智能体真实交易，助力中小企业智能化经营_公司新闻 - 证券之星",
-      "summary": "Visa携手连连数字完成亚太首笔基于支付标记的B2B智能体…",
-      "category": "AI与产品",
-      "priority": "normal",
-      "source": "证券之星",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zZU81djVoaXc2MmZnUEJwYnZ2N2JmZ0VSZVpCSk9HMzZDYkJpb1pnWDh4U04tekY3S1JndHB0Ry1zNDBPem1zeWNwOHU2RGNfMjRnVHZrcUNZQU1ybTl2WGRpZG8?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-b3ea920cfed4",
-        "distinct_publishers": 7,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-efac46818f978603ca",
-      "company": "lianlian",
-      "date": "2026-11-18",
-      "title": "Visa与连连数字合作落地亚太首笔B2B智能体真实交易-36氪 - www.36kr.com",
-      "summary": "Visa与连连数字合作落地亚太首笔B2B智能体真实交易-3…",
-      "category": "AI与产品",
-      "priority": "normal",
-      "source": "www.36kr.com",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFByUHZYYXRFTzNLSnltNEUyejRqdjJTandGaWZTRzFZa3NRSjFGQ3ZsWmtiTWRfUDhpOF9BS2h5NEo0ejlrbU9pZG9ubWtZNXJGbXBVNVNaeUpqbk9BX1E?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-d7e65f7e0017",
-        "distinct_publishers": 1,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-768b279e0308267558",
-      "company": "lianlian",
-      "date": "2026-11-18",
-      "title": "连连数字回购20.45万股H股 - www.caiwennews.com",
-      "summary": "连连数字回购20.45万股H股 - www.caiwenn…",
-      "category": "AI与产品",
-      "priority": "normal",
-      "source": "www.caiwennews.com",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5xdVFfOXFVU2p2TEFOZXNJRFJ3Qm9laTk0dHFxQnF3U3AxZ1FwdHhLN3pUcmQydDJyOVZpSjNMNlhCTlZxZEpSQklTU0VMU09TZHhSSkdGTXNiSnlC?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-b689e045be6d",
-        "distinct_publishers": 1,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-1dfd35a13faf3289e1",
-      "company": "airwallex",
-      "date": "2026-11-18",
-      "title": "Airwallex：融资轮次与投资情况 - CryptoRank",
-      "summary": "Airwallex：融资轮次与投资情况 - CryptoR…",
-      "category": "AI与产品",
-      "priority": "normal",
-      "source": "CryptoRank",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fYlNLOGc0UXZvcVkxUVEwVE1SNHZXLUk5TWQ1Qkw0MHBBTnBGeENDVE9xbU42WjR0aldpX0RsLUxMWGhCQTYyMEpZM0V1dVoyQnJ5UHdiVTJ3NW8?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-7b34c4f64cea",
-        "distinct_publishers": 1,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-3481968fd2ec40fbed",
-      "company": "pingpong",
-      "date": "2026-11-18",
-      "title": "PingPong升级跨境支付解决方案 - 新浪财经",
-      "summary": "PingPong升级跨境支付解决方案 - 新浪财经",
-      "category": "市场动态",
-      "priority": "normal",
-      "source": "新浪财经",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5zeEZxOWNpMXRRaUo3YWM5ZUdpbk1yZmVVeVpBakpOaHJHdXNGNmR1OUVIU2FyTHBIdmlYTkVtZE1MdTAxZFJZemVGTnJJb0tmNFdGbDJCdVdOQUV1ZU4wTHBMeE1YUERwdVNUVDRVRXhNeDBlclRMVw?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-122e41ccbc21",
-        "distinct_publishers": 1,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-5b38c74a10b26a52c4",
-      "company": "lianlian",
-      "date": "2026-11-18",
-      "title": "连连数字(02598)11月18日斥资56.35万港元回购20.45万股-证券之星 - 证券之星",
-      "summary": "连连数字(02598)11月18日斥资56.35万港元回购…",
-      "category": "市场动态",
-      "priority": "normal",
-      "source": "证券之星",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ieG8tZmZGd3k5U1ZvTDFHdHowdmFOY0M4WFdWN3lDbk43bFN1SFh3ckEzUjUzS0pWSzBnelRLTmJFbGtHM3U4QVlKZUlnQTJKUk10RUhBQlA3QXdPRUE?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-d6942b2f0579",
-        "distinct_publishers": 1,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-c4c2c14c2d57642be5",
-      "company": "airwallex",
-      "date": "2026-11-18",
-      "title": "Airwallex空中云汇新加坡金融科技节发布《AI 重塑金融科技》白皮书：以智能全球企业账户推动智能体金融规模落地 - 投资界",
-      "summary": "Airwallex空中云汇新加坡金融科技节发布《AI 重塑…",
-      "category": "AI与产品",
-      "priority": "normal",
-      "source": "投资界",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5td3dZdU5YUG40N1JYNzNZbU9EeE94b1p6TWRoYllaMHF1R2ExQmoySXZGaENWSkhzZWw2T3hSempjeFd5Q1d4VUdkZmp2SkNRUzRJdjJB?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-7968ea84ab28",
-        "distinct_publishers": 3,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-18b73ff02e66999af6",
-      "company": "lianlian",
-      "date": "2026-11-18",
-      "title": "连连数字荣膺福布斯中国“全球化物流行业服务商”荣誉_滚动新闻_财经 - 证券之星",
-      "summary": "连连数字荣膺福布斯中国“全球化物流行业服务商”荣誉_滚动新…",
-      "category": "市场动态",
-      "priority": "normal",
-      "source": "证券之星",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wWC1iYzlGTHNOYlpKU0NRaGJRX216UDlMbGNnSnRoS3JKWjNrWXZEWmdYRnVnOWZVOW9ZV0tHTElmMXVSREpicE5FSU9QSDdtb04wMUo4RzV2eTl2YWJIMA?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-d241d655bad0",
-        "distinct_publishers": 2,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-f7a5358962dba530fb",
-      "company": "lianlian",
-      "date": "2026-11-18",
-      "title": "连连数字荣膺福布斯中国“全球化物流行业服务商”荣誉 - Sohu",
-      "summary": "连连数字荣膺福布斯中国“全球化物流行业服务商”荣誉 - S…",
-      "category": "市场动态",
-      "priority": "normal",
-      "source": "Sohu",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5aENvT2JLc1lxaksxbzA0NU9MU0lTMXVKN1dJWXlpVE9pSG1pTHdackFxOTRUOEhMeEl4SlF1SUp3ZDFDT2VXaXdlVHZwbGRqN0FfcU9VWkJpR3RpRTA1Y0t0SXBhRmRTME80?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-d241d655bad0",
-        "distinct_publishers": 2,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-769b06a81dd997eefa",
-      "company": "lianlian",
-      "date": "2026-11-18",
-      "title": "Visa携手连连数字完成亚太首笔基于支付标记的B2B智能体交易助力中小企业智能化经营- 业界 - 亿邦动力",
-      "summary": "Visa携手连连数字完成亚太首笔基于支付标记的B2B智能体…",
-      "category": "AI与产品",
-      "priority": "normal",
-      "source": "亿邦动力",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoOENFV3loak5lRjVSQnNQaU9PTklGZ3k4dkV4d0dQZGdMLU1maG1KNUZNT2xlRWRGYjRGZmZ6MEQtVDFzdWw0dnlaX3Y5OEhiRzVKRnhn?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-b3ea920cfed4",
-        "distinct_publishers": 7,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-0060d0596be9ad75ce",
-      "company": "lianlian",
-      "date": "2026-11-18",
-      "title": "连连数字荣膺福布斯中国“全球化物流行业服务商”荣誉 - Sohu",
-      "summary": "连连数字荣膺福布斯中国“全球化物流行业服务商”荣誉 - S…",
-      "category": "市场动态",
-      "priority": "normal",
-      "source": "Sohu",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3QjJ2c0pka2J5eWM0cTFIYXBVeFRGWUZVWGN6YVhjQXlPSnZLWFFpa280S1hVQ1hzY1JhSGxQYXBVLVN0M2s4SUQ0c3JrUlJJVGpVMnR3?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-d241d655bad0",
-        "distinct_publishers": 2,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
       "id": "social-curated-douyin-xtransfer-20261017",
       "company": "xtransfer",
       "date": "2026-10-17",
@@ -5514,6 +5111,6 @@
       }
     }
   ],
-  "updated_at": "2026-12-23T22:55:30.225967+00:00",
+  "updated_at": "2026-12-24T06:01:59.187785+00:00",
   "coverage_notice": "已核实的历史样本与实验性公开搜索RSS线索；不包含全量社媒数据"
 }
