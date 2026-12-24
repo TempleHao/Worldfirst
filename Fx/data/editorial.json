@@ -1309,6 +1309,14 @@
       "watch": "下一次PCE发布安排为2027年1月28日。关注后续就业、消费及核心价格是否继续降温；原报道盘中美元走势未独立核实，不引用其市场报价。",
       "status": "primary_checked",
       "evidence": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026"
+    },
+    "7ec60593f317c93d": {
+      "dek": "12月24日媒体报道，印度储备银行10月由外汇净买入转为净卖出。",
+      "insight": "【F/P2】路透社与Moneycontrol均报道10月净售汇约238亿美元；原始英为财情页面及当期央行统计表未能读取。RBI官方统计口径区分月度交易流量与月末远期存量。【I】央行售汇可能缓解美元供给压力，但不能据此判断12月卢比走势或干预持续性。",
+      "business": "对印度卢比收款、美元采购的企业，应将回款至兑换期间的币种敞口与当地银行实际兑换成本分别核算；央行历史售汇不代表企业可以获得固定价格或充足美元额度。",
+      "watch": "关注下一期央行售汇统计、远期头寸变化及能源进口支付需求；若资本流入恢复，卢比压力可能减轻。10月数据并非12月实时干预。",
+      "status": "secondary_checked",
+      "evidence": "https://www.reuters.com/world/india/indian-central-bank-turned-net-seller-dollars-october-data-shows-2026-12-24/"
     }
   }
 }
