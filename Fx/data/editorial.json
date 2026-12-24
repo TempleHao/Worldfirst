@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T13:22:56.744Z",
+  "updated_at": "2026-12-24T21:26:57.675Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -1317,6 +1317,15 @@
       "watch": "关注下一期央行售汇统计、远期头寸变化及能源进口支付需求；若资本流入恢复，卢比压力可能减轻。10月数据并非12月实时干预。",
       "status": "secondary_checked",
       "evidence": "https://www.reuters.com/world/india/indian-central-bank-turned-net-seller-dollars-october-data-shows-2026-12-24/"
+    },
+    "1f164455500f7137": {
+      "title_zh": "日本央行公布债券市场参与者会议纪要：国债流动性与利率定价受到关注",
+      "dek": "12月24日公布的纪要记录了12月7日至8日金融机构对国债市场流动性及利率形成的意见。",
+      "insight": "【F/P1】官方纪要日文首页记录了参与者对缩减国债购买后市场流通量增加、价格发现改善的看法。【O】这是参与者评价，并非央行政策决定或独立统计结论。【I】若市场定价更充分反映财政及通胀风险，长期日元融资成本可能与短期政策利率出现分化。",
+      "business": "日元采购与日元借款应分别测算汇兑敞口和利息支出；固定利率与浮动利率合同对国债收益率变化的敏感度不同。",
+      "watch": "观察日本央行债券市场调查、国债买卖价差及不同期限收益率；若风险规避需求推动国债价格上涨，长期收益率可能回落。当前仅核对官方纪要首页，未验证完整PDF或同期行情。",
+      "status": "primary_checked",
+      "evidence": "https://www.boj.or.jp/paym/bond/mbond_list/mbond261224.pdf#page=1"
     }
   }
 }
