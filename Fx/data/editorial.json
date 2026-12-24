@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T07:24:16Z",
+  "updated_at": "2026-12-24T13:22:56.744Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -1293,6 +1293,22 @@
         "https://abcnews.com/US/wireStory/trump-administration-us-china-agreed-extend-trade-truce-139154848",
         "https://www.chinamoney.org.cn/english/"
       ]
+    },
+    "e5ff691f2543478b": {
+      "dek": "12月24日媒体报道离岸人民币隔夜拆息回落，而一周资金利率仍上行。",
+      "insight": "【F/P3】证券之星转载观点网的同日报道显示不同期限走势分化；尚未取得官方定盘序列及原始路透全文。【I】隔夜资金宽松不等于跨年资金宽松，一周及更长期限可能包含假期与资产负债表管理溢价，不能据此判断人民币即期方向。",
+      "business": "支付机构可按实际到账日区分隔夜周转与跨年备付，分别比较续借成本、银行授信及预存资金占用；CNH同业利率不等于企业实际融资报价。",
+      "watch": "关注跨年后期限溢价是否消退、银行实际可用额度和假期价值日；若一周利率回落而隔夜反弹，期限分化可能逆转。未核实官方定盘，不列具体数值。",
+      "status": "headline_context",
+      "evidence": "https://finance.stockstar.com/IG2026122400015738.shtml"
+    },
+    "ad4889e5f069ed15": {
+      "dek": "美国经济分析局12月23日发布11月消费及价格数据：核心价格同比上升，月度涨幅较10月放缓。",
+      "insight": "【F/P1】BEA公布整体PCE价格同比3.8%、核心同比3.4%，核心环比0.2%，低于10月的0.3%；实际消费环比由10月下降0.1%转为增长0.3%。【I】同比通胀韧性与月度降温并存，单一指标不足以确定美联储下一步行动。",
+      "business": "面向美国消费者的企业可将实际消费回升作为需求背景，但应结合自身订单和品类；美元融资预算需考虑利率维持高位的情景，不能用汇兑收益抵消未确认的利息成本。",
+      "watch": "下一次PCE发布安排为2027年1月28日。关注后续就业、消费及核心价格是否继续降温；原报道盘中美元走势未独立核实，不引用其市场报价。",
+      "status": "primary_checked",
+      "evidence": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026"
     }
   }
 }
