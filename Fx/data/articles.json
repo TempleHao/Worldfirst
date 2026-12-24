@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T03:44:12.513053Z",
-  "attempted_at": "2026-12-24T03:44:12.513053Z",
+  "updated_at": "2026-12-24T06:02:30.398126Z",
+  "attempted_at": "2026-12-24T06:02:30.398126Z",
   "articles": [
+    {
+      "id": "f01aadd1917dbd20",
+      "title": "亚洲货币普涨，美元因美国通胀数据回落；韩元、人民币领涨",
+      "url": "https://cn.investing.com/news/forex-news/article-3727233",
+      "source": "英为财情·外汇新闻",
+      "source_url": "https://cn.investing.com/rss/news_1.rss",
+      "published_at": "2026-12-24T04:56:55Z",
+      "topic": "通胀与就业",
+      "pairs": [],
+      "verification": "single_source",
+      "time_basis": "publisher_rss",
+      "analysis_mode": "rule_index",
+      "summary": "涉及经济指标；需先核对统计口径、实际值、预期值及前值。"
+    },
     {
       "id": "2208973c2321ab5a",
       "title": "離岸人民幣：CNH同業拆息利率多數回落，隔夜拆息創近兩周新低 - TradingView",
@@ -2790,76 +2804,6 @@
       "time_basis": "aggregator_listing",
       "analysis_mode": "rule_index",
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "1f021d14e3bc1dae",
-      "title": "美元指數進一步上漲，印度盧比繼續回調 - FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONzZEdDVrUlZDTEsyMUpzbXFaN29EMXU2WEVuNlJaLWtvTkowWmZ5NlYxN3NqU1F1RnJYdnZrdkZqc2JvNG9uUnNJeFF1c0FJMmZNajJaYUNCeGhjdExRYzhHR2RIRWQ2cm4wcjZYbW5TTXZySm91bzhyNTNMNlQwLVA5QTZKS0pXSGE0UUtKLWhFZHJrRm1xMnN3ZndhSTExb3lhbGxVQlk?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-17T05:51:50Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "209186d8f64d9ce5",
-      "title": "美元徘徊于21个月高位附近，亚洲货币窄幅震荡，多国央行会议临近",
-      "url": "https://cn.investing.com/news/forex-news/article-3718154",
-      "source": "英为财情·外汇新闻",
-      "source_url": "https://cn.investing.com/rss/news_1.rss",
-      "published_at": "2026-12-17T04:44:16Z",
-      "topic": "货币政策",
-      "pairs": [],
-      "verification": "single_source",
-      "time_basis": "publisher_rss",
-      "analysis_mode": "rule_index",
-      "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
-    },
-    {
-      "id": "0309fdbce7f21a9f",
-      "title": "討論牆 | 美元指數連漲8週 即將收復川普關稅政策以來全部跌幅 - LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kb0l6NHppZ1JkQVJmdE9OUW9JTVpxSnlqWXcySUdYUTFGUlhYeHdSWGlGdlRxX0RCX2RDeWNOOE1zeXluRXliYmJFV0c0Mmh5MjgySjJ1am93V0RuWV9sRlUyUVQ?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-17T04:36:04Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "ddefd4737d9c57c7",
-      "title": "強勢美元壓境！台股彈千點、台幣走貶 靜待央行開牌 - 自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1sdHNwekM0SXpwX3dJTnVhVVdtX1RxbHpkQUt1VmxTb3BLNVZwOWZ6bG1TVjhpcTM1SC0zbV8yU3pfNkFoNmRvOHoyODBWWXhQMnNId2RmZjFHTFRvVkVCUHRwWXTSAWRBVV95cUxNbHRzcHpDNEl6cF93SU51YVVXbV9UcWx6ZEFLdVZsU29wSzVWcDlmemxtU1Y4aXEzNUgtM21fMlN6XzZBaDZkbzh6MjgwVll4UDJzSHdkZmYxR0xUb1ZFQlB0cFl0?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-17T04:25:36Z",
-      "topic": "货币政策",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
-    },
-    {
-      "id": "e5c6c8e14c7f3d92",
-      "title": "討論牆 | 美元指數逼近 106 關卡 聯準會偏鷹預期推升強勢美元資產 - LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtS1kzNmNsRndFMXJheS1xSmdDOUV2ZW45Z1ZjZ1pRNnNLTTh5Z1ZiamM2QlVRcjl4d2hKOFM3Rlk4bS1DUTlBUUtOU2N2Sng3dWIwYkEteFZCT3BiRG9lQ3dLUTc?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-17T04:22:35Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     }
   ],
   "sources": [
@@ -2888,7 +2832,7 @@
       "name": "英为财情·外汇新闻",
       "ok": true,
       "count": 9,
-      "latest_item_published_at": "2026-12-23T16:04:43Z",
+      "latest_item_published_at": "2026-12-24T04:56:55Z",
       "error": null
     },
     {
@@ -2914,14 +2858,14 @@
     },
     {
       "name": "Google新闻·中文外汇聚合",
-      "ok": true,
-      "count": 65,
-      "latest_item_published_at": "2026-12-24T03:35:05Z",
-      "error": null
+      "ok": false,
+      "count": 0,
+      "latest_item_published_at": null,
+      "error": "HTTPError"
     }
   ],
-  "latest_article_published_at": "2026-12-24T03:35:05Z",
-  "new_article_count": 7,
+  "latest_article_published_at": "2026-12-24T04:56:55Z",
+  "new_article_count": 1,
   "analysis_mode": "rule_index",
   "window_hours": 168,
   "ai_brief": null,
