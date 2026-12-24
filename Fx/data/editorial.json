@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T14:19:53Z",
+  "updated_at": "2026-12-24T07:24:16Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -1280,6 +1280,19 @@
       "watch": "比较后续油气期货曲线与11月27日基准假设，并观察运输燃料、服务价格及客户信用条件。若能源回落或需求收缩，紧缩压力可能减弱。未核验演讲时点行情。",
       "status": "primary_checked",
       "evidence": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf"
+    },
+    "f01aadd1917dbd20": {
+      "title_zh": "亚洲货币多数走强，人民币与韩元领涨",
+      "dek": "12月24日英为财情英文同题报道将亚洲货币回升与美国通胀数据及中美贸易休战延长联系起来；两项因素的价格贡献尚未独立确认。",
+      "insight": "【F/P2】英文同题报道已阅读；美联社及路透社另报道美方宣布贸易休战延长至2027年7月10日。【O/P2】报道将区域风险偏好改善及美元回落视为人民币、韩元走强的解释。【I】若关税不确定性下降，出口订单和区域资产风险溢价可能改善，但美国核心通胀韧性与利率预期仍可能支撑美元。中国外汇交易中心当日中间价公告仅确认在岸定价基准，不能证明离岸成交或上述因果。",
+      "business": "美元收款、人民币成本的出口商应把关税情景与汇兑情景分开：贸易缓和可能改善订单，但人民币升值会减少同额美元折算收入。对美元采购企业则可能降低本币成本。跨圣诞假期的付款还应核对银行截止时间和实际到账日，避免将报价有效期等同于结算日。",
+      "watch": "关注双方正式执行文件、具体商品税率及芯片出口限制是否改变；若限制升级或美国利率预期再次上修，风险偏好改善可能逆转。中文原始链接未能打开，英文同题报道已读；未核实盘中成交幅度，不引用其报价。",
+      "status": "secondary_checked",
+      "evidence": [
+        "https://ng.investing.com/news/forex-news/asian-currencies-gain-as-dollar-retreats-after-us-inflation-data-won-yuan-lead-2876059",
+        "https://abcnews.com/US/wireStory/trump-administration-us-china-agreed-extend-trade-truce-139154848",
+        "https://www.chinamoney.org.cn/english/"
+      ]
     }
   }
 }
