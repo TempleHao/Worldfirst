@@ -2,6 +2,8 @@
 
 搜索线索未经人工核验。此数据不等于全网舆情覆盖。
 
+- **2026-12-24｜连连国际** 连连数字(02598)12月24日斥资约77.1万港元回购… [原文](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5emUxaVl6RmI4WFRaYXR6MG9heEhvZmFxYVNHRVE1anc0cWVHOW45YnVseVF5eGJseXYzM1hvNFhrcldTcFRrUnVZcHVJSVFsV1FKUEttNDM0QkVWb1U0Q2ZSdng?oc=5)（unverified）
+- **2026-12-24｜连连国际** 连连数字(02598.HK)12月24日耗资77.10万港… [原文](https://news.google.com/rss/articles/CBMiakFVX3lxTE44ZHF5Wkk3WlhkOGlSVjd4WlZaV3B6RFNiLW1lbWE2NEZRTEZmc3MtSndwa0o4cHc1TU1UWXRKLTdTSjBKS0NFQ3ZFWXBiWHlsTFQzb01QQlBkU3BzYnAzMFRuQ2h6dWozWWc?oc=5)（unverified）
 - **2026-12-23｜寻汇** 跨境支付的“全局调度员”：寻汇发布Payment Agen… [原文](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYbTZITTM1SXMxTjB0MEdURDZkM1g5aG1TcjMyWEZWX2x6TkFyWHRhWG80ZHkwem0tNWdOOXRxWXM0dmo3OFVlQkxZOTRUM1dyemt6Qk1mV2h1VTJhVGxhSE5QOA?oc=5)（unverified）
 - **2026-12-23｜连连国际** 连连数字接入千问办公 上架AI数字员工平台服务跨境电商 -… [原文](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYSW0yS0doUEtFUkR0M0JNbGI4SVM4aWxqWndIdVlncE5iM0NWZW1EaVJMcEVDczgyajVmLVV5dGJ1bUJnc0F2YjJ3alVKTmt0MlU2eXo0elc?oc=5)（unverified）
 - **2026-12-23｜连连国际** 连连数字旗下LianLian XWorker正式入驻千问办… [原文](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9LWmpSSlFsT2U3UmU4c1hHOFJLSWpPNnZSa0R5eE01dkE0NzdaX0JhNkU2TUZ4dFdIdWxlSXhieXFHWTk1SF9BLURPYkQ3ekhRdGc?oc=5)（unverified）
@@ -120,5 +122,3 @@
 - **2026-11-25｜连连国际** 连连数字（02598.HK）回购7.05万股-证券之星 -… [原文](https://news.google.com/rss/articles/CBMiXkFVX3lxTE94aFBIOU11Uk9DajBVS3c1Y3RnTHZza1NKSTBISTJvSC1Cdy05UG5NRVBtZUZtc2VQN0NNdjVydFRLajlRbWdmYWpMN3JrYUFadUoybEEwb0s5ZzIzWmc?oc=5)（unverified）
 - **2026-11-25｜连连国际** 跨境支付竞争进入新阶段，连连数字凭什么入选博通咨询报告第一… [原文](https://news.google.com/rss/articles/CBMiTEFVX3lxTFB1c1oxUjQ4NWtBTWZVNlhKNVZpTkZzYVQ1TU5Yckt3Y1ItdWZxem41aF9kRXZwbTJwNjdkTW1Ya2U0VzBKcElsNGJNOU0?oc=5)（unverified）
 - **2026-11-25｜空中云汇** Airwallex 全新发布了支持一键结账、适配智能体商业… [原文](https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4eng1M1FVLV9TNjJsNWEyZ3U0RVB1X0FjSFNhbVc2Y3ZqZFdINml2cDdLaU8wN29JOU1YajZYRVEyb2wxeFNNZGd4dW5ZcE1rZk9IWUwzT2M?oc=5)（unverified）
-- **2026-11-25｜空中云汇** Airwallex 播客 | 云汇 FM - 知乎 [原文](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BaWd3YW1XN3BqUGtLWERwbzBnajVoa283UlFWRm5IQUpuaktxNkhlWDVRdnpIV2pxMzhOcWgteXFueTdQRFQ3YjhnZTM5YkJmeU9CbUdmYmd4QlRrVjNjTGNSRllWVGsz?oc=5)（unverified）
-- **2026-11-25｜连连国际** 连连数字推出LianLian XCard，打通AI任务执行… [原文](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKV1pRVlJFTlItX1djM3FZamdYWU9Xc2JaMTBLc3liWE15aVNZZ1MxckczN05raExLcHM2c3MzOFlTVzE1UXpKYzU1d2sxdm1pcVE?oc=5)（unverified）
