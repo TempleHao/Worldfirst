@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "model_version": "reputation-v1.1",
-  "generated_at": "2026-12-24T13:51:32.896597+00:00",
+  "generated_at": "2026-12-24T22:53:31.378645+00:00",
   "scope": "九家跨境支付公司，收录新闻和有限公开社交线索；不是平台全量覆盖",
   "limitations": [
     "当前仅分析标题和摘要，缺少正文、评论、浏览量和真实互动数据",
@@ -12,10 +12,10 @@
     "没有历史完整覆盖基线，不计算可信的同比/暴增百分比"
   ],
   "overview": {
-    "articles": 164,
+    "articles": 166,
     "events": 110,
     "sentiment": {
-      "中性": 163,
+      "中性": 165,
       "负面": 1
     },
     "crisis": {
@@ -56,17 +56,17 @@
       ]
     },
     {
-      "id": "event-834d9190ff53",
+      "id": "event-c0a74431761c",
       "company": "lianlian",
       "headline": "连连数字(02598)12月24日斥资约77.1万港元回购36.75万股_经济时评 - 证券之星",
       "date": "2026-12-24",
       "risk_level": "一般",
       "risk_score": 0,
       "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
+      "independent_publishers": 2,
+      "publisher_count": 2,
       "official_sources": 0,
-      "mention_count": 1,
+      "mention_count": 2,
       "source_platforms_observed": [
         "news_web"
       ],
@@ -81,7 +81,8 @@
         "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
       ],
       "items": [
-        "search-fc48e01411e6cc6e54"
+        "search-fc48e01411e6cc6e54",
+        "search-1e049ed069d043ac31"
       ]
     },
     {
@@ -231,17 +232,17 @@
       ]
     },
     {
-      "id": "event-171903d07720",
+      "id": "event-b03f73c5d6ae",
       "company": "lianlian",
-      "headline": "连连数字(02598)12月23日斥资约38.22万港元回购18.05万股 - 凤凰网",
+      "headline": "连连数字(02598)12月23日斥资约38.22万港元回购18.05万股 提供者 智通财经 - 英为财情 Investing.com",
       "date": "2026-12-23",
       "risk_level": "一般",
       "risk_score": 0,
       "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
+      "independent_publishers": 2,
+      "publisher_count": 2,
       "official_sources": 0,
-      "mention_count": 1,
+      "mention_count": 2,
       "source_platforms_observed": [
         "news_web"
       ],
@@ -256,7 +257,8 @@
         "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
       ],
       "items": [
-        "search-eaca1e39cfe64b3677"
+        "search-eaca1e39cfe64b3677",
+        "search-7c2a205894416be6a8"
       ]
     },
     {
