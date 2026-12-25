@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T16:53:18.683192Z",
-  "attempted_at": "2026-12-25T16:53:18.683192Z",
+  "updated_at": "2026-12-25T21:56:06.681632Z",
+  "attempted_at": "2026-12-25T21:56:06.681632Z",
   "articles": [
     {
       "id": "e150aa3bde73c08e",
@@ -2360,62 +2360,6 @@
       "time_basis": "aggregator_listing",
       "analysis_mode": "rule_index",
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "134fad08aad1fd00",
-      "title": "焦點速報 - 美元指數(DXY) 大漲0.4%，報106.471點 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jNFVkOW1qT24wQzRSb0hBaWVQVV9LZmx0U04yS21LTVBOUFlzT2lHeVZ1OFB5T2stcmFSNEs2MlZLdzZYQnlFUjlZUDg3eTVKSzhud051MDFNdlRLdnB4VEtvaWM?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-18T21:10:20Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "7e5ac3d4274e81f0",
-      "title": "美元指數衝上105.9、創21個月新高 歐日英三大央行本週接力升息 - BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBjMF8zTVRiVjA5X2lsSVcyVTdhV0xRNVJfR05la3RWZkdVZDYzZ0l4LWhlUDFOczBmR1JuTl85X2haY1drRl9vUnpBZS1BREI3ZWNTQjhRRUQzYlpQVzU5ODB4ME1fT3hKMkctRzNXMEhmMUlwWmRNWF9n?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-18T20:08:33Z",
-      "topic": "货币政策",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
-    },
-    {
-      "id": "860c37d346e5907e",
-      "title": "美10月就業強彈助攻 美元指數守穩102、12月升息押注升至79% - BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1EakNJd0tzOXItaWlPYkI2V0cwelVHSUZNSnBuZ3d4dFREWlo1ZWMzM2F2Zkx5bW5IM1dhd25xd0NaYzRmLXp2Q3ZHYlJhdHhPM3IyYkNvcV9KMER4QTkxWERFRGd1OERuSEgtelhkOUxXWmlsa1FuMVFR?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-18T19:34:36Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "6c8e02b737d9670d",
-      "title": "美國通膨超預期、Fed官員示警物價風險 美元指數逼近兩週高點 - BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBKYmt0VmctdnFFZ3doVTdlclEyMFZ2dk1ZemFmMXNIQXlrS1haR2VuZE15UU5EMDdMLVZncVBPeXlNYmRjOUw1SV9Xc3YzdlRoZERMbXpnUDdXRGo2aGdvSFN6b0lMLTZNN2pFRm1NQVNkRW1Ja2ExX19n?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-18T17:32:38Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     }
   ],
   "sources": [
@@ -2470,14 +2414,14 @@
     },
     {
       "name": "Google新闻·中文外汇聚合",
-      "ok": true,
-      "count": 68,
-      "latest_item_published_at": "2026-12-25T14:30:05Z",
-      "error": null
+      "ok": false,
+      "count": 0,
+      "latest_item_published_at": null,
+      "error": "HTTPError"
     }
   ],
   "latest_article_published_at": "2026-12-25T14:30:05Z",
-  "new_article_count": 3,
+  "new_article_count": 0,
   "analysis_mode": "rule_index",
   "window_hours": 168,
   "ai_brief": null,
