@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "model_version": "reputation-v1.1",
-  "generated_at": "2026-12-24T22:53:31.378645+00:00",
+  "generated_at": "2026-12-25T05:58:37.874990+00:00",
   "scope": "九家跨境支付公司，收录新闻和有限公开社交线索；不是平台全量覆盖",
   "limitations": [
     "当前仅分析标题和摘要，缺少正文、评论、浏览量和真实互动数据",
@@ -12,14 +12,14 @@
     "没有历史完整覆盖基线，不计算可信的同比/暴增百分比"
   ],
   "overview": {
-    "articles": 166,
-    "events": 110,
+    "articles": 159,
+    "events": 105,
     "sentiment": {
-      "中性": 165,
+      "中性": 158,
       "负面": 1
     },
     "crisis": {
-      "一般": 109,
+      "一般": 104,
       "待核验": 1
     },
     "needs_review": 1,
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "id": "event-10bb0ba54312",
+      "id": "event-a5bfdadb0a52",
       "company": "lianlian",
       "headline": "连连数字(02598.HK)12月24日耗资77.10万港元回购36.75万股 - TradingView",
       "date": "2026-12-24",
@@ -96,7 +96,7 @@
       "independent_publishers": 1,
       "publisher_count": 1,
       "official_sources": 0,
-      "mention_count": 1,
+      "mention_count": 2,
       "source_platforms_observed": [
         "news_web"
       ],
@@ -111,7 +111,37 @@
         "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
       ],
       "items": [
-        "search-cf719955591597e684"
+        "search-cf719955591597e684",
+        "search-306da6fffc5c874808"
+      ]
+    },
+    {
+      "id": "event-81bc82d3a110",
+      "company": "sunrate",
+      "headline": "寻汇上线Payment Agent，支付、外汇及合规智能体协同运作 - 知乎专栏",
+      "date": "2026-12-24",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "zhihu"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "social-index-4980830d713e5176fbad"
       ]
     },
     {
@@ -330,7 +360,7 @@
       "independent_publishers": 4,
       "publisher_count": 4,
       "official_sources": 0,
-      "mention_count": 4,
+      "mention_count": 5,
       "source_platforms_observed": [
         "news_web"
       ],
@@ -348,7 +378,8 @@
         "search-02e5ad5e4e91c60aaa",
         "search-f9dcfd1f5c7b7a4db4",
         "search-4be3e1b2ccdf3722c6",
-        "search-11f61e347d404427b1"
+        "search-11f61e347d404427b1",
+        "search-950b2a1581f1373d8a"
       ]
     },
     {
@@ -388,10 +419,10 @@
       "risk_level": "一般",
       "risk_score": 0,
       "materiality": 0,
-      "independent_publishers": 2,
-      "publisher_count": 2,
+      "independent_publishers": 3,
+      "publisher_count": 3,
       "official_sources": 0,
-      "mention_count": 2,
+      "mention_count": 3,
       "source_platforms_observed": [
         "news_web"
       ],
@@ -407,7 +438,8 @@
       ],
       "items": [
         "search-e27c88d26070439068",
-        "search-2d2f27518a1c30f2bf"
+        "search-2d2f27518a1c30f2bf",
+        "search-2db0f1735a3215b63b"
       ]
     },
     {
@@ -2801,15 +2833,15 @@
     {
       "id": "event-b3ea920cfed4",
       "company": "lianlian",
-      "headline": "Visa携手连连数字完成亚太首笔基于支付标记的B2B智能体真实交易，助力中小企业智能化经营_行业动态 - 投资界",
+      "headline": "Visa携手连连数字完成亚太首笔基于支付标记的B2B智能体真实交易，助力中小企业智能化经营 - Sohu",
       "date": "2026-11-20",
       "risk_level": "一般",
       "risk_score": 0,
       "materiality": 0,
-      "independent_publishers": 4,
-      "publisher_count": 4,
+      "independent_publishers": 2,
+      "publisher_count": 2,
       "official_sources": 0,
-      "mention_count": 5,
+      "mention_count": 2,
       "source_platforms_observed": [
         "news_web"
       ],
@@ -2825,10 +2857,7 @@
       ],
       "items": [
         "search-4de401f0178ed58b73",
-        "search-0b59cf4d2f7e4722d0",
-        "search-c4a6bc3d067839ebd4",
-        "search-dc3bd0af55175a7b21",
-        "search-2fcfb6a96df9b74971"
+        "search-0b59cf4d2f7e4722d0"
       ]
     },
     {
@@ -2928,10 +2957,10 @@
       "risk_level": "一般",
       "risk_score": 0,
       "materiality": 0,
-      "independent_publishers": 2,
-      "publisher_count": 2,
+      "independent_publishers": 1,
+      "publisher_count": 1,
       "official_sources": 0,
-      "mention_count": 2,
+      "mention_count": 1,
       "source_platforms_observed": [
         "news_web"
       ],
@@ -2946,8 +2975,7 @@
         "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
       ],
       "items": [
-        "search-396947c0d53439e36a",
-        "search-df59036e4d1781d3cd"
+        "search-396947c0d53439e36a"
       ]
     },
     {
@@ -3066,181 +3094,6 @@
       "items": [
         "search-f11caeaf7cc64a680f",
         "search-8cdd72f12014ab9190"
-      ]
-    },
-    {
-      "id": "event-4b8261532604",
-      "company": "lianlian",
-      "headline": "连连数字(02598)11月19日耗资约49.48万港元回购18.3万股_经济时评_财经 - 证券之星",
-      "date": "2026-11-19",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 2,
-      "publisher_count": 2,
-      "official_sources": 0,
-      "mention_count": 2,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-17aa4c287d9da1b48a",
-        "search-e2129cc74b70add84f"
-      ]
-    },
-    {
-      "id": "event-fb5b0d3efbf5",
-      "company": "lianlian",
-      "headline": "支付基建“适配”产业出海：连连数字的新能源观察与AI落地 - Sohu",
-      "date": "2026-11-19",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-2b2547a299d5f9c5ba"
-      ]
-    },
-    {
-      "id": "event-8c96f4eaf3c2",
-      "company": "lianlian",
-      "headline": "连连数字发布LianLian XWorker，让企业拥有自己的AI数字员工团队 - 新浪财经",
-      "date": "2026-11-19",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-d9f7886fc87845bb19"
-      ]
-    },
-    {
-      "id": "event-cd2ee381cd2c",
-      "company": "payoneer",
-      "headline": "拉美采购需求直达中国产业带，派安盈搭建对接渠道助力出海企业拓展拉美市场_行业新闻 - 证券之星",
-      "date": "2026-11-19",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-d51f1aa948732ecded"
-      ]
-    },
-    {
-      "id": "event-a496e89fc32c",
-      "company": "xtransfer",
-      "headline": "XTransfer与越南VPBank、SmartPay达成合作 - 移动支付网",
-      "date": "2026-11-19",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-10201919679c443b4e"
-      ]
-    },
-    {
-      "id": "event-aca4876337f9",
-      "company": "xtransfer",
-      "headline": "XTransfer与VPBank、SmartPay在2026年新加坡金融科技节达成合作 - Jiemian.com",
-      "date": "2026-11-19",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-84de457f87a0cc3767"
       ]
     },
     {
