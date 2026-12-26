@@ -2,8 +2,8 @@
   "schema_version": 1,
   "method": "chatgpt_review_with_cited_sources",
   "reviewed": true,
-  "generated_at": "2026-12-24T13:22:59.407Z",
-  "coverage": "新增核验12月23日BEA消费与PCE价格报告；保留仍有有效文章关联的12月21日香港与印尼结算框架研究。",
+  "generated_at": "2026-12-26T01:23:12.688Z",
+  "coverage": "新增韩国12月22日跨境稳定币外汇制度改革官方简报核验，保留仍关联当期文章的既有研究。",
   "claims": [
     {
       "type": "F",
@@ -51,6 +51,30 @@
       "uncertainty": "条件性分析，未核实同期利率期货或企业实际融资报价。",
       "counter_evidence": [
         "需求与融资成本可能受就业、信用条件及行业差异影响。"
+      ]
+    },
+    {
+      "type": "F",
+      "statement": "韩国政府12月22日政策简报确认拟结合数字资产立法准备跨境稳定币交易的外汇法律改革。",
+      "grade": "P1",
+      "evidence_ids": [
+        "e150aa3bde73c08e"
+      ],
+      "uncertainty": "2027年下半年修法目标由独立媒体报道；尚未核实最终法案、生效日或反洗钱细则。",
+      "counter_evidence": [
+        "政策准备不等于现行法规已允许相关贸易结算。"
+      ]
+    },
+    {
+      "type": "I",
+      "statement": "若合规稳定币贸易结算获准，支付链路可能缩短，但法币出入金、兑换点差及合同币种敞口仍需独立评估。",
+      "grade": "P1",
+      "evidence_ids": [
+        "e150aa3bde73c08e"
+      ],
+      "uncertainty": "条件性分析，无实际费率或成交数据。",
+      "counter_evidence": [
+        "合规成本或流动性不足可能抵消链路节省。"
       ]
     }
   ]
