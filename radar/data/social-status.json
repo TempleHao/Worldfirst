@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T13:00:24.728256+00:00",
+  "generated_at": "2026-12-26T21:48:40.736949+00:00",
   "platforms": {
     "wechat": {
       "index_requests_ok": 9,
@@ -20,10 +20,10 @@
     "douyin": {
       "index_requests_ok": 9,
       "index_requests_failed": 0,
-      "indexed_items": 0,
+      "indexed_items": 1,
       "source_quality": "partial_public_index",
       "total_available_records": 2,
-      "state": "connected_zero_matching_results"
+      "state": "public_index_leads_only"
     },
     "zhihu": {
       "index_requests_ok": 9,
