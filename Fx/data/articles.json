@@ -1,8 +1,24 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T05:52:19.776461Z",
-  "attempted_at": "2026-12-26T05:52:19.776461Z",
+  "updated_at": "2026-12-26T08:54:31.709204Z",
+  "attempted_at": "2026-12-26T08:54:31.709204Z",
   "articles": [
+    {
+      "id": "c21ae2fc1b5a639d",
+      "title": "花旗2027年美元/日元预测：利率走势与汇率目标",
+      "url": "https://cn.investing.com/news/forex-news/article-3728494",
+      "source": "英为财情·外汇新闻",
+      "source_url": "https://cn.investing.com/rss/news_1.rss",
+      "published_at": "2026-12-26T07:33:52Z",
+      "topic": "货币政策",
+      "pairs": [
+        "USD/JPY"
+      ],
+      "verification": "single_source",
+      "time_basis": "publisher_rss",
+      "analysis_mode": "rule_index",
+      "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
+    },
     {
       "id": "fb60a146603e7071",
       "title": "2330 台積電 - 美元指數強勢逼外資賣股匯出台股，短線難有大行情，先領股息！ - 股市爆料同學會 - CMoney",
@@ -456,12 +472,12 @@
       "summary": "涉及宏观信息；其外汇影响需结合利差和市场预期核实。"
     },
     {
-      "id": "8d52fcb223fed559",
+      "id": "dcfaae25209b0fa9",
       "title": "離岸人民幣兌美元升破6.69 - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRGRlTzZORUZwN3FkOGZyTEV4bExSTy1XOWNGUHBRMHBGU1o4YmVhR3Jna19odWpUV3RPalhUZGV4ZmpwRVZ6VGEwc0dyejFyYmZUWTZSa3FySkIxdGRkT3VrenJQOFZKSmVMdktTUTl0T0VFVnRRbmxpcHZ0RkdYLWNuVzUzYUVxbnF4Z2thd1B4LW03Q0lRYmlvMGNrYzl3TnIw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV2F5Y1pMbllPU0lNWXhiSWJaMGFMcGpXbWVOczd5eEU5OEUtMFRjRlphNmdaZEFhMk1feVFQTi1fNGpFRHVDbHpJT1ZPZnlBaHBuRjNmdmtkZUNha0hocktuNWRhOUpqUVlKd3l5N20tUlh5YjNRb1BCS19JUk9ZdzJzZzdYTzJCVUVKYW9IX3Q1ajlVRWRHd1dUOGJmOHY5aFE?oc=5",
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-24T06:52:53Z",
+      "published_at": "2026-12-24T06:52:02Z",
       "topic": "外汇市场",
       "pairs": [],
       "verification": "aggregated_unverified",
@@ -778,6 +794,20 @@
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
       "published_at": "2026-12-23T14:48:07Z",
+      "topic": "外汇市场",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
+    {
+      "id": "05e1f6d0e4f38f90",
+      "title": "美元指數今年漲8% 可望創11年最大漲幅、明年走勢分歧| 優分析 - LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14MzJnVllGMlFGbkdFd3NCNF84UUcwU01xdTU4d3FaaFdHNXN5N3h4N2hxcEZQWGNEUktrOWcxc1R6bEc2YWQ0Ri03clo0Z3gtbkJkYVZn?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-23T13:54:51Z",
       "topic": "外汇市场",
       "pairs": [],
       "verification": "aggregated_unverified",
@@ -2290,34 +2320,6 @@
       "time_basis": "aggregator_listing",
       "analysis_mode": "rule_index",
       "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
-    },
-    {
-      "id": "ab5dcd593d8863dd",
-      "title": "匯市盤初，美元指數DXY微跌0.04%，現報106.39。 - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM2diMFJQcXU5LS1PSENTaGRpOGpvd0ltaDZ0OFJ1dTVUTFFEZ0VKZGw4WEZsc1ZSQThNZkJqazVxRmFnbHVlZDNERV9tcUU3aGVCN0c3akNQZjFGUGw4bFptS013eWozZkQ0c3FuV0JTaVhmYkh0MmR0QUFCYVpfZnFHV3RZR2Nkb05FajZmODZFN05fbHRORw?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-19T08:37:00Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "412c1ad43cb68c95",
-      "title": "討論牆 | 美元指數有望連漲八週 日銀升息後日圓回貶 - LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vUThQVUlHUnNRel96U0U1UXAwb2JSZDBTemZTaElRdmp1SnN4Nl8wMWdlSmw4UTVoMlcxSnk4WGp2TFROQXBFdFpPMHFKbEV4bDZLb3dGTHNzemRURnB6aXpKTFU?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-19T06:38:27Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     }
   ],
   "sources": [
@@ -2346,7 +2348,7 @@
       "name": "英为财情·外汇新闻",
       "ok": true,
       "count": 9,
-      "latest_item_published_at": "2026-12-24T16:20:09Z",
+      "latest_item_published_at": "2026-12-26T07:33:52Z",
       "error": null
     },
     {
@@ -2373,13 +2375,13 @@
     {
       "name": "Google新闻·中文外汇聚合",
       "ok": true,
-      "count": 54,
+      "count": 51,
       "latest_item_published_at": "2026-12-26T03:24:47Z",
       "error": null
     }
   ],
-  "latest_article_published_at": "2026-12-26T03:24:47Z",
-  "new_article_count": 4,
+  "latest_article_published_at": "2026-12-26T07:33:52Z",
+  "new_article_count": 3,
   "analysis_mode": "rule_index",
   "window_hours": 168,
   "ai_brief": null,
