@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T19:45:25.755141Z",
-  "attempted_at": "2026-12-26T19:45:25.755141Z",
+  "updated_at": "2026-12-26T21:49:11.860088Z",
+  "attempted_at": "2026-12-26T21:49:11.860088Z",
   "articles": [
+    {
+      "id": "51324fb8faa7210d",
+      "title": "美元指數年漲近8％ 表現強悍- 全球財經- 工商時報 - 中時新聞網",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05UFdIdlRUejMtazJ2ZDZVajltMndYSjlsSGJYQWJtM0g4VDIwQk4yUktaNkJxUFhERGt1a1BxOVN6WXVaNUlBVnBtNnJESnVFTzB3eFBJVHRFbHlnR2gzbzdNTnBvbE81Nm5Z?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-26T20:10:00Z",
+      "topic": "外汇市场",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
     {
       "id": "e9d5fd7fa9889d1b",
       "title": "美元指數年漲近8％ 表現強悍- 日報 - 工商時報",
@@ -10,6 +24,20 @@
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
       "published_at": "2026-12-26T19:00:00Z",
+      "topic": "外汇市场",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
+    {
+      "id": "a4bebeed9ba70435",
+      "title": "能源價格回落歐元承壓美元指數延續相對強勢- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE13YUFFZkhDdTJoTkNjYUFjUmRKNWRHb1kxUjF5LWEtMUZEYmF5cHZKaEU1QmZUemRGUHYwbjNXelhhZlgzR1VqWmx2NDFhSFRkU1ItWENHYzU?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-26T15:33:29Z",
       "topic": "外汇市场",
       "pairs": [],
       "verification": "aggregated_unverified",
@@ -452,6 +480,22 @@
       "published_at": "2026-12-24T13:06:15Z",
       "topic": "外汇市场",
       "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
+    {
+      "id": "9aff2b240b5695f0",
+      "title": "12/24 今晚美元/日元、美元指數(DXY)、外匯指數(FXY)速查表🧐🤔 - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVTgtblZmWWllUkJpREtvWkRSaUpzQ0pENS14eE9zV3VNaWFIS29SVEZraEJUVGJzdS0zOV9DUnZZMk5CcDZoQlRTdU5tX3FpMDJFRDB2Nk81bk1QWkRkbmN2c21LT0tNWldEeDY5cnRnaGlZSmVnYnZMc091cERET19jM1BTS0R5Q0w4S3FUYWFzdk9McldILVJ6RWs0VHdEZlBLMXhwc2w?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-24T10:00:58Z",
+      "topic": "外汇市场",
+      "pairs": [
+        "USD/JPY"
+      ],
       "verification": "aggregated_unverified",
       "time_basis": "aggregator_listing",
       "analysis_mode": "rule_index",
@@ -2389,12 +2433,12 @@
     {
       "name": "Google新闻·中文外汇聚合",
       "ok": true,
-      "count": 45,
-      "latest_item_published_at": "2026-12-26T19:00:00Z",
+      "count": 47,
+      "latest_item_published_at": "2026-12-26T20:10:00Z",
       "error": null
     }
   ],
-  "latest_article_published_at": "2026-12-26T19:00:00Z",
+  "latest_article_published_at": "2026-12-26T20:10:00Z",
   "new_article_count": 3,
   "analysis_mode": "rule_index",
   "window_hours": 168,
