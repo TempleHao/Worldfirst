@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T08:54:31.709204Z",
-  "attempted_at": "2026-12-26T08:54:31.709204Z",
+  "updated_at": "2026-12-26T13:01:09.755245Z",
+  "attempted_at": "2026-12-26T13:01:09.755245Z",
   "articles": [
     {
       "id": "c21ae2fc1b5a639d",
@@ -2306,20 +2306,6 @@
       "time_basis": "aggregator_listing",
       "analysis_mode": "rule_index",
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "e401cd2b09282468",
-      "title": "美元指數升穿106 加息預期升溫 - metrohk.com.hk",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNMDNCdGFYR2ZyaElMdWc5R0ZLNHhTaGJPdUc5UVR2MW1RTUZqR1VnNHhrYjgzYzg1R3VPUXM4Z0lTQkNTemhqcXZLblNSOFVWcFBYbmx1bXFQdVoyR1V6aVBPUmFQNXdfaHdrTndCVDNCOWUyaGM1LUNkOVpPeFJTVVZva1FVZTcyZzVXVlhVYWkxTVo3cjFwUzdOVm92UkdLOEhSeDR1NUV5aU4wLW9lbDRpVk1Ma2NlOHA5dkt2eWtFRnU2ekcyTm41cktISWpQM2ZPTXRwdjhEU01FTVRDN180SVo5WWNndktoZzhhcEkzaDA?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-19T11:12:15Z",
-      "topic": "货币政策",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
     }
   ],
   "sources": [
@@ -2374,14 +2360,14 @@
     },
     {
       "name": "Google新闻·中文外汇聚合",
-      "ok": true,
-      "count": 51,
-      "latest_item_published_at": "2026-12-26T03:24:47Z",
-      "error": null
+      "ok": false,
+      "count": 0,
+      "latest_item_published_at": null,
+      "error": "HTTPError"
     }
   ],
   "latest_article_published_at": "2026-12-26T07:33:52Z",
-  "new_article_count": 3,
+  "new_article_count": 0,
   "analysis_mode": "rule_index",
   "window_hours": 168,
   "ai_brief": null,
