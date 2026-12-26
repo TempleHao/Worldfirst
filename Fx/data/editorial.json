@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T21:26:57.675Z",
+  "updated_at": "2026-12-26T09:26:03Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -1344,6 +1344,15 @@
       "watch": "关注数字资产法审议、外汇交易法修订文本、适用币种及机构资格。2027年下半年是媒体报道的修法目标，不是生效日期；反洗钱细则及医疗支付安排尚未核对监管原文。",
       "status": "primary_checked",
       "evidence": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156794974&pWise=main&pWiseMain=L3"
+    },
+    "c21ae2fc1b5a639d": {
+      "title_zh": "花旗展望2027年美元兑日元：关注美日政策转向与套息交易",
+      "dek": "12月26日英为财情报道，花旗预计美元兑日元可能先维持强势，随后随美联储政策转向而回落；这是机构情景预测。",
+      "insight": "【O/P2】媒体转述花旗研究观点，假设美联储先加息后降息、日本央行继续正常化，并关注日元套息交易平仓。【I】若美日利差收窄且借入日元配置海外资产的交易减少，日元可能获得支持；若美国通胀持续偏高或日本央行放缓加息，传导可能逆转。",
+      "business": "以美元核算、向日本供应商支付日元的企业，若USD/JPY下降，同额日元采购所需美元增加；收取日元的出口商则可能受益。年度预算可分别测算上半年和下半年到期的净敞口，并区分远期报价中的利差成本与即期汇率风险。",
+      "watch": "关注美国通胀及美联储政策转向、日本央行加息节奏、日元融资头寸与股市风险偏好。股市上涨可能延续日元融资需求。未取得花旗研究原件，转载不构成独立验证，不将预测目标当作现价或确定结果。",
+      "status": "secondary_checked",
+      "evidence": "https://uk.investing.com/news/forex-news/citis-2027-usdjpy-forecast-key-rate-drivers-and-currency-targets-5052249"
     }
   }
 }
