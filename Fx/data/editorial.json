@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T09:26:03Z",
+  "updated_at": "2026-12-27T08:24:16.000Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -1353,6 +1353,14 @@
       "watch": "关注美国通胀及美联储政策转向、日本央行加息节奏、日元融资头寸与股市风险偏好。股市上涨可能延续日元融资需求。未取得花旗研究原件，转载不构成独立验证，不将预测目标当作现价或确定结果。",
       "status": "secondary_checked",
       "evidence": "https://uk.investing.com/news/forex-news/citis-2027-usdjpy-forecast-key-rate-drivers-and-currency-targets-5052249"
+    },
+    "7d9d6b563a934d0f": {
+      "dek": "加拿大10月实际GDP环比增长0.2%，但零售和批发活动收缩；11月初估转为下降。",
+      "insight": "【F/P1】加拿大统计局12月23日公布经季调的行业实际GDP：10月商品生产增长1.2%，服务业下降0.2%，零售下降1.3%；11月初估下降0.1%。【I】油砂及炼厂复产推动10月增长，未必代表需求全面改善。若内需持续疲弱，可能限制加拿大央行收紧政策的空间；能源出口改善则可能抵消加元压力。媒体全文未能访问，未核实其盘中汇率与归因。",
+      "business": "面向加拿大的服饰、汽车配件等卖家，可分别评估当地销量、加元回款折算和美元采购成本；若客户以加元收入支付美元发票，本币走弱还可能增加客户付款压力。",
+      "watch": "2027年1月29日公布11月正式行业GDP。统计局提示此次初估可能较通常有更大修订；若批零行业回升或能源产出持续改善，增长疲弱判断需调整。",
+      "status": "primary_checked",
+      "evidence": "https://www150.statcan.gc.ca/n1/daily-quotidien/261223/dq261223a-eng.htm"
     }
   }
 }
