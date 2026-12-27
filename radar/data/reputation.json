@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "model_version": "reputation-v1.1",
-  "generated_at": "2026-12-26T21:48:42.575504+00:00",
+  "generated_at": "2026-12-27T05:43:52.551869+00:00",
   "scope": "九家跨境支付公司，收录新闻和有限公开社交线索；不是平台全量覆盖",
   "limitations": [
     "当前仅分析标题和摘要，缺少正文、评论、浏览量和真实互动数据",
@@ -12,14 +12,14 @@
     "没有历史完整覆盖基线，不计算可信的同比/暴增百分比"
   ],
   "overview": {
-    "articles": 147,
-    "events": 98,
+    "articles": 148,
+    "events": 99,
     "sentiment": {
-      "中性": 146,
+      "中性": 147,
       "负面": 1
     },
     "crisis": {
-      "一般": 97,
+      "一般": 98,
       "待核验": 1
     },
     "needs_review": 1,
@@ -1056,6 +1056,35 @@
       "items": [
         "search-c251b7cfa32b1b5a67",
         "search-a8e820538fb09eac5c"
+      ]
+    },
+    {
+      "id": "event-487c1255617d",
+      "company": "lianlian",
+      "headline": "连连数字：12月14日斥资101.96万港元回购46.6万股 - 东方财富",
+      "date": "2026-12-14",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-1a1318c0981177342f"
       ]
     },
     {
