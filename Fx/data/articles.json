@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T09:16:24.650747Z",
-  "attempted_at": "2026-12-27T09:16:24.650747Z",
+  "updated_at": "2026-12-27T13:15:28.392591Z",
+  "attempted_at": "2026-12-27T13:15:28.392591Z",
   "articles": [
     {
       "id": "f0a1f20ce3adfefe",
@@ -314,9 +314,9 @@
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     },
     {
-      "id": "32ab9522cff1a6b1",
+      "id": "961acd6527214e02",
       "title": "美元指數偏軟 債息大致持平 - 香港電台新聞網",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XdUp6Wm9UaHV5ajJiZlZLa1VsdW1ZYjN6YjRWSEg1YlBxbGpyX29sRTY2MGp0RG5peXpVb3drMmkydUFzX3dEa2F1VTNBMFBqNUowYlpzV3FadGJQY2ZIQmFQTV81S3BvTHdXQkNKZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWjZqQ3dqSzhmSDJtMnVUZXZQOG1OYjc1OFE3VUMzNVpPZnpVWkR1SVVzejFFQTBSVFd3RWVIcDJPd2ZnX29SZnB1MmNfWmlmWnowRERLbk9IUDVIelMtLWp3ZzBhSXFCTmYycG9mZ2xzelV3XzRhWUplWWQzYnU0aGFtZTg3U2c?oc=5",
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
       "published_at": "2026-12-24T22:30:00Z",
@@ -2447,7 +2447,7 @@
     {
       "name": "Google新闻·中文外汇聚合",
       "ok": true,
-      "count": 29,
+      "count": 26,
       "latest_item_published_at": "2026-12-26T20:10:00Z",
       "error": null
     }
