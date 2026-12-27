@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T16:28:20.874320Z",
-  "attempted_at": "2026-12-27T16:28:20.874320Z",
+  "updated_at": "2026-12-27T20:52:43.768799Z",
+  "attempted_at": "2026-12-27T20:52:43.768799Z",
   "articles": [
     {
       "id": "f0a1f20ce3adfefe",
@@ -230,20 +230,6 @@
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     },
     {
-      "id": "96e31d88bcf5b3ef",
-      "title": "SGX美元/離岸人民幣跨期2703/2806 (UC2703-UC2806) 期貨 - Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBhZW1hV1B5S0NZMjlTd1RhUXh0U2JmQm45MXZWWWtGYkJKTTc4WUxHZWhoRVNOU0F2QmJOT3UyVnk3VVU0Y1ZtR0N0VjRERzQ3UzRkd1pMZ1RGUmxLc3ZsWS1vZXAwUk1kUDBoRkNqTnp4RmEwbmJF?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-25T07:17:01Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
       "id": "d6566959b7d6e23a",
       "title": "Liquidity Indicators in the JGB Markets (November)",
       "url": "http://www.boj.or.jp/en/paym/bond/ryudo.pdf",
@@ -292,6 +278,20 @@
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
       "published_at": "2026-12-25T01:01:03Z",
+      "topic": "外汇市场",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
+    {
+      "id": "803e5c0321e5bf25",
+      "title": "SGX美元/離岸人民幣跨期2703/2806 (UC2703-UC2806) 期貨 - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2ODZneWtMZXNrTTNMUXlua0tBYVBhRnp3cTJWdERfckFtWWJWcDMyOFJnOEhad1VwM2g0T0ozdW9EZG56cTBtV3ROaUxxdlBjclNpLWhPc3dFODlkNFJ6WmN2MEtKalNrdU5HV1UtWFJkTFUxVmc?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-24T23:45:49Z",
       "topic": "外汇市场",
       "pairs": [],
       "verification": "aggregated_unverified",
@@ -2461,13 +2461,13 @@
     {
       "name": "Google新闻·中文外汇聚合",
       "ok": true,
-      "count": 24,
+      "count": 20,
       "latest_item_published_at": "2026-12-26T20:10:00Z",
       "error": null
     }
   ],
   "latest_article_published_at": "2026-12-27T02:14:00Z",
-  "new_article_count": 4,
+  "new_article_count": 1,
   "analysis_mode": "rule_index",
   "window_hours": 168,
   "ai_brief": null,
