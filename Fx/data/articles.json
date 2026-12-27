@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T02:29:59.963969Z",
-  "attempted_at": "2026-12-27T02:29:59.963969Z",
+  "updated_at": "2026-12-27T05:44:24.680979Z",
+  "attempted_at": "2026-12-27T05:44:24.680979Z",
   "articles": [
     {
       "id": "f0a1f20ce3adfefe",
@@ -66,20 +66,6 @@
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
       "published_at": "2026-12-26T11:41:56Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "f3adecfea0590324",
-      "title": "美元指數(USDindex)匯率, 走勢圖, 即時行情 - Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2ZW1nZWtwLXBpenN2YTAyeXdvcWV5OVVTX1A1LWMtWXhLX1JNcVIxUW5HMWxPdFBfbW5OZGRKc2xXN3Mxd1FYM3FsajRaQkk2NmJOMmUweXBvVlk2?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-26T10:45:12Z",
       "topic": "外汇市场",
       "pairs": [],
       "verification": "aggregated_unverified",
@@ -348,6 +334,20 @@
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
       "published_at": "2026-12-24T21:04:23Z",
+      "topic": "外汇市场",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
+    {
+      "id": "a046055daf8d207e",
+      "title": "美元指數(USDindex)匯率, 走勢圖, 即時行情 - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOZGgzR1BkNXVENEhhSDZrVGJCOE9DRldtamtxQnNDQ0lDV19yU2tDYlRNdEtkYi1rc2thWjU0WDVXeF9ZZGZwR1dHUE01cW5sTjd6elB6MUxQdW9LQmNGS1ludjhVWDRlTElqaDhZdG52dFJPTlcxZDhfOU9uX0ZDOWIxYklBZ0JQTHM1ZEdySlZLalNRWTh6M0U1TnFIbDFaUFd4M0NRQjZKc1NtX1p1ZlFTQzgtaWlCTzNmWlRBSGY0aTVkbXZia012T2dzVXR0NGlCaUFKZEtBRmJqbHh6azVKT29aYy1FM2Q0UmpBLVdGUjkwY2hIT2ZQeC13WHpodE1lQWFGSy1mSEZQcWw5UVNtT1B6bk1pbjF5WllvQXdyOTFFYTRXS3QxcDVGcjNob3hmeGdB?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-24T19:29:51Z",
       "topic": "外汇市场",
       "pairs": [],
       "verification": "aggregated_unverified",
@@ -2461,13 +2461,13 @@
     {
       "name": "Google新闻·中文外汇聚合",
       "ok": true,
-      "count": 41,
+      "count": 35,
       "latest_item_published_at": "2026-12-27T02:14:00Z",
       "error": null
     }
   ],
   "latest_article_published_at": "2026-12-27T02:14:00Z",
-  "new_article_count": 2,
+  "new_article_count": 1,
   "analysis_mode": "rule_index",
   "window_hours": 168,
   "ai_brief": null,
