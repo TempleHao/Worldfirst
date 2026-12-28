@@ -1,8 +1,50 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T17:45:44.517216Z",
-  "attempted_at": "2026-12-28T17:45:44.517216Z",
+  "updated_at": "2026-12-28T22:27:43.634813Z",
+  "attempted_at": "2026-12-28T22:27:43.634813Z",
   "articles": [
+    {
+      "id": "6a6daf08af600508",
+      "title": "《貴金屬》美元指數上漲 COMEX黃金下跌1.2% - MoneyDJ理財網",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTXFmSFJtVm5EendyVVZwRTBUajhwYXhHNXZtVUctQ204MUlWTUVsYVFOenNCcjRNTEV6aGlBSUJLa0haanhsWlBDQ2czYmdjLXlZYXZabE1sc2VvZUlUTHdCWHZqNjJaRlNuUThYdFRZRUpITklZRUFENERBVkVUS0xrcC0tMDBVeW50cFp1T2o?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-28T22:15:00Z",
+      "topic": "外汇市场",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
+    {
+      "id": "1c54b6e9619ed710",
+      "title": "今日外匯：美國消費者信心數據公布前，美元延續上揚 - FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZzMtRDFZU1RlUWNBYVN5c3B1YVFJRTJqcXhXOFY3M0VENXRVWWxocjVxZUJBRXVmUVQ1MllTdzVFTDdESVB6MUl2Rk5DQzc5aFVzVXpkZFFhSl90Zmp0Q1RtTllxeVNnUmlRekkxal9vX3kxczJkaE52NVZCSkVFWTlHcnZ1VzNHa1BsYWwwXzh0RUZ0aGpxMzc2ZHV6V0hhbndGX2Q3T2NVVThkcHZHb1kwT0NIbzhTWW9WMUJIVDVJdzNaTEpuVmxMTmxfdw?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-28T20:13:51Z",
+      "topic": "外汇市场",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
+    {
+      "id": "9c7387c017b26846",
+      "title": "隨著美聯儲加息押注指向更多次加息，金價跌破3,600美元彩平台‑‑ - FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSjBKdlVMTDVGNUdSQXpxRU40WUJxaTFMN2l4V2pUN0hPN2liaWFHZUNIT0wtandyWVNJLTBtNTloSUE3TGk0b3lvNllRYXlvRGt4MnNaSkxFTjAxZHZsMlNtdWFFbmNCWnlpRzhDOGNUN0paSjJqaXNCUVpjX1Q4VU95eGRDU0NCOTIxa0pNdzlBX0pmVWpHZnFlejAzNzJ1ZVFIZndxUmM1MjFxZnlfLXk4aXRnd045Mzg1bXRFMjRCUUhXS0FQUlBXX0R2ZVptOHc?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-28T18:32:32Z",
+      "topic": "货币政策",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
+    },
     {
       "id": "29378fd296c0af66",
       "title": "英鎊下跌，因美國襲擊古巴提振美元需求。 - FXStreet",
@@ -221,7 +263,7 @@
     },
     {
       "id": "b399f0843c5d1f9c",
-      "title": "美元因芯片出口限制及美军打击古巴而走强，风险偏好承压",
+      "title": "芯片出口限制与美军打击古巴削弱风险偏好，美元走强",
       "url": "https://cn.investing.com/news/forex-news/article-3728998",
       "source": "英为财情·外汇新闻",
       "source_url": "https://cn.investing.com/rss/news_1.rss",
@@ -370,9 +412,9 @@
       "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
     },
     {
-      "id": "fe8e4656c0f418d1",
+      "id": "a8f9cde5374da7dc",
       "title": "Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026",
-      "url": "http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
       "source": "日本央行·官方发布",
       "source_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
       "published_at": "2026-12-27T23:50:00Z",
@@ -680,9 +722,9 @@
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     },
     {
-      "id": "d6566959b7d6e23a",
+      "id": "35a68b14d052bf36",
       "title": "Liquidity Indicators in the JGB Markets (November)",
-      "url": "http://www.boj.or.jp/en/paym/bond/ryudo.pdf",
+      "url": "https://www.boj.or.jp/en/paym/bond/ryudo.pdf",
       "source": "日本央行·官方发布",
       "source_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
       "published_at": "2026-12-25T07:00:00Z",
@@ -1036,9 +1078,9 @@
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     },
     {
-      "id": "1f164455500f7137",
+      "id": "75869c30c0657a50",
       "title": "Minutes of the Twenty-fifth Round of the \"Bond Market Group\" Meetings (December 7-8, 2026)",
-      "url": "http://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
+      "url": "https://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
       "source": "日本央行·官方发布",
       "source_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
       "published_at": "2026-12-24T07:00:00Z",
@@ -1722,9 +1764,9 @@
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     },
     {
-      "id": "1583c50add8d5c14",
+      "id": "5b2873b285c59adc",
       "title": "Minutes of the Monetary Policy Meeting on October 29 and 30, 2026",
-      "url": "http://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
+      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
       "source": "日本央行·官方发布",
       "source_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
       "published_at": "2026-12-22T23:50:00Z",
@@ -1940,9 +1982,9 @@
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     },
     {
-      "id": "7a261c710d8be6fb",
+      "id": "de75f7dc279048ff",
       "title": "Indicators for Core CPI",
-      "url": "http://www.boj.or.jp/en/research/research_data/cpi/index.htm",
+      "url": "https://www.boj.or.jp/en/research/research_data/cpi/index.htm",
       "source": "日本央行·官方发布",
       "source_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
       "published_at": "2026-12-22T05:00:00Z",
@@ -2182,92 +2224,6 @@
       "time_basis": "aggregator_listing",
       "analysis_mode": "rule_index",
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "6e7447c374f7e9b5",
-      "title": "隔夜美股 | 三大指數上漲 Anthropic(ANT.US)跌4.24% 美元指數微跌 - AAstocks",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSXFkVU5NaVE0MGlRT2pkRDRtdnNPNXdSRm1aWEFwejFXX1pVWkxQM0k2WnlNdm5GMDd6V2Qxd0RKTmRZZUdqWTU4LTh1YW1ZM3REcGRfbnBaZV8tVzZfem1aaDcwZWIyOEI1dlpvc1VsYXJ5dGdPOUp4Smg4TWhWaTZIVlJ6eGlPbFhZeg?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-21T22:00:00Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "3b333e8ee2b49352",
-      "title": "隔夜美股 | 三大指數上漲 Anthropic(ANT.US)跌4.24% 美元指數微跌 - AASTOCKS.com",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUWJkY3pCNEpZQklMdzUtZFdfZVEwU3ZmZ2xaYmZQSl80T3VnVjUyNUJ3dmRCdkpkNEtNSzNUdDRRWlgwNllERktNSXo1S2xQcFU5NmphM0psV28yeXMzYTJOU25xUDZBck9QRThpcnA1YXBwZUxjaVQ2anhVWEhVOWY3RndRY3NyTG80Sg?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-21T22:00:00Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "a84211b875e7e745",
-      "title": "市場風險偏好回溫美股走揚 美元指數微幅回檔非美貨幣反彈 - 四季線上4gTV",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE90MHZlTWR0ZzdNVVFJOEhjcDlUMVlyTUVRYTBKY2drSUV2WDRrS1B6SkJUdldScjJwQlUyUklEdEJiNUhsbkJxajZKdzFHUTdidWQxdnJCMA?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-21T20:57:47Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "dc4586dc749b5ff7",
-      "title": "股市走揚提振市場風險偏好 美元指數小跌、歐元反彈 - 民視新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rd2EzcEl2SEtvRE5CQ3JUbld5dGs1OEVKdjFwdzZDMDAwSEtGZHdvX2RuNEoyWm5XQzZKeGFabl9iZlJMRGpfUTNiZGY4R2ZyTkptYkNWNlhWSnRBRy16eg?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-21T20:02:13Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "1ec57dbf9d4439db",
-      "title": "股市走揚提振市場風險偏好 美元指數小跌、歐元反彈 - 民視財經網",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvcVZsTHBEQTNhYlhoYUN0ZVJRcFZYRWJTaVRxUDFhSG1sdnpIQVFWdUd5ZmlNalJTZEROLUpLQmk0TC1UajdtMDMtcVBUT2Ytd013b05LWlJfUEtNcnZQdlZ2NWx6QQ?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-21T20:02:13Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "19a166aee736e730",
-      "title": "加元周一走强，美元小幅回落",
-      "url": "https://cn.investing.com/news/forex-news/article-3723527",
-      "source": "英为财情·外汇新闻",
-      "source_url": "https://cn.investing.com/rss/news_1.rss",
-      "published_at": "2026-12-21T19:45:47Z",
-      "topic": "外汇市场",
-      "pairs": [
-        "USD/CAD"
-      ],
-      "verification": "single_source",
-      "time_basis": "publisher_rss",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     }
   ],
   "sources": [
@@ -2323,13 +2279,13 @@
     {
       "name": "Google新闻·中文外汇聚合",
       "ok": true,
-      "count": 30,
-      "latest_item_published_at": "2026-12-28T16:11:50Z",
+      "count": 31,
+      "latest_item_published_at": "2026-12-28T22:15:00Z",
       "error": null
     }
   ],
-  "latest_article_published_at": "2026-12-28T16:11:50Z",
-  "new_article_count": 11,
+  "latest_article_published_at": "2026-12-28T22:15:00Z",
+  "new_article_count": 8,
   "analysis_mode": "rule_index",
   "window_hours": 168,
   "ai_brief": null,
