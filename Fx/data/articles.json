@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T06:30:29.441163Z",
-  "attempted_at": "2026-12-28T06:30:29.441163Z",
+  "updated_at": "2026-12-28T07:12:08.808832Z",
+  "attempted_at": "2026-12-28T07:12:08.808832Z",
   "articles": [
     {
       "id": "e873b05705b199ca",
@@ -2424,20 +2424,6 @@
       "time_basis": "aggregator_listing",
       "analysis_mode": "rule_index",
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "ab4a6c7ea2528ca5",
-      "title": "美元指數亞盤小幅走弱，市場靜待 PCE 通脹 - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbkpuOFJ4Y3pxWkxyREFYLS13YTdfZGhFVl9fWEJtT0UweDlYTzA5dUwxaTVNeTVjckxreWVKbzBBcjI1M1pCTFd6anY2VDlUQ2xoNlBKcHBzWElNWU5yOUFzWTFqc2ZPQzh4ZENiWG53aFZuYmZXbVlZbW1mejBhSFZqcEVLRTc4RG1yNDlld3phTDZrSkttSVRDSUxrTnNpcklTZGVyclU?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-21T06:46:56Z",
-      "topic": "通胀与就业",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及经济指标；需先核对统计口径、实际值、预期值及前值。"
     }
   ],
   "sources": [
@@ -2492,14 +2478,14 @@
     },
     {
       "name": "Google新闻·中文外汇聚合",
-      "ok": true,
-      "count": 25,
-      "latest_item_published_at": "2026-12-28T06:26:25Z",
-      "error": null
+      "ok": false,
+      "count": 0,
+      "latest_item_published_at": null,
+      "error": "HTTPError"
     }
   ],
   "latest_article_published_at": "2026-12-28T06:26:25Z",
-  "new_article_count": 14,
+  "new_article_count": 0,
   "analysis_mode": "rule_index",
   "window_hours": 168,
   "ai_brief": null,
