@@ -2,6 +2,9 @@
 
 搜索线索未经人工核验。此数据不等于全网舆情覆盖。
 
+- **2026-12-28｜连连国际** 连连数字(02598)12月28日斥资约26.61万港元回… [原文](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tbE5JUG9QeTB0Nkl1MW92dUNXeFpDZkhQMnpURWN3NEJCd3F1MzlnZVBrQ1kwN093cGh6WEtuLWZaYjlNckxiRzlUR29fOFpWWXR6czhUa2pwMUs3eEtuUg?oc=5)（unverified）
+- **2026-12-28｜连连国际** 连连数字(02598)12月28日斥资约26.61万港元回… [原文](https://news.google.com/rss/articles/CBMicEFVX3lxTE8yVzFUZkxtRnJIUkhaVEFFd2tMU2RuYXYxbUMtcmhPYVVIMWota0pnVkZxNmFRUG9wOFdkSFRDdXlkLWZ6b0lXUGdFT3lfQl9RbnZubjU5NGU3cUowa3lNWVZrTjFnRzEyRW15SHRfa2c?oc=5)（unverified）
+- **2026-12-28｜连连国际** 连连数字(02598.HK)12月28日耗资26.61万港… [原文](https://news.google.com/rss/articles/CBMia0FVX3lxTE5wbVZ2dmFfczBfWDExdzBZR2NYSVhHcEVPZzZtTWQwSFIyNFZXT1NTeldfTjVCLUszYWVxR2VOY0ZocHMwZzdNWHR6SGRWdFJMUjZ1dFp3RDdyd2g1T0JkemtRSERWcU5iWGhv?oc=5)（unverified）
 - **2026-12-25｜空中云汇** @空中云汇出海观创作的原声 - 抖音 [原文](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5kc3JvOGxPQ2hULXd5WU5ZNWJSR2ZzdnZXYVp1WTBfb2lIWVJPYlVBWTc3WG1XT2daV0dJT2RoM0VteFM3amhTbDI2NkJJeHh4a2ZxT0JmVXlNSlk1eGQ4LU5B?oc=5)（unverified）
 - **2026-12-24｜连连国际** 连连数字(02598)12月24日斥资约77.1万港元回购… [原文](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5emUxaVl6RmI4WFRaYXR6MG9heEhvZmFxYVNHRVE1anc0cWVHOW45YnVseVF5eGJseXYzM1hvNFhrcldTcFRrUnVZcHVJSVFsV1FKUEttNDM0QkVWb1U0Q2ZSdng?oc=5)（unverified）
 - **2026-12-24｜连连国际** 连连数字(02598.HK)12月24日耗资77.10万港… [原文](https://news.google.com/rss/articles/CBMiakFVX3lxTE44ZHF5Wkk3WlhkOGlSVjd4WlZaV3B6RFNiLW1lbWE2NEZRTEZmc3MtSndwa0o4cHc1TU1UWXRKLTdTSjBKS0NFQ3ZFWXBiWHlsTFQzb01QQlBkU3BzYnAzMFRuQ2h6dWozWWc?oc=5)（unverified）
@@ -119,6 +122,3 @@
 - **2026-11-30｜连连国际** 连连数字(02598)11月30日斥资15.27万港元回购… [原文](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWbmV3emJ0UTZncHFRWjlwSGdaWXlRZ0lJcFBFY0J6R3pyLXVJTDZzbHhDRGRqaGprc29zWFdRYVliWDdpZ1FQZWNmaldmeDFvMF9ZXzlhZU56VTUzZEE?oc=5)（unverified）
 - **2026-11-30｜连连国际** 连连数字(02598)11月30日斥资15.27万港元回购… [原文](https://news.google.com/rss/articles/CBMiTEFVX3lxTE8yQTJEU2tyNERCUnEwQW9uV2szSUFmOTlCMlVWLXlrRGdVMWZxVzEyZ2UyN2JnQjhZTVkzanlIb0NwaGIzdHFIYjFTcWs?oc=5)（unverified）
 - **2026-11-30｜连连国际** 连连数字LianLian XWorker荣获新快报“年度最… [原文](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1oYU9peXhPN0tuVW0xMmJQeFBRSl8zX0o4SWRsSGloSTk3TEZNMUU3eWVxTDFkUnB6czFHbUdOOE1xS0o5dHNUNDdvSVl5SkdESW5Z?oc=5)（unverified）
-- **2026-11-30｜连连国际** 连连数字LianLian XWorker荣获新快报“年度最… [原文](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwMENTZ2UzS1A5d2RiQzdEejJvV1VITkwyVS1Da1B3TE1tbHl4M1FwMGdQZi15UHBjXzkxUjdMOTFfckZueFdIX3RFeGlTbkhyTlhRMjdJcEVIRDNicEI2endVWFp0SFk?oc=5)（unverified）
-- **2026-11-28｜连连国际** 连连数字(02598)股票股价_股价行情_讨论_资讯_财报… [原文](https://news.google.com/rss/articles/CBMiP0FVX3lxTE5xRGFJZUU3TVFHRklpdGRjRC04dm9iRzNVMWxqQTdJSS1FSUoyVHNTaUhreEFCNTY2MVBiNjBlTQ?oc=5)（unverified）
-- **2026-11-27｜空中云汇** Airwallex空中云汇启动AI Revenue Lab… [原文](https://news.google.com/rss/articles/CBMiY0FVX3lxTE50VmlmMmpRV3NXblN1M0JmRVRILUtXZWxXelZwN0RqR3FaR3prM1NRLW5uRUM5YVlDNV9GeF9LQWstZzNZd3ZCRzBIY2c4b1JKdmg4TUx6YlMzWldNNmFGWE9wVQ?oc=5)（unverified）

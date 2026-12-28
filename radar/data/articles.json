@@ -19,6 +19,99 @@
   },
   "items": [
     {
+      "id": "search-0ec8fa103fea2bd930",
+      "company": "lianlian",
+      "date": "2026-12-28",
+      "title": "连连数字(02598)12月28日斥资约26.61万港元回购12.7万股_经济时评_财经 - 证券之星",
+      "summary": "连连数字(02598)12月28日斥资约26.61万港元回…",
+      "category": "市场动态",
+      "priority": "normal",
+      "source": "证券之星",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tbE5JUG9QeTB0Nkl1MW92dUNXeFpDZkhQMnpURWN3NEJCd3F1MzlnZVBrQ1kwN093cGh6WEtuLWZaYjlNckxiRzlUR29fOFpWWXR6czhUa2pwMUs3eEtuUg?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-9528e69b119c",
+        "distinct_publishers": 3,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
+      "id": "search-cdbfb9a21504c845d5",
+      "company": "lianlian",
+      "date": "2026-12-28",
+      "title": "连连数字(02598)12月28日斥资约26.61万港元回购12.7万股 提供者 智通财经 - 英为财情 Investing.com",
+      "summary": "连连数字(02598)12月28日斥资约26.61万港元回…",
+      "category": "市场动态",
+      "priority": "normal",
+      "source": "英为财情 Investing.com",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yVzFUZkxtRnJIUkhaVEFFd2tMU2RuYXYxbUMtcmhPYVVIMWota0pnVkZxNmFRUG9wOFdkSFRDdXlkLWZ6b0lXUGdFT3lfQl9RbnZubjU5NGU3cUowa3lNWVZrTjFnRzEyRW15SHRfa2c?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-9528e69b119c",
+        "distinct_publishers": 3,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
+      "id": "search-404694296e924d9c37",
+      "company": "lianlian",
+      "date": "2026-12-28",
+      "title": "连连数字(02598.HK)12月28日耗资26.61万港元回购12.7万股 - TradingView",
+      "summary": "连连数字(02598.HK)12月28日耗资26.61万港…",
+      "category": "市场动态",
+      "priority": "normal",
+      "source": "TradingView",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wbVZ2dmFfczBfWDExdzBZR2NYSVhHcEVPZzZtTWQwSFIyNFZXT1NTeldfTjVCLUszYWVxR2VOY0ZocHMwZzdNWHR6SGRWdFJMUjZ1dFp3RDdyd2g1T0JkemtRSERWcU5iWGhv?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-9528e69b119c",
+        "distinct_publishers": 3,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
       "id": "social-index-785515acd7cd5f1b0c42",
       "company": "airwallex",
       "date": "2026-12-25",
@@ -4693,6 +4786,6 @@
       }
     }
   ],
-  "updated_at": "2026-12-28T06:29:56.731824+00:00",
+  "updated_at": "2026-12-28T22:27:10.068661+00:00",
   "coverage_notice": "已核实的历史样本与实验性公开搜索RSS线索；不包含全量社媒数据"
 }
