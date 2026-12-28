@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T22:16:08.741114Z",
-  "attempted_at": "2026-12-27T22:16:08.741114Z",
+  "updated_at": "2026-12-28T00:20:35.574198Z",
+  "attempted_at": "2026-12-28T00:20:35.574198Z",
   "articles": [
+    {
+      "id": "fe8e4656c0f418d1",
+      "title": "Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026",
+      "url": "http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+      "source": "日本央行·官方发布",
+      "source_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+      "published_at": "2026-12-27T23:50:00Z",
+      "topic": "货币政策",
+      "pairs": [],
+      "verification": "official",
+      "time_basis": "publisher_rss",
+      "analysis_mode": "rule_index",
+      "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
+    },
     {
       "id": "f0a1f20ce3adfefe",
       "title": "《國際金融》美元指數年漲近8％ 表現強悍 - 富聯網",
@@ -10,6 +24,34 @@
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
       "published_at": "2026-12-27T02:14:00Z",
+      "topic": "外汇市场",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
+    {
+      "id": "f9915defcc275270",
+      "title": "黃金、比特幣光環褪色？央行揭美元重返強勢3大關鍵 | 太報 - LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE11enNGRVM2OTdCUjUwM1N1SUM4NHVnU1pRTU84MmM5NkVTX0Rsdm01VnpNOWNjblpPbTdBbUlneEpTck5nam9RSjdGVmc1R0ozRFM2Y1JB?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-26T23:57:17Z",
+      "topic": "货币政策",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
+    },
+    {
+      "id": "2e3d97cc7da9cf4d",
+      "title": "聯儲強化「鷹派」立場 美元今年累升近8% - 香港文匯報",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1lVGtMdER6RTA0SXY2eDhrazE4RnZNMEF6dTB1R1NoYktJMEZNVk9qaVdOeGY3cWEzb3hiX25qYVk0eElKNk5vY2dCWDE4UXdrcUQ1dmlaUEFFaXlTTVVJWUF1MlRTelRJa3p6bDJKaHhuSUROUlFj?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-26T20:27:57Z",
       "topic": "外汇市场",
       "pairs": [],
       "verification": "aggregated_unverified",
@@ -214,6 +256,20 @@
       "time_basis": "aggregator_listing",
       "analysis_mode": "rule_index",
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
+    {
+      "id": "7d67217c59f1fffb",
+      "title": "年終盤點之匯市：降息預期大反轉！美元強勢逆襲，“美國例外論” 捲土重來？｜長橋證券 - Longbridge",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KVUtfbXBzbUNkY1FyckhtZUE1bGhRWjZ6LXh6UU9BU0haN2hIUzBSeVRpNXk0TjREc3R0TERfaG9XbEcxZmJ4V0FyMi1LeGlmNkxseVZn?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-25T15:27:03Z",
+      "topic": "货币政策",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
     },
     {
       "id": "e150aa3bde73c08e",
@@ -2350,62 +2406,6 @@
       "time_basis": "aggregator_listing",
       "analysis_mode": "rule_index",
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "8c35ab384cf793a4",
-      "title": "Philip R. Lane: The December 2026 monetary policy decision",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
-      "source": "欧洲央行·官方发布",
-      "source_url": "https://www.ecb.europa.eu/rss/press.html",
-      "published_at": "2026-12-21T00:00:00Z",
-      "topic": "货币政策",
-      "pairs": [],
-      "verification": "official",
-      "time_basis": "publisher_rss",
-      "analysis_mode": "rule_index",
-      "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
-    },
-    {
-      "id": "64107edf57e89876",
-      "title": "美元指數連6週走強，韓元兌美元匯率測試1,350韓元阻力線 - BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1NdGowd2VmOHFDWU9IdWFQQTBBNWFKNVE4WXhZRGlmQXRSQmg4TkRwLXZRRm92ZHRDc1ZUZGdaaE5SYjFZTG5jNXdTNFc3ZDRLUkhpVjNYVm1zZmhzOGg3WTdNeS1VT2s1R3ptYmV5Z1ZLSFo3UEdtd0VB?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-20T23:55:00Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "d12bd364a562828f",
-      "title": "《金屬》美元指數上漲 LME基本金屬多數下跌 - MoneyDJ",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZUtNREx5MThpWUl6eG9FdUVGS3lwMmFYTlBNTHE4dkRWejViSldUQmNDU1FKZHZ2T2RIeXhqTkdFeGRaQS1LcUtRS2N5TlZGMl9QbjllUWVHbWRfbGxyTjZBbG16c2JnMUVjU2xQdEtTZXY3Z2NXRVZnWl9RajNEek5LZ0NmOHdrS003OFozck80ZTQ?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-20T23:28:00Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "16c97e84cefd39e4",
-      "title": "《金屬》美元指數上漲 LME基本金屬多數下跌 - 頭條新聞 - 新聞 - MoneyDJ理財網",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbm9pS1dNaHRVTHFrcWRMQlNoUk9oOTNJTnZaSkJ5SzVSbmNXVlJLZkhJRTJpS3dkbVB3dFNyUFV4amRwb0dmTGxHQXFyZlJpNDEzejVfT09Za3VVMm50R2pYN2kzeU1zaFlDSWdkSFJNYlBibmtmYmRSWXlGX0hnaS1WWldocERjZmhOUjU1S0FqQQ?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-20T22:33:00Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     }
   ],
   "sources": [
@@ -2447,8 +2447,8 @@
     {
       "name": "日本央行·官方发布",
       "ok": true,
-      "count": 15,
-      "latest_item_published_at": "2026-12-25T07:00:00Z",
+      "count": 16,
+      "latest_item_published_at": "2026-12-27T23:50:00Z",
       "error": null
     },
     {
@@ -2461,13 +2461,13 @@
     {
       "name": "Google新闻·中文外汇聚合",
       "ok": true,
-      "count": 21,
-      "latest_item_published_at": "2026-12-26T20:10:00Z",
+      "count": 19,
+      "latest_item_published_at": "2026-12-26T23:57:17Z",
       "error": null
     }
   ],
-  "latest_article_published_at": "2026-12-27T02:14:00Z",
-  "new_article_count": 2,
+  "latest_article_published_at": "2026-12-27T23:50:00Z",
+  "new_article_count": 4,
   "analysis_mode": "rule_index",
   "window_hours": 168,
   "ai_brief": null,
