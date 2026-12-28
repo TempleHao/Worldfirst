@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T08:24:16.000Z",
+  "updated_at": "2026-12-28T11:21:36.555Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -1370,6 +1370,13 @@
       "watch": "关注日本工资、进口价格传导及1月22日政策会议；若基础通胀减弱或美国利率继续上升，日元未必因日本加息而走强。意见摘要不是新的利率决议，也不代表每位委员一致同意。未核验发布后的市场价格。",
       "status": "primary_checked",
       "evidence": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf#page=3"
+    },
+    "c6a0a0ee2f804c87": {
+      "dek": "12月28日路透聚合标题及格隆汇、金十转述均指向离岸人民币一周拆息上行；当日官方定盘尚未取得。",
+      "insight": "【F/P1】财资市场公会历史表截至12月24日，显示一周拆息较23日上升而隔夜下降。【U】28日具体定盘及半年高点尚未独立核实；媒体可能共享数据源。【I】一周资金跨越元旦，期限溢价可能反映跨年头寸需求；不能据此判断人民币即期方向。",
+      "business": "香港人民币付款业务可按实际跨年占款天数核算垫资成本，区分银行授信重定价与客户换汇点差；若资金在假期前已到账，新增融资需求可能较小。",
+      "watch": "比较元旦后首几个公布日的一周与隔夜定盘，若一周溢价回落则支持季节性解释。官方历史表：https://benchmark.tma.org.hk/benchmark/history/cnh-hk-interbank-offered-rate ；媒体对照：https://www.gelonghui.com/live/2831211 。未确认28日具体数值。",
+      "status": "headline_context"
     }
   }
 }
