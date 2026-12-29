@@ -1,8 +1,36 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T16:48:32.479106Z",
-  "attempted_at": "2026-12-29T16:48:32.479106Z",
+  "updated_at": "2026-12-29T19:57:45.468725Z",
+  "attempted_at": "2026-12-29T19:57:45.468725Z",
   "articles": [
+    {
+      "id": "7722b6fe3cbaedd4",
+      "title": "美元對歐元創22個月新高 美元指數今年漲幅上看8.6% - 優分析 UAnalyze",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKZThUOVhpWVMzR04wWWZYZUhWU0l1U1g1Z1daVzVtRjhMVUFQWGlMdVhQM1BxVzJxNTFNT25OVVlFMzlMUzZnS0NZVGk2b2c4OG1lSS13?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-29T19:33:00Z",
+      "topic": "外汇市场",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
+    {
+      "id": "dcf412b193dd7b5e",
+      "title": "美元指數創近兩年新高 2027年15個高CP值旅遊國出爐 - 民生電子報",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1kLTNhSUkyNmJCY2NuVXpRaEIzQzVhczZ1NFB5bjVjT0w2Rnhxc010X3Z6ZzVfdXVtWnBBRHdQTWVDRkNj?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-29T18:56:01Z",
+      "topic": "外汇市场",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
     {
       "id": "b67c4f50b1bc7f7e",
       "title": "美元指數創近兩年新高 2027年15個高CP值旅遊國出爐 - 商傳媒 - SUN MEDIA",
@@ -61,7 +89,7 @@
     },
     {
       "id": "5df44c96b6a77179",
-      "title": "美元指數價格預測：在更大範圍上升趨勢依然完好之際鞏固近期漲幅 - FXStreet",
+      "title": "美元指數價格預測：鞏固近期漲幅，整體上升趨勢依然完好 - FXStreet",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNkpLcHhxRTlFRGJoYUN3amFGd3hocy1BQlRIZFlKRDlQNHQ4bnZoaDJxbVJMUUhadklPX2VGQlUtZjltUm5NVkRLRGxKVllsSUhpNTk3OG1CVXRLOVRKN1hIVHh2QnMwWlBnVG9RNldNOTNoUE85ZzhRM2dkaE1qQU5qRVZYcl83amNWYWI4SVhuY3F3VFAyRlBCTi1nZ1lXZm9pQVhXUTBzei0zYWhTMGhoS1dFMk5hUmphV2RlZi1aVVZNb1FTbmFPWkZEWGRfdE5QVQ?oc=5",
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
@@ -218,6 +246,22 @@
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     },
     {
+      "id": "ec3a4dc65d0816bd",
+      "title": "離岸人民幣：CNH同業拆息利率全線上行，隔夜拆息創逾六個月新高 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1UbFk2Ylk1RG1MdE1YYWZfSWdkWUVMUG1yNUU3SF90QTJRN3BZb0Fzdl9LdjNkRDdBaElDMEtxb3Zfa1ZJUGN3eDI5bTh6VkNaZW1Iclh3QVptXzl4aDg2elQ0VFFrbTNFdU5fTlJkOHdTNzJWTHR3?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-29T03:24:52Z",
+      "topic": "货币政策",
+      "pairs": [
+        "USD/CNH"
+      ],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
+    },
+    {
       "id": "bae82db74c14bb2c",
       "title": "討論牆 | 《貴金屬》美元指數上漲 COMEX黃金下跌1.2% - LINE TODAY",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5T2NDT3hEQ09VWjgxUTlXYV8xd01hWVJndGJUa3pRR2tWZGFKdks0RnNCN1R4VzNuYjFBN0VaWXBVYmdPTkllZW1DSlJTLWFkVEZPbGdhY0x4UFZwSmZXN093dHg?oc=5",
@@ -332,9 +376,9 @@
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     },
     {
-      "id": "002066d2e85b94b0",
+      "id": "b2c6b4f6d4100ab8",
       "title": "Average Contract Interest Rates on Loans and Discounts (Nov.)",
-      "url": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
+      "url": "https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
       "source": "日本央行·官方发布",
       "source_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
       "published_at": "2026-12-28T23:50:00Z",
@@ -344,6 +388,20 @@
       "time_basis": "publisher_rss",
       "analysis_mode": "rule_index",
       "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
+    },
+    {
+      "id": "944d481610526e47",
+      "title": "古巴戰爭，會造成美元指數上漲 而美元指數上漲， 就會造成其他... - 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92QUc2d2pxVldva0dIeU5QNmw3TklIdkFKUjI0MzhqZHBaa3NVcUlvQUdRYXd3Vjk3cTl4VC1Ld18wdlpRemI4cjdMSUNMQnlKVFZyUjZOWlc?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-28T23:38:48Z",
+      "topic": "外汇市场",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     },
     {
       "id": "53787f1461be48a7",
@@ -748,12 +806,12 @@
       "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
     },
     {
-      "id": "3aa117017c77e683",
+      "id": "c6a0a0ee2f804c87",
       "title": "離岸人民幣：CNH同業拆息利率多數上行，一周期拆息創近半年新高 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1BOWZsTVBfN0t1YXRVb2V2LVpvWXhvb2NmSEdWS3kxY3Iza1cwcnZBRzJ5S1N3SlJZWWxvR2pWZ2Fib3l6eWZQeVRfb3k4VHBTbm9sODhwWlF0amM5RHZpLUNnS0FHLS1KSWE2aDZYY3VIWXdrS3dF?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YMUx6ckpEbUNLM2xOUUpONHM4SnZNUmNBZE5fak5DeVF1QTdNVmdsd1RCaTlGdHhJQk1OLWhGbVZ2ZjV5OWVqZzNOSTZKb0VteHJ0ZUVzTTBkUUdfYVViRm9hY2ZEaS1rYWZPSklzaDJ2RklNQjlBSw?oc=5",
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-28T03:22:08Z",
+      "published_at": "2026-12-28T03:22:00Z",
       "topic": "货币政策",
       "pairs": [
         "USD/CNH"
@@ -914,9 +972,9 @@
       "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
     },
     {
-      "id": "fe8e4656c0f418d1",
+      "id": "a8f9cde5374da7dc",
       "title": "Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026",
-      "url": "http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
       "source": "日本央行·官方发布",
       "source_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
       "published_at": "2026-12-27T23:50:00Z",
@@ -962,6 +1020,20 @@
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
       "published_at": "2026-12-27T02:14:00Z",
+      "topic": "外汇市场",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
+    {
+      "id": "a897179c97fd8539",
+      "title": "美元指數年漲近8％ 表現強悍 - 台灣房屋",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBOTkpSTTFrZ2RaV0dhNzZ2RnBTSnZraWFiU0kxSi1na1BYU0tNNk1LRHhjNzl4SzBXcEpwMTQwSGV3MEc3aFFlcV9mb2V3bTRxUjBCWXJXZWkweHhVam5nUW45ZFI?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-27T02:13:47Z",
       "topic": "外汇市场",
       "pairs": [],
       "verification": "aggregated_unverified",
@@ -1266,9 +1338,9 @@
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     },
     {
-      "id": "d6566959b7d6e23a",
+      "id": "35a68b14d052bf36",
       "title": "Liquidity Indicators in the JGB Markets (November)",
-      "url": "http://www.boj.or.jp/en/paym/bond/ryudo.pdf",
+      "url": "https://www.boj.or.jp/en/paym/bond/ryudo.pdf",
       "source": "日本央行·官方发布",
       "source_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
       "published_at": "2026-12-25T07:00:00Z",
@@ -1622,9 +1694,9 @@
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     },
     {
-      "id": "1f164455500f7137",
+      "id": "75869c30c0657a50",
       "title": "Minutes of the Twenty-fifth Round of the \"Bond Market Group\" Meetings (December 7-8, 2026)",
-      "url": "http://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
+      "url": "https://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
       "source": "日本央行·官方发布",
       "source_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
       "published_at": "2026-12-24T07:00:00Z",
@@ -2308,9 +2380,9 @@
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     },
     {
-      "id": "1583c50add8d5c14",
+      "id": "5b2873b285c59adc",
       "title": "Minutes of the Monetary Policy Meeting on October 29 and 30, 2026",
-      "url": "http://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
+      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
       "source": "日本央行·官方发布",
       "source_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
       "published_at": "2026-12-22T23:50:00Z",
@@ -2362,34 +2434,6 @@
       "time_basis": "aggregator_listing",
       "analysis_mode": "rule_index",
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "cdd79abcc3639a87",
-      "title": "交易員靜待美國 PCE 通膨數據，美元指數持平震盪 - www.tmgm.com",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONm9kWVlrWTlWZU03cmt6RUtaNXhyLWlpY2x3TXc1alp5V2dBSjlPRktNWkk4RWxBczd4eldMZmZKZ0NUTlJlNENMX2RtcWNDeEhMc1NDOXFaXzBoTzVkNTQwZkNFbUVFQWhJeXJ6RmY1cFU1bFhFeXhJZnEyYUkzYTRscVBBSUtDS2VLUDJfOGJmYzJBQ1V5TUY3VlRYWTNJaWlFUTZXWG1CUnhYZG1nMjJnSXVIck5vdWowb3ZjalN5Z1BaT2hmYVp4aTJ3UU1TTkR6Y1d4MjFMSzhQWVE?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-22T18:07:33Z",
-      "topic": "通胀与就业",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及经济指标；需先核对统计口径、实际值、预期值及前值。"
-    },
-    {
-      "id": "62f0a3738fde88fa",
-      "title": "美國美元指數橫盤整理，交易員等待美國 PCE 通脹數據。 - FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaGpaVGJuSnQyMDk0UV9SRUdpYjEzMlFaMXNJMzB4R3kwMVU5dnlqdFo3d2tHdUR5bTlRM2x4b2tJUTltLXFqX2plTW5iTjMwVFc4NWRza29uRHM2ZXZYNlRQb2xRM3BFRkJRUFhhel9SMDZZU0p6U1k3OGtpOWlsSGVaNExUOHdfNVJGVzZEZW4tX0hYRjAwVEE3akhqQ3A5OEN2dkFTSkt4TnFIY0I5TzhhT3hUeThUOWpYWmFvVFZNc2xtVWloSDdGc3JnT1hCc1E?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-22T18:02:08Z",
-      "topic": "通胀与就业",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及经济指标；需先核对统计口径、实际值、预期值及前值。"
     }
   ],
   "sources": [
@@ -2445,13 +2489,13 @@
     {
       "name": "Google新闻·中文外汇聚合",
       "ok": true,
-      "count": 40,
-      "latest_item_published_at": "2026-12-29T16:24:38Z",
+      "count": 41,
+      "latest_item_published_at": "2026-12-29T19:33:00Z",
       "error": null
     }
   ],
-  "latest_article_published_at": "2026-12-29T16:24:38Z",
-  "new_article_count": 10,
+  "latest_article_published_at": "2026-12-29T19:33:00Z",
+  "new_article_count": 11,
   "analysis_mode": "rule_index",
   "window_hours": 168,
   "ai_brief": null,
