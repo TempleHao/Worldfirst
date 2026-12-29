@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T19:57:45.468725Z",
-  "attempted_at": "2026-12-29T19:57:45.468725Z",
+  "updated_at": "2026-12-29T22:27:39.570168Z",
+  "attempted_at": "2026-12-29T22:27:39.570168Z",
   "articles": [
+    {
+      "id": "7f05381c1a323c53",
+      "title": "美元指數29日上漲 - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQc3J4blVGRW9KT2JiYzNlU1RuN2RUWWs3MFZlTFU5N01kd0pPRnoyOF83SEdfVVFWTDdZZ0F3WVdzTXBjdlZZeDBUZ2k1ZlR1MjJ5UkhvLUVRZTlHTmVPVlpkazd5TnVmQlRtc2c2Y24yQ004V1cxQmRCdTcwV3pscTI2R2RVU0U?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-29T20:21:45Z",
+      "topic": "外汇市场",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
     {
       "id": "7722b6fe3cbaedd4",
       "title": "美元對歐元創22個月新高 美元指數今年漲幅上看8.6% - 優分析 UAnalyze",
@@ -376,9 +390,9 @@
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     },
     {
-      "id": "b2c6b4f6d4100ab8",
+      "id": "002066d2e85b94b0",
       "title": "Average Contract Interest Rates on Loans and Discounts (Nov.)",
-      "url": "https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
+      "url": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
       "source": "日本央行·官方发布",
       "source_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
       "published_at": "2026-12-28T23:50:00Z",
@@ -972,9 +986,9 @@
       "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
     },
     {
-      "id": "a8f9cde5374da7dc",
+      "id": "fe8e4656c0f418d1",
       "title": "Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026",
-      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+      "url": "http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
       "source": "日本央行·官方发布",
       "source_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
       "published_at": "2026-12-27T23:50:00Z",
@@ -1338,9 +1352,9 @@
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     },
     {
-      "id": "35a68b14d052bf36",
+      "id": "d6566959b7d6e23a",
       "title": "Liquidity Indicators in the JGB Markets (November)",
-      "url": "https://www.boj.or.jp/en/paym/bond/ryudo.pdf",
+      "url": "http://www.boj.or.jp/en/paym/bond/ryudo.pdf",
       "source": "日本央行·官方发布",
       "source_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
       "published_at": "2026-12-25T07:00:00Z",
@@ -1694,9 +1708,9 @@
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     },
     {
-      "id": "75869c30c0657a50",
+      "id": "1f164455500f7137",
       "title": "Minutes of the Twenty-fifth Round of the \"Bond Market Group\" Meetings (December 7-8, 2026)",
-      "url": "https://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
+      "url": "http://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
       "source": "日本央行·官方发布",
       "source_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
       "published_at": "2026-12-24T07:00:00Z",
@@ -2380,9 +2394,9 @@
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     },
     {
-      "id": "5b2873b285c59adc",
+      "id": "1583c50add8d5c14",
       "title": "Minutes of the Monetary Policy Meeting on October 29 and 30, 2026",
-      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
+      "url": "http://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
       "source": "日本央行·官方发布",
       "source_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
       "published_at": "2026-12-22T23:50:00Z",
@@ -2489,13 +2503,13 @@
     {
       "name": "Google新闻·中文外汇聚合",
       "ok": true,
-      "count": 41,
-      "latest_item_published_at": "2026-12-29T19:33:00Z",
+      "count": 38,
+      "latest_item_published_at": "2026-12-29T20:21:45Z",
       "error": null
     }
   ],
-  "latest_article_published_at": "2026-12-29T19:33:00Z",
-  "new_article_count": 11,
+  "latest_article_published_at": "2026-12-29T20:21:45Z",
+  "new_article_count": 6,
   "analysis_mode": "rule_index",
   "window_hours": 168,
   "ai_brief": null,
