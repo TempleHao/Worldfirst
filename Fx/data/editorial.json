@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T11:21:36.555Z",
+  "updated_at": "2026-12-29T13:29:08Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -1386,6 +1386,14 @@
       "watch": "关注12月及次年1月同口径存量、新增贷款统计，以及企业合同实际重定价条款。若银行竞争压低新增贷款利差，政策收紧对实际借款成本的传导可能减弱。官方PDF直接打开失败，目前仅核对搜索索引中的官方表格，尚无独立当期统计复核。",
       "status": "secondary_checked",
       "evidence": "https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf#page=2"
+    },
+    "441347542b344a2c": {
+      "dek": "12月29日FXStreet报道市场等待美联储会议纪要；官方日程确认12月30日美东下午2时（北京时间31日凌晨3时）发布。",
+      "insight": "【F/P1】美联储官方日程确认此次纪要对应12月8日至9日会议，并非新的利率决议。【O/P2】媒体认为进一步收紧预期及避险需求支持美元，尚未独立核验盘中指数或期货定价。【I】若纪要揭示的政策分歧超出市场预期，短期美元利率预期可能重新定价；年末流动性偏低也可能放大波动。",
+      "business": "跨年美元付款企业可将银行付款截止时间、实际起息日和报价有效期分开核对；若美元浮息贷款在新年重定价，利息预算与外币应付款折算风险应分别测算。",
+      "watch": "关注纪要中委员对通胀持续性及进一步收紧条件的分歧。若相关预期已充分计价，美元未必继续走强。原报道索引确认发布时间为12月29日08:02 UTC，全文打开失败；独立媒体对照：https://www.wsj.com/finance/currencies/asian-currencies-consolidate-as-traders-assess-u-s-strike-on-cuba-0079af17 。官方证据仅核验日程，不核验行情。",
+      "status": "secondary_checked",
+      "evidence": "https://www.federalreserve.gov/newsevents/2026-December.htm"
     }
   }
 }
