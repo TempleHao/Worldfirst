@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "model_version": "reputation-v1.1",
-  "generated_at": "2026-12-28T22:27:14.330340+00:00",
+  "generated_at": "2026-12-29T07:04:59.859949+00:00",
   "scope": "九家跨境支付公司，收录新闻和有限公开社交线索；不是平台全量覆盖",
   "limitations": [
     "当前仅分析标题和摘要，缺少正文、评论、浏览量和真实互动数据",
@@ -12,14 +12,14 @@
     "没有历史完整覆盖基线，不计算可信的同比/暴增百分比"
   ],
   "overview": {
-    "articles": 151,
-    "events": 100,
+    "articles": 145,
+    "events": 97,
     "sentiment": {
-      "中性": 150,
+      "中性": 144,
       "负面": 1
     },
     "crisis": {
-      "一般": 99,
+      "一般": 96,
       "待核验": 1
     },
     "needs_review": 1,
@@ -53,6 +53,35 @@
       ],
       "items": [
         "search-81cc7695d948f6bf4c"
+      ]
+    },
+    {
+      "id": "event-d63194d52c6c",
+      "company": "lianlian",
+      "headline": "和AI一起工作｜连连数字推动AI Native战略融入组织管理 - www.icloudnews.net",
+      "date": "2026-12-29",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-dd9bf2792ac2006fed"
       ]
     },
     {
@@ -2636,7 +2665,7 @@
       "independent_publishers": 1,
       "publisher_count": 1,
       "official_sources": 0,
-      "mention_count": 2,
+      "mention_count": 1,
       "source_platforms_observed": [
         "zhihu"
       ],
@@ -2651,8 +2680,7 @@
         "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
       ],
       "items": [
-        "social-index-07ae6c448a69c21aea11",
-        "social-index-3176555d541c8a4df37b"
+        "social-index-07ae6c448a69c21aea11"
       ]
     },
     {
@@ -2828,124 +2856,6 @@
       ],
       "items": [
         "search-867675706a5ad6d502"
-      ]
-    },
-    {
-      "id": "event-79503b6befa6",
-      "company": "lianlian",
-      "headline": "连连数字(02598)11月23日耗资约80.33万港元回购31.7万股 提供者 智通财经 - 英为财情 Investing.com",
-      "date": "2026-11-23",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 3,
-      "publisher_count": 3,
-      "official_sources": 0,
-      "mention_count": 3,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-9cbad639c4e0552886",
-        "search-59dccc702d1276c08b",
-        "search-99425ba72d5f6f906d"
-      ]
-    },
-    {
-      "id": "event-7c0c0f25bf24",
-      "company": "lianlian",
-      "headline": "连连数字：11月23日斥资80.33万港元回购31.7万股 - 东方财富网",
-      "date": "2026-11-23",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-493a0c1e83113fd669"
-      ]
-    },
-    {
-      "id": "event-750284cf3ea2",
-      "company": "lianlian",
-      "headline": "连连数字回购31.7万股H股 耗资约80.33万港元 - www.caiwennews.com",
-      "date": "2026-11-23",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-ad168d83cd64743fc6"
-      ]
-    },
-    {
-      "id": "event-7dbb2e9ff542",
-      "company": "airwallex",
-      "headline": "Airwallex 空中云汇入选2026福布斯中国全球化物流行业30&30评选 - 泰山财经",
-      "date": "2026-11-23",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-89ed06b2b50178b22f"
       ]
     },
     {

@@ -2,6 +2,7 @@
 
 搜索线索未经人工核验。此数据不等于全网舆情覆盖。
 
+- **2026-12-29｜连连国际** 和AI一起工作｜连连数字推动AI Native战略融入组织… [原文](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRTW5jckNJZWg4VkRRNndiRnZCdjBFUklwb3Vfb0dSa0M1WnZUYzNhMU5VcjdFMmlOX25FZlI1TGZyVW91STItUm80UE9BbUNoM1E?oc=5)（unverified）
 - **2026-12-28｜连连国际** 连连数字(02598)12月28日斥资约26.61万港元回… [原文](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tbE5JUG9QeTB0Nkl1MW92dUNXeFpDZkhQMnpURWN3NEJCd3F1MzlnZVBrQ1kwN093cGh6WEtuLWZaYjlNckxiRzlUR29fOFpWWXR6czhUa2pwMUs3eEtuUg?oc=5)（unverified）
 - **2026-12-28｜连连国际** 连连数字(02598)12月28日斥资约26.61万港元回… [原文](https://news.google.com/rss/articles/CBMicEFVX3lxTE8yVzFUZkxtRnJIUkhaVEFFd2tMU2RuYXYxbUMtcmhPYVVIMWota0pnVkZxNmFRUG9wOFdkSFRDdXlkLWZ6b0lXUGdFT3lfQl9RbnZubjU5NGU3cUowa3lNWVZrTjFnRzEyRW15SHRfa2c?oc=5)（unverified）
 - **2026-12-28｜连连国际** 连连数字(02598.HK)12月28日耗资26.61万港… [原文](https://news.google.com/rss/articles/CBMia0FVX3lxTE5wbVZ2dmFfczBfWDExdzBZR2NYSVhHcEVPZzZtTWQwSFIyNFZXT1NTeldfTjVCLUszYWVxR2VOY0ZocHMwZzdNWHR6SGRWdFJMUjZ1dFp3RDdyd2g1T0JkemtRSERWcU5iWGhv?oc=5)（unverified）
@@ -121,4 +122,3 @@
 - **2026-11-30｜连连国际** 连连数字(02598.HK)11月30日耗资15.27万港… [原文](https://news.google.com/rss/articles/CBMiXkFVX3lxTFAyaU5YNlplUXZ0dTlkYUJfUU43QUZjbWk2azFmWW1Nemh1SkhfV3gzWVVNWHhaQWJCMTZpUEg4cTRSdWNsdjNQMkZjc04zV2w0WkFvcllRR1A4aVRrR2c?oc=5)（unverified）
 - **2026-11-30｜连连国际** 连连数字(02598)11月30日斥资15.27万港元回购… [原文](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWbmV3emJ0UTZncHFRWjlwSGdaWXlRZ0lJcFBFY0J6R3pyLXVJTDZzbHhDRGRqaGprc29zWFdRYVliWDdpZ1FQZWNmaldmeDFvMF9ZXzlhZU56VTUzZEE?oc=5)（unverified）
 - **2026-11-30｜连连国际** 连连数字(02598)11月30日斥资15.27万港元回购… [原文](https://news.google.com/rss/articles/CBMiTEFVX3lxTE8yQTJEU2tyNERCUnEwQW9uV2szSUFmOTlCMlVWLXlrRGdVMWZxVzEyZ2UyN2JnQjhZTVkzanlIb0NwaGIzdHFIYjFTcWs?oc=5)（unverified）
-- **2026-11-30｜连连国际** 连连数字LianLian XWorker荣获新快报“年度最… [原文](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1oYU9peXhPN0tuVW0xMmJQeFBRSl8zX0o4SWRsSGloSTk3TEZNMUU3eWVxTDFkUnB6czFHbUdOOE1xS0o5dHNUNDdvSVl5SkdESW5Z?oc=5)（unverified）
