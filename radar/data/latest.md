@@ -2,8 +2,12 @@
 
 搜索线索未经人工核验。此数据不等于全网舆情覆盖。
 
+- **2026-12-30｜派安盈** 派安盈支付许可范围怎么查：Payoneer收款合同主体与广… [原文](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9aV1RwQ0JSM09KSDFlNk1Jb0xLcjlBdW1jV1M3UEFSRFd5eFBhS1NOZkRhcWNjRUpyYVJ6dXJSTzAxNWQyVDZzRGF6dGIwdw?oc=5)（unverified）
 - **2026-12-29｜连连国际** 和AI一起工作｜连连数字推动AI Native战略融入组织… [原文](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRTW5jckNJZWg4VkRRNndiRnZCdjBFUklwb3Vfb0dSa0M1WnZUYzNhMU5VcjdFMmlOX25FZlI1TGZyVW91STItUm80UE9BbUNoM1E?oc=5)（unverified）
 - **2026-12-29｜连连国际** 连连数字(02598)12月29日斥资30.4万港元回购1… [原文](https://news.google.com/rss/articles/CBMiXkFVX3lxTE56N1BPYUlBcDBnZUtnVFhaUk1GM1cxaW5IOFJuc3JLNUJwdWF4bWxvaHZYNlVJRURIazdDZlQ4YTQ2TG42RnllOTd2Tm0xS1VSMWZ4ZFVjTFltYUpGemc?oc=5)（unverified）
+- **2026-12-29｜连连国际** 连连数字斥资30.38万港元回购14.20万股 - 搜狐网 [原文](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRmJaVXNFSnlRQXctTWpmNEoyNkdrS3VsQlAzdUZzbVNlOXJmdGlTMXRZUHAxMHU3dzFjWHQ3akNQVUxhMjVPNE84QlR5U2lZNGZsc1V5aVRLZnBzbGZYclY3aUpxRDktN2J2TjlCc0x6WHEydDZuOHB2cGFjdlA3SjVOaTQ0WEh0?oc=5)（unverified）
+- **2026-12-29｜连连国际** 连连数字(02598)12月29日斥资30.4万港元回购1… [原文](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9YOEpSS0o3YzJNLUtzTnhpRElWbmZSaUQ2djZfM21IeGlfUzVuQTBmZWlmTjB2OTd1Nkg5Z3NXYjE0WGoycThzU2lEcGI?oc=5)（unverified）
+- **2026-12-29｜连连国际** 连连数字（02598.HK）回购14.2万股持作库存股份-… [原文](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lcEN2VnhHZ0dNSS0tUlo4NDctalBka0UwYzZZUDM1US1CWWF1T1Vtc1NydHd4LWtObFlTcDY4QnV2S3lwYzJsVm5TcVhmbHpPamlzcEZ0ZTZJR0JsZ3c?oc=5)（unverified）
 - **2026-12-28｜连连国际** 连连数字(02598)12月28日斥资约26.61万港元回… [原文](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tbE5JUG9QeTB0Nkl1MW92dUNXeFpDZkhQMnpURWN3NEJCd3F1MzlnZVBrQ1kwN093cGh6WEtuLWZaYjlNckxiRzlUR29fOFpWWXR6czhUa2pwMUs3eEtuUg?oc=5)（unverified）
 - **2026-12-28｜连连国际** 连连数字(02598)12月28日斥资约26.61万港元回… [原文](https://news.google.com/rss/articles/CBMicEFVX3lxTE8yVzFUZkxtRnJIUkhaVEFFd2tMU2RuYXYxbUMtcmhPYVVIMWota0pnVkZxNmFRUG9wOFdkSFRDdXlkLWZ6b0lXUGdFT3lfQl9RbnZubjU5NGU3cUowa3lNWVZrTjFnRzEyRW15SHRfa2c?oc=5)（unverified）
 - **2026-12-28｜连连国际** 连连数字(02598.HK)12月28日耗资26.61万港… [原文](https://news.google.com/rss/articles/CBMia0FVX3lxTE5wbVZ2dmFfczBfWDExdzBZR2NYSVhHcEVPZzZtTWQwSFIyNFZXT1NTeldfTjVCLUszYWVxR2VOY0ZocHMwZzdNWHR6SGRWdFJMUjZ1dFp3RDdyd2g1T0JkemtRSERWcU5iWGhv?oc=5)（unverified）
@@ -118,7 +122,3 @@
 - **2026-12-02｜连连国际** 连连数字与智单轻创达成生态合作，共建AI+跨境贸易创业服务… [原文](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5iNlljWmNhdzBYbEdPd3c3N3pGa2FOMGJnTUR1TWpPNUFGbWZjVEFjM016WDlKdWdKQXV5RmZjUlhQNldCNldYZGZETVV4X2hyblE?oc=5)（unverified）
 - **2026-12-01｜空中云汇** Airwallex空中云汇启动AI Revenue Lab… [原文](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CTlNWcWg2TzFqNG1MalNmVDZaVXA3UDFHTGpsUlFEZENUbzU2dzFzZ3dvVGYwSGhvZzBJeUMzVE02b1F5VTlMeGdURG9fTEhFQ19pcjJR?oc=5)（unverified）
 - **2026-12-01｜派安盈** Impactus律师事务所，“对于进入美国市场而言，企业结… [原文](https://news.google.com/rss/articles/CBMiU0FVX3lxTE44bGJqZzdEYXlKUFRmbktRd0FwTUdqMjZOQXplMWpEVjNzemI3R1VhZDQxX040eGZURDl3V1N2dTNmWVVwVjVZclFmY3F1Q1U3UE1B?oc=5)（unverified）
-- **2026-12-01｜连连国际** 连连数字(02598)12月1日斥资约25.17万港元回购… [原文](https://news.google.com/rss/articles/CBMitAFBVV95cUxNSXdXMDNtZDE1YW5YakRWaGJ2NW1NRVNzR0FGOWZkenJyTmE3N2FSSGRrd19IVG5qUkJtZXR4Wk56WmFFRk5OV3lKdEEzNktZRmxaRXdqOENNUFgwUVJfeFBqVEJUNnJUcnR4UzA2NDViZmdMWlMyRHNPOE9yLUZ5UGcyN1VfeUNBTFFFdFFzTHJJc1RqRWhTSUdYTW1BbHo3NjJ0bV9rampVWXBPSnB3bzE5SF8?oc=5)（unverified）
-- **2026-12-01｜连连国际** 连连数字(02598)12月1日斥资约25.17万港元回购… [原文](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5SMmNlQU9kakNKaTRWeWxvb2VyOHhoU2E5aTVsZmxnZ0tadnpRQ1A4S0FjUUljUmZ0WEF0bmNXMkM3MTVuY1Nrb1lJeUw?oc=5)（unverified）
-- **2026-11-30｜连连国际** 连连数字LianLian XWorker荣获新快报“年度最… [原文](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNalQ1NVBxUXFZQ1FOSjNMQTlVRUlrUXZvRF8wbU9VZWRHSGZaMUVTN2dEOV83cEw2Ykk0d2pkSk9NRzgyR0pvUURjTmhVUkZtYXlGdmhFT1pIbnJxY1o5U05SU1AyUlduQ01pdGJ3SlV0eEZIeTkwUTJMaFhjb09sZDVVdHlHZlFY?oc=5)（unverified）
-- **2026-11-30｜连连国际** 连连数字(02598.HK)11月30日耗资15.27万港… [原文](https://news.google.com/rss/articles/CBMiXkFVX3lxTFAyaU5YNlplUXZ0dTlkYUJfUU43QUZjbWk2azFmWW1Nemh1SkhfV3gzWVVNWHhaQWJCMTZpUEg4cTRSdWNsdjNQMkZjc04zV2w0WkFvcllRR1A4aVRrR2c?oc=5)（unverified）
