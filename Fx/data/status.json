@@ -1,14 +1,14 @@
 {
-  "attempted_at": "2026-12-30T18:07:54.420676Z",
-  "last_successful_at": "2026-12-30T18:07:54.420676Z",
-  "success_count": 8,
+  "attempted_at": "2026-12-30T23:32:02.534742Z",
+  "last_successful_at": "2026-12-30T23:32:02.534742Z",
+  "success_count": 7,
   "total_sources": 8,
   "sources": [
     {
       "name": "美联储·货币政策",
       "ok": true,
       "count": 11,
-      "latest_item_published_at": "2026-12-09T19:00:00Z",
+      "latest_item_published_at": "2026-12-30T19:00:00Z",
       "error": null
     },
     {
@@ -29,7 +29,7 @@
       "name": "英为财情·外汇新闻",
       "ok": true,
       "count": 10,
-      "latest_item_published_at": "2026-12-30T10:32:09Z",
+      "latest_item_published_at": "2026-12-30T21:42:35Z",
       "error": null
     },
     {
@@ -55,13 +55,13 @@
     },
     {
       "name": "Google新闻·中文外汇聚合",
-      "ok": true,
-      "count": 78,
-      "latest_item_published_at": "2026-12-30T17:09:49Z",
-      "error": null
+      "ok": false,
+      "count": 0,
+      "latest_item_published_at": null,
+      "error": "HTTPError"
     }
   ],
-  "article_count": 182,
-  "latest_article_published_at": "2026-12-30T17:09:49Z",
-  "new_article_count": 19
+  "article_count": 180,
+  "latest_article_published_at": "2026-12-30T21:42:35Z",
+  "new_article_count": 2
 }
