@@ -50,6 +50,37 @@
       }
     },
     {
+      "id": "search-a86e874d7eff1b3ba3",
+      "company": "lianlian",
+      "date": "2026-12-30",
+      "title": "连连数字(02598)12月30日斥资9.94万港元回购4.75万股_经济时评 - 证券之星",
+      "summary": "连连数字(02598)12月30日斥资9.94万港元回购4…",
+      "category": "市场动态",
+      "priority": "normal",
+      "source": "证券之星",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XTWh4QUd3eXpqWUlhTWhBOUx3MUtnMnRpNzhCNmRDMVU4NTBNa1NQOXBKb0dFOVhCa1RaNjJBM0VaUlFUUVRhcWtZWkliTkxRdFJ5MkVzVXdWOFQwaXJwYnVZWHg?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-5a4e83b8e095",
+        "distinct_publishers": 1,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
       "id": "search-dd9bf2792ac2006fed",
       "company": "lianlian",
       "date": "2026-12-29",
@@ -205,6 +236,37 @@
       }
     },
     {
+      "id": "search-f40e6961468496eb07",
+      "company": "lianlian",
+      "date": "2026-12-29",
+      "title": "连连数字(02598.HK)12月29日耗资30.38万港元回购14.2万股 - TradingView",
+      "summary": "连连数字(02598.HK)12月29日耗资30.38万港…",
+      "category": "市场动态",
+      "priority": "normal",
+      "source": "TradingView",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZeDZhblhJcVlYa1RDbnZSZUEwZ2J3ZVVBZmQwLTZ6a1NYQXhJOTFFbDc5dV9oWUxMTlFKLXl6Z1VMbGpIck10bzBuNUxlN1h2dElYN0ZGbE9XUHIyak5XM2s2a0RDRmZQS1hR?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-f1c2e8a22352",
+        "distinct_publishers": 1,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
       "id": "search-0ec8fa103fea2bd930",
       "company": "lianlian",
       "date": "2026-12-28",
@@ -231,7 +293,7 @@
         "level": "一般",
         "score": 0,
         "event_id": "event-9528e69b119c",
-        "distinct_publishers": 3,
+        "distinct_publishers": 4,
         "rationale": "未见标题级负面风险线索"
       }
     },
@@ -262,7 +324,7 @@
         "level": "一般",
         "score": 0,
         "event_id": "event-9528e69b119c",
-        "distinct_publishers": 3,
+        "distinct_publishers": 4,
         "rationale": "未见标题级负面风险线索"
       }
     },
@@ -293,7 +355,7 @@
         "level": "一般",
         "score": 0,
         "event_id": "event-9528e69b119c",
-        "distinct_publishers": 3,
+        "distinct_publishers": 4,
         "rationale": "未见标题级负面风险线索"
       }
     },
@@ -324,7 +386,38 @@
         "level": "一般",
         "score": 0,
         "event_id": "event-9528e69b119c",
-        "distinct_publishers": 3,
+        "distinct_publishers": 4,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
+      "id": "search-ba7a4fb75da822c193",
+      "company": "lianlian",
+      "date": "2026-12-28",
+      "title": "连连数字(02598)12月28日斥资约26.61万港元回购12.7万股 - 凤凰网",
+      "summary": "连连数字(02598)12月28日斥资约26.61万港元回…",
+      "category": "市场动态",
+      "priority": "normal",
+      "source": "凤凰网",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9kdG5Va05XQ3luR0JwYXhIWlJfVm43RloweENuUkV5R0szT0lCbFdxX19mMUJiTERLb1dvTW12TWwzLWVWbTc2empQQmQ?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-9528e69b119c",
+        "distinct_publishers": 4,
         "rationale": "未见标题级负面风险线索"
       }
     },
@@ -4559,6 +4652,6 @@
       }
     }
   ],
-  "updated_at": "2026-12-30T06:23:38.208435+00:00",
+  "updated_at": "2026-12-30T19:30:25.429443+00:00",
   "coverage_notice": "已核实的历史样本与实验性公开搜索RSS线索；不包含全量社媒数据"
 }

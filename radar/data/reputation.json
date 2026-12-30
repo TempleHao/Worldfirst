@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "model_version": "reputation-v1.1",
-  "generated_at": "2026-12-30T06:23:41.834643+00:00",
+  "generated_at": "2026-12-30T19:30:29.847366+00:00",
   "scope": "九家跨境支付公司，收录新闻和有限公开社交线索；不是平台全量覆盖",
   "limitations": [
     "当前仅分析标题和摘要，缺少正文、评论、浏览量和真实互动数据",
@@ -12,14 +12,14 @@
     "没有历史完整覆盖基线，不计算可信的同比/暴增百分比"
   ],
   "overview": {
-    "articles": 144,
-    "events": 95,
+    "articles": 147,
+    "events": 97,
     "sentiment": {
-      "中性": 143,
+      "中性": 146,
       "负面": 1
     },
     "crisis": {
-      "一般": 94,
+      "一般": 96,
       "待核验": 1
     },
     "needs_review": 1,
@@ -82,6 +82,35 @@
       ],
       "items": [
         "search-61ebc24a78e6ff25ad"
+      ]
+    },
+    {
+      "id": "event-5a4e83b8e095",
+      "company": "lianlian",
+      "headline": "连连数字(02598)12月30日斥资9.94万港元回购4.75万股_经济时评 - 证券之星",
+      "date": "2026-12-30",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-a86e874d7eff1b3ba3"
       ]
     },
     {
@@ -202,6 +231,35 @@
       ]
     },
     {
+      "id": "event-f1c2e8a22352",
+      "company": "lianlian",
+      "headline": "连连数字(02598.HK)12月29日耗资30.38万港元回购14.2万股 - TradingView",
+      "date": "2026-12-29",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-f40e6961468496eb07"
+      ]
+    },
+    {
       "id": "event-9528e69b119c",
       "company": "lianlian",
       "headline": "连连数字(02598)12月28日斥资约26.61万港元回购12.7万股 提供者 智通财经 - 英为财情 Investing.com",
@@ -209,10 +267,10 @@
       "risk_level": "一般",
       "risk_score": 0,
       "materiality": 0,
-      "independent_publishers": 3,
-      "publisher_count": 3,
+      "independent_publishers": 4,
+      "publisher_count": 4,
       "official_sources": 0,
-      "mention_count": 4,
+      "mention_count": 5,
       "source_platforms_observed": [
         "news_web"
       ],
@@ -230,7 +288,8 @@
         "search-0ec8fa103fea2bd930",
         "search-cdbfb9a21504c845d5",
         "search-404694296e924d9c37",
-        "search-7dab860785327e3741"
+        "search-7dab860785327e3741",
+        "search-ba7a4fb75da822c193"
       ]
     },
     {
