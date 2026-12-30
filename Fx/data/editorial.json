@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T13:29:08Z",
+  "updated_at": "2026-12-30T10:20:44.936Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -1394,6 +1394,14 @@
       "watch": "关注纪要中委员对通胀持续性及进一步收紧条件的分歧。若相关预期已充分计价，美元未必继续走强。原报道索引确认发布时间为12月29日08:02 UTC，全文打开失败；独立媒体对照：https://www.wsj.com/finance/currencies/asian-currencies-consolidate-as-traders-assess-u-s-strike-on-cuba-0079af17 。官方证据仅核验日程，不核验行情。",
       "status": "secondary_checked",
       "evidence": "https://www.federalreserve.gov/newsevents/2026-December.htm"
+    },
+    "9ce673aae77f33e9": {
+      "dek": "12月30日人民币对美元官方中间价较前一交易日走强；路透另报离岸人民币走强，两者属于不同价格口径。",
+      "insight": "【F/P1】国家外汇管理局中间价历史表确认当日美元对应人民币的中间价低于前一交易日。【F/P2】路透同日报道离岸人民币走强；尚未独立复核离岸成交序列。【I】中间价与离岸市场同向并不能证明政策引导造成盘中波动，年末结汇与美元资金需求也可能参与定价。",
+      "business": "境内人民币成本、境外美元回款的企业，可分别记录境内结汇报价和香港账户离岸兑换报价，避免用中间价直接估算实际到账金额。若人民币继续升值，未兑换的美元净应收折算人民币收入可能减少；美元净应付则可能受益。",
+      "watch": "关注跨年后出口结汇需求是否消退，以及同一时点在岸与离岸报价差异。若美元需求恢复或美国利率预期上修，人民币走势可能反转。聚合原文未直接核对，官方证据仅确认中间价方向，不确认离岸盘中幅度。",
+      "status": "primary_checked",
+      "evidence": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?COLLCC=1275801109"
     }
   }
 }
