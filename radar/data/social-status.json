@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T19:30:28.208309+00:00",
+  "generated_at": "2026-12-31T06:19:38.142406+00:00",
   "platforms": {
     "wechat": {
       "index_requests_ok": 9,
@@ -20,17 +20,17 @@
     "douyin": {
       "index_requests_ok": 9,
       "index_requests_failed": 0,
-      "indexed_items": 1,
+      "indexed_items": 0,
       "source_quality": "partial_public_index",
       "total_available_records": 2,
-      "state": "public_index_leads_only"
+      "state": "connected_zero_matching_results"
     },
     "zhihu": {
       "index_requests_ok": 9,
       "index_requests_failed": 0,
       "indexed_items": 1,
       "source_quality": "partial_public_index",
-      "total_available_records": 7,
+      "total_available_records": 5,
       "state": "public_index_leads_only"
     }
   },

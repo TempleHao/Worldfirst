@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "model_version": "reputation-v1.1",
-  "generated_at": "2026-12-30T19:30:29.847366+00:00",
+  "generated_at": "2026-12-31T06:19:39.566143+00:00",
   "scope": "九家跨境支付公司，收录新闻和有限公开社交线索；不是平台全量覆盖",
   "limitations": [
     "当前仅分析标题和摘要，缺少正文、评论、浏览量和真实互动数据",
@@ -12,14 +12,14 @@
     "没有历史完整覆盖基线，不计算可信的同比/暴增百分比"
   ],
   "overview": {
-    "articles": 147,
-    "events": 97,
+    "articles": 142,
+    "events": 91,
     "sentiment": {
-      "中性": 146,
+      "中性": 141,
       "负面": 1
     },
     "crisis": {
-      "一般": 96,
+      "一般": 90,
       "待核验": 1
     },
     "needs_review": 1,
@@ -56,10 +56,10 @@
       ]
     },
     {
-      "id": "event-fb8dd47b8edf",
-      "company": "payoneer",
-      "headline": "派安盈支付许可范围怎么查：Payoneer收款合同主体与广东业务 - 全球定制网",
-      "date": "2026-12-30",
+      "id": "event-0f9059a61a0b",
+      "company": "lianlian",
+      "headline": "连连数字(02598)12月31日斥资约41.42万港元回购19.8万股 提供者 智通财经 - 英为财情 Investing.com",
+      "date": "2026-12-31",
       "risk_level": "一般",
       "risk_score": 0,
       "materiality": 0,
@@ -81,7 +81,7 @@
         "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
       ],
       "items": [
-        "search-61ebc24a78e6ff25ad"
+        "search-f4b612cc6a32318285"
       ]
     },
     {
@@ -111,6 +111,64 @@
       ],
       "items": [
         "search-a86e874d7eff1b3ba3"
+      ]
+    },
+    {
+      "id": "event-d7d965ee71b0",
+      "company": "lianlian",
+      "headline": "连连数字：12月30日斥资9.94万港元回购4.75万股 - 东方财富",
+      "date": "2026-12-30",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-984b5a33aac891bc00"
+      ]
+    },
+    {
+      "id": "event-fb8dd47b8edf",
+      "company": "payoneer",
+      "headline": "派安盈支付许可范围怎么查：Payoneer收款合同主体与广东业务 - 全球定制网",
+      "date": "2026-12-30",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-61ebc24a78e6ff25ad"
       ]
     },
     {
@@ -241,7 +299,7 @@
       "independent_publishers": 1,
       "publisher_count": 1,
       "official_sources": 0,
-      "mention_count": 1,
+      "mention_count": 2,
       "source_platforms_observed": [
         "news_web"
       ],
@@ -256,7 +314,8 @@
         "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
       ],
       "items": [
-        "search-f40e6961468496eb07"
+        "search-f40e6961468496eb07",
+        "search-fae887292f932bdcaf"
       ]
     },
     {
@@ -1002,36 +1061,6 @@
       ]
     },
     {
-      "id": "event-b1d5e9acb232",
-      "company": "payoneer",
-      "headline": "派安盈亮相亚马逊全球开店跨境峰会，以AI赋能金融全栈助力商家售全球“盈”增长 - 移动支付网",
-      "date": "2026-12-16",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 2,
-      "publisher_count": 2,
-      "official_sources": 0,
-      "mention_count": 2,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-64f1a24e15b6cc7f34",
-        "search-76d32768b18fff8055"
-      ]
-    },
-    {
       "id": "event-300909ceba87",
       "company": "lianlian",
       "headline": "从AI经营到智能支付连连数字携LianLian XWorker亮相亚马逊全球开店跨境峰会- 业界 - 亿邦动力",
@@ -1176,6 +1205,36 @@
       "items": [
         "search-f82db85552b95bbe6c",
         "search-85aa6fb221b99e7347"
+      ]
+    },
+    {
+      "id": "event-b1d5e9acb232",
+      "company": "payoneer",
+      "headline": "派安盈亮相亚马逊全球开店跨境峰会，以AI赋能金融全栈助力商家售全球“盈”增长 - 移动支付网",
+      "date": "2026-12-16",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 2,
+      "publisher_count": 2,
+      "official_sources": 0,
+      "mention_count": 2,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-64f1a24e15b6cc7f34",
+        "search-76d32768b18fff8055"
       ]
     },
     {
@@ -1591,35 +1650,6 @@
       ]
     },
     {
-      "id": "event-8c0298de2913",
-      "company": "payoneer",
-      "headline": "根据美国证券交易委员会近日提交的文件，Payoneer全球内部人士出售了价值455,715美元的股票。 - Moomoo",
-      "date": "2026-12-09",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-326be40a945f1502ca"
-      ]
-    },
-    {
       "id": "event-d53fda8ec7fb",
       "company": "lianlian",
       "headline": "连连数字(02598.HK)12月9日耗资30万港元回购12.5万股 - TradingView",
@@ -1647,6 +1677,35 @@
       "items": [
         "search-82a5940c2873f9ac85",
         "search-3299ef73f3a7183b64"
+      ]
+    },
+    {
+      "id": "event-8c0298de2913",
+      "company": "payoneer",
+      "headline": "根据美国证券交易委员会近日提交的文件，Payoneer全球内部人士出售了价值455,715美元的股票。 - Moomoo",
+      "date": "2026-12-09",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-326be40a945f1502ca"
       ]
     },
     {
@@ -2332,35 +2391,6 @@
       ]
     },
     {
-      "id": "event-cc5abf3b49a0",
-      "company": "payoneer",
-      "headline": "Impactus律师事务所，“对于进入美国市场而言，企业结构设计先于公司注册”……与Stripe和Payoneer分享实用策略 - 벤처스퀘어",
-      "date": "2026-12-01",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-20dca4ce5489fb9954"
-      ]
-    },
-    {
       "id": "event-95ed8ae0bf46",
       "company": "lianlian",
       "headline": "连连数字(02598)12月1日斥资约25.17万港元回购9.8万股 - Moomoo",
@@ -2388,6 +2418,35 @@
       "items": [
         "search-371a8d9b60b4eb1aa3",
         "search-e4445448f2dc63c377"
+      ]
+    },
+    {
+      "id": "event-cc5abf3b49a0",
+      "company": "payoneer",
+      "headline": "Impactus律师事务所，“对于进入美国市场而言，企业结构设计先于公司注册”……与Stripe和Payoneer分享实用策略 - 벤처스퀘어",
+      "date": "2026-12-01",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-20dca4ce5489fb9954"
       ]
     },
     {
@@ -2626,238 +2685,6 @@
       ],
       "items": [
         "search-3b5019ef0e7ebd37d6"
-      ]
-    },
-    {
-      "id": "event-9c0dfdd5f697",
-      "company": "lianlian",
-      "headline": "连连数字：11月25日斥资17.93万港元回购7.05万股 - 东方财富网",
-      "date": "2026-11-25",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-a7ebf37a358c2af56c"
-      ]
-    },
-    {
-      "id": "event-3f0323ee9c48",
-      "company": "lianlian",
-      "headline": "连连数字(02598.HK)11月25日耗资17.9万港元回购7.05万股-证券之星 - 证券之星",
-      "date": "2026-11-25",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-914a9c7a58fb1efc04"
-      ]
-    },
-    {
-      "id": "event-26ee542af11b",
-      "company": "lianlian",
-      "headline": "连连数字（02598.HK）回购7.05万股-证券之星 - 证券之星",
-      "date": "2026-11-25",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-06678491db9707e4eb"
-      ]
-    },
-    {
-      "id": "event-367949a985fb",
-      "company": "lianlian",
-      "headline": "跨境支付竞争进入新阶段，连连数字凭什么入选博通咨询报告第一梯队？ - 凤凰网",
-      "date": "2026-11-25",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-bac26803f5560d344b"
-      ]
-    },
-    {
-      "id": "event-dcb0054cb498",
-      "company": "lianlian",
-      "headline": "连连数字推出LianLian XCard，打通AI任务执行到支付的最后一环 - www.icloudnews.net",
-      "date": "2026-11-25",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-c9d224a56b6329ac24"
-      ]
-    },
-    {
-      "id": "event-48f16a8c6459",
-      "company": "lianlian",
-      "headline": "连连数字(02598)11月25日斥资约17.93万港元回购7.05万股 - 凤凰网",
-      "date": "2026-11-25",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-cb3b1765af07c59b56"
-      ]
-    },
-    {
-      "id": "event-7ae6a6506876",
-      "company": "airwallex",
-      "headline": "Airwallex 全新发布了支持一键结账、适配智能体商业的专属电子钱包——Airi，它不只能解决当下的结账摩擦… - 知乎",
-      "date": "2026-11-25",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "zhihu"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "social-index-174f5f04ebbe548fcfd9"
-      ]
-    },
-    {
-      "id": "event-6933c2c39a84",
-      "company": "airwallex",
-      "headline": "Airwallex 播客 | 云汇 FM - 知乎",
-      "date": "2026-11-25",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "zhihu"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "social-index-07ae6c448a69c21aea11"
       ]
     },
     {

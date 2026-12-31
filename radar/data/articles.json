@@ -19,6 +19,37 @@
   },
   "items": [
     {
+      "id": "search-f4b612cc6a32318285",
+      "company": "lianlian",
+      "date": "2026-12-31",
+      "title": "连连数字(02598)12月31日斥资约41.42万港元回购19.8万股 提供者 智通财经 - 英为财情 Investing.com",
+      "summary": "连连数字(02598)12月31日斥资约41.42万港元回…",
+      "category": "市场动态",
+      "priority": "normal",
+      "source": "英为财情 Investing.com",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6Q1ZuWnFOYW1zb29STV9JdWlMS3RoUUZ1U3B4SVZIQXJZYnYyTnN0RjAzUkZRczA3ajNDWDVZbW5LMGMtQ1dwZFVuMjJ2UF9NTzQ1cXhuWkJZa1M5RHdfS0poejlHbkllQWZrQUw1OVA?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-0f9059a61a0b",
+        "distinct_publishers": 1,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
       "id": "search-61ebc24a78e6ff25ad",
       "company": "payoneer",
       "date": "2026-12-30",
@@ -76,6 +107,37 @@
         "level": "一般",
         "score": 0,
         "event_id": "event-5a4e83b8e095",
+        "distinct_publishers": 1,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
+      "id": "search-984b5a33aac891bc00",
+      "company": "lianlian",
+      "date": "2026-12-30",
+      "title": "连连数字：12月30日斥资9.94万港元回购4.75万股 - 东方财富",
+      "summary": "连连数字：12月30日斥资9.94万港元回购4.75万股 …",
+      "category": "市场动态",
+      "priority": "normal",
+      "source": "东方财富",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1udndNdTktVWFBdTNkRzVLQ2ZqX0ZadmJZa09rSi0xV196UU1QRTZXMG1Vb2kwU2liekRCY0hFdktXVC1GcmpKbXBkbWsxSHM0MS1YeWdITXN6ZmljWGk1NQ?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-d7d965ee71b0",
         "distinct_publishers": 1,
         "rationale": "未见标题级负面风险线索"
       }
@@ -246,6 +308,37 @@
       "source": "TradingView",
       "source_type": "search",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZeDZhblhJcVlYa1RDbnZSZUEwZ2J3ZVVBZmQwLTZ6a1NYQXhJOTFFbDc5dV9oWUxMTlFKLXl6Z1VMbGpIck10bzBuNUxlN1h2dElYN0ZGbE9XUHIyak5XM2s2a0RDRmZQS1hR?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-f1c2e8a22352",
+        "distinct_publishers": 1,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
+      "id": "search-fae887292f932bdcaf",
+      "company": "lianlian",
+      "date": "2026-12-29",
+      "title": "连连数字(02598.HK)12月29日耗资30.38万港元回购14.2万股 - TradingView",
+      "summary": "连连数字(02598.HK)12月29日耗资30.38万港…",
+      "category": "市场动态",
+      "priority": "normal",
+      "source": "TradingView",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uWmxIOEZTbU45cktmUzRoRjd2XzZXRElhcm5Na1Fid1kzS19QRHVBOUIwSzdYVFNsSnZwTm1OXzhRbmg5eURTRjVlXzU2Q1NLZE9Tc2kzaS1PNGhJT1I3R2hJRXNOMFpBSFE?oc=5",
       "status": "unverified",
       "sentiment": {
         "label": "中性",
@@ -4348,271 +4441,6 @@
       }
     },
     {
-      "id": "search-a7ebf37a358c2af56c",
-      "company": "lianlian",
-      "date": "2026-11-25",
-      "title": "连连数字：11月25日斥资17.93万港元回购7.05万股 - 东方财富网",
-      "summary": "连连数字：11月25日斥资17.93万港元回购7.05万股…",
-      "category": "市场动态",
-      "priority": "normal",
-      "source": "东方财富网",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RdnRGb1UtT09aeHkxeDZRc3lfRXM5bUE4ODhGRmdDMDA1ME1OSVBRcWpyVXVaTzRGMFNmVDBPS1FtVGl0a2gtRDRTMW5Ea2FySE5CS2FjU2YwLUdHeTJnTDNfdHhyZw?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-9c0dfdd5f697",
-        "distinct_publishers": 1,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-914a9c7a58fb1efc04",
-      "company": "lianlian",
-      "date": "2026-11-25",
-      "title": "连连数字(02598.HK)11月25日耗资17.9万港元回购7.05万股-证券之星 - 证券之星",
-      "summary": "连连数字(02598.HK)11月25日耗资17.9万港元…",
-      "category": "市场动态",
-      "priority": "normal",
-      "source": "证券之星",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAyUUxwbWxiZEpPbElYXzZWXzdZMDBxd2c2ekMydzZDTG1ybjFIN19CNFFOVXFhdFJvTUpUcXNxbVBZZFlDTGVRZzhtVkZldEVueTlZYkpqQlZ3cF9hQnc?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-3f0323ee9c48",
-        "distinct_publishers": 1,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-06678491db9707e4eb",
-      "company": "lianlian",
-      "date": "2026-11-25",
-      "title": "连连数字（02598.HK）回购7.05万股-证券之星 - 证券之星",
-      "summary": "连连数字（02598.HK）回购7.05万股-证券之星 -…",
-      "category": "市场动态",
-      "priority": "normal",
-      "source": "证券之星",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE94aFBIOU11Uk9DajBVS3c1Y3RnTHZza1NKSTBISTJvSC1Cdy05UG5NRVBtZUZtc2VQN0NNdjVydFRLajlRbWdmYWpMN3JrYUFadUoybEEwb0s5ZzIzWmc?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-26ee542af11b",
-        "distinct_publishers": 1,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-bac26803f5560d344b",
-      "company": "lianlian",
-      "date": "2026-11-25",
-      "title": "跨境支付竞争进入新阶段，连连数字凭什么入选博通咨询报告第一梯队？ - 凤凰网",
-      "summary": "跨境支付竞争进入新阶段，连连数字凭什么入选博通咨询报告第一…",
-      "category": "市场动态",
-      "priority": "normal",
-      "source": "凤凰网",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB1c1oxUjQ4NWtBTWZVNlhKNVZpTkZzYVQ1TU5Yckt3Y1ItdWZxem41aF9kRXZwbTJwNjdkTW1Ya2U0VzBKcElsNGJNOU0?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题含疑问或未经证实表述",
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-367949a985fb",
-        "distinct_publishers": 1,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "social-index-174f5f04ebbe548fcfd9",
-      "company": "airwallex",
-      "date": "2026-11-25",
-      "date_basis": "publication_index",
-      "title": "Airwallex 全新发布了支持一键结账、适配智能体商业的专属电子钱包——Airi，它不只能解决当下的结账摩擦… - 知乎",
-      "summary": "Airwallex 全新发布了支持一键结账、适配智能体商业…",
-      "category": "社交讨论",
-      "priority": "normal",
-      "source": "知乎",
-      "source_type": "search",
-      "channel": "zhihu",
-      "platform": "zhihu",
-      "discovery_method": "public_news_index",
-      "link_origin": "google-news-indirect",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4eng1M1FVLV9TNjJsNWEyZ3U0RVB1X0FjSFNhbVc2Y3ZqZFdINml2cDdLaU8wN29JOU1YajZYRVEyb2wxeFNNZGd4dW5ZcE1rZk9IWUwzT2M?oc=5",
-      "status": "unverified",
-      "rights": "index_snippet_only",
-      "coverage": "partial_index_only",
-      "metrics": null,
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-7ae6a6506876",
-        "distinct_publishers": 1,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "social-index-07ae6c448a69c21aea11",
-      "company": "airwallex",
-      "date": "2026-11-25",
-      "date_basis": "publication_index",
-      "title": "Airwallex 播客 | 云汇 FM - 知乎",
-      "summary": "Airwallex 播客 | 云汇 FM - 知乎",
-      "category": "社交讨论",
-      "priority": "normal",
-      "source": "知乎",
-      "source_type": "search",
-      "channel": "zhihu",
-      "platform": "zhihu",
-      "discovery_method": "public_news_index",
-      "link_origin": "google-news-indirect",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BaWd3YW1XN3BqUGtLWERwbzBnajVoa283UlFWRm5IQUpuaktxNkhlWDVRdnpIV2pxMzhOcWgteXFueTdQRFQ3YjhnZTM5YkJmeU9CbUdmYmd4QlRrVjNjTGNSRllWVGsz?oc=5",
-      "status": "unverified",
-      "rights": "index_snippet_only",
-      "coverage": "partial_index_only",
-      "metrics": null,
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-6933c2c39a84",
-        "distinct_publishers": 1,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-c9d224a56b6329ac24",
-      "company": "lianlian",
-      "date": "2026-11-25",
-      "title": "连连数字推出LianLian XCard，打通AI任务执行到支付的最后一环 - www.icloudnews.net",
-      "summary": "连连数字推出LianLian XCard，打通AI任务执行…",
-      "category": "AI与产品",
-      "priority": "normal",
-      "source": "www.icloudnews.net",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKV1pRVlJFTlItX1djM3FZamdYWU9Xc2JaMTBLc3liWE15aVNZZ1MxckczN05raExLcHM2c3MzOFlTVzE1UXpKYzU1d2sxdm1pcVE?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-dcb0054cb498",
-        "distinct_publishers": 1,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
-      "id": "search-cb3b1765af07c59b56",
-      "company": "lianlian",
-      "date": "2026-11-25",
-      "title": "连连数字(02598)11月25日斥资约17.93万港元回购7.05万股 - 凤凰网",
-      "summary": "连连数字(02598)11月25日斥资约17.93万港元回…",
-      "category": "市场动态",
-      "priority": "normal",
-      "source": "凤凰网",
-      "source_type": "search",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA4REdMM2JMNWpSbGZrZ1hMdkdEWUZyU1MwZjBPZWJnRks1NzU2UU13RDhOZkJTWEpfeDNQUXFUX05zOTRpbDRfdjBsMzM?oc=5",
-      "status": "unverified",
-      "sentiment": {
-        "label": "中性",
-        "confidence": 0.25,
-        "basis": "标题/摘要词项初筛，非全文语义模型",
-        "reasons": [
-          "标题未包含足以确认评价方向的明确线索"
-        ],
-        "topic": null,
-        "materiality": 0,
-        "requires_review": false
-      },
-      "crisis": {
-        "level": "一般",
-        "score": 0,
-        "event_id": "event-48f16a8c6459",
-        "distinct_publishers": 1,
-        "rationale": "未见标题级负面风险线索"
-      }
-    },
-    {
       "id": "social-curated-douyin-xtransfer-20261017",
       "company": "xtransfer",
       "date": "2026-10-17",
@@ -4652,6 +4480,6 @@
       }
     }
   ],
-  "updated_at": "2026-12-30T19:30:25.429443+00:00",
+  "updated_at": "2026-12-31T06:19:36.319592+00:00",
   "coverage_notice": "已核实的历史样本与实验性公开搜索RSS线索；不包含全量社媒数据"
 }
