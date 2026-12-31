@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T19:04:49.438899Z",
-  "attempted_at": "2026-12-31T19:04:49.438899Z",
+  "updated_at": "2026-12-31T19:50:20.344959Z",
+  "attempted_at": "2026-12-31T19:50:20.344959Z",
   "articles": [
+    {
+      "id": "c5651350c4c69e22",
+      "title": "焦點速報 - 美元指數(DXY) 大漲0.4%，報107.428點 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DV1ZRSl8zN0MzY19RUGNMN0N4WG5rREZLOWN4dTFyc25NYktYNzJxX0laenhyWkZjSmZUckptV01RLTBYOGdyTXh2anNJLU9ON1ZaQ09UU3FpZk1jbEctOUg4eG8?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-31T18:30:18Z",
+      "topic": "外汇市场",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
     {
       "id": "7cf5a17c62f6a338",
       "title": "美元指數全年漲約9% 寫2015年來最佳表現 - Yahoo新聞",
@@ -249,6 +263,22 @@
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     },
     {
+      "id": "04784ec71f30def9",
+      "title": "《汇市简讯》美元/离岸人民币回落，下行趋势未变 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB0TXUwZV9OUDlQbTRoMmhCelFHVFg5YzhWVVFZamdWRFp3clh3eS1RMkt1Q1VEYmxmTHdzYjVwWkhKdHVVWnhURU9DRmFhb0JzdWo4MjExaEtrRnlKd29aR0FNd0R2OU5Yd05wc2JZaDlZOXpxRFlv?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-31T03:03:23Z",
+      "topic": "人民币",
+      "pairs": [
+        "USD/CNH"
+      ],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及人民币；应区分中间价、在岸与离岸汇率及新闻时点。"
+    },
+    {
       "id": "08fa94d1fdabce90",
       "title": "匯金天下(31/12/2026) 美元指數曾突破107再創近22個月高位 - i-CABLE",
       "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQSkk4M1dQZmg4akdxU0lGMkR3S0xTSG1waHFyRDhaNkg5Y0ZLZmFMSjk0c29DamVVZldXMkh6dGdocUpXSEtyLWY2Zm56cG9Zbk1rN2t4c2R1SnRqamRDOENqOF9zSlBUWFg5Mi1uZkJ4SHVzb3BnZ1R1X18yLXZGeXhPUTFoWUNQaHBrRXkxX0J2X20tdzJuSWNCWDZxc1FJT3VfMlJKeTFiTHhiaXNNNFpMYm1tQUtVamt1NlRPZ3Z5SnNJdWlFdlJleVdudmNLQ18xbm5rcUtQX2dPQ0FoeGItMmVzdmVRS21vTnVpMWxQQ3R0RUxDMk0wS2NucDdCWW9WTi1kdTByTXVLaGtpY1BicW9mUDREN0tMZWl5X1c5aFNkVVNsTHh2akdHS0tMWW9yazVqN2lpT1BKOEJERTVRbExydTJlVHBUMkRfMnBRMllJaDI0dGdfVExYT3RPdHFmZQ?oc=5",
@@ -277,9 +307,9 @@
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     },
     {
-      "id": "ae6b520a032354b3",
+      "id": "17383abd2e5ab13a",
       "title": "《匯市簡訊》美元/離岸人民幣因空頭回補而跳漲；製造業PMI仍低於50 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFYVYzZ01mOUVZbDVUeWxGRVVabDM0aFhIYUVQeFdobkd3LS1vUXBqSnhUV1gycmExUXFXcEFPVmFRa2N4UDR5cGQ1QkJuZGF1STdYOUxCc3Z0R0RhUnZyemkxWVdESmp5b1JOWW15YXZuTnFUV1V3?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBzVks0TGhVZTA4ZWtEdFE0MTF2T0ZNTnRSdzJsMTl6WVpUaFE3WU82YldhVnc2d0dwOUwyaUlYX05jd05Hc0MwRWdLeXpJeGl3VFg4WXdZTXFJc0c0eWlfYWIzMm5GOU9TaUFrZ09XWXM5RWxpSTY4?oc=5",
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
       "published_at": "2026-12-31T02:05:03Z",
@@ -849,12 +879,12 @@
       "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
     },
     {
-      "id": "9ce673aae77f33e9",
+      "id": "099178ec8319ee2a",
       "title": "《匯市簡訊》美元/離岸人民幣續跌，人民幣中間價再創波段新高 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBkRGdyMnAtRlpGSFpidXdMZUQyTk9jQmJoT016bUNrZGE1aGhqSTBJaTFUUkJhdGJKbGs1U24taUg4YUxmclkyaGRjLXFjUmhsLTU5b09jVkR3WXZKYU9NQWFNa3pON0FWSDJLRHp0WmVZVUIyZkh0Sw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBsa2FXSHRGbGE4c1N3RTFYYV9XZndQamhzTDlBR04tUWs0YzlSSm5XZm5adUVCWUhDOWhBd2loR2dVaGRPUnJyVi05MTQyQUx5MkcxcTRkQ1lLOTk3bThFQU9fejJ3Y2lsd2h6Q0Y5V2xsb2ZFZXJ3?oc=5",
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-30T02:57:00Z",
+      "published_at": "2026-12-30T02:57:22Z",
       "topic": "外汇市场",
       "pairs": [],
       "verification": "aggregated_unverified",
@@ -2704,13 +2734,13 @@
     {
       "name": "Google新闻·中文外汇聚合",
       "ok": true,
-      "count": 88,
-      "latest_item_published_at": "2026-12-31T18:30:00Z",
+      "count": 87,
+      "latest_item_published_at": "2026-12-31T18:30:18Z",
       "error": null
     }
   ],
-  "latest_article_published_at": "2026-12-31T18:30:00Z",
-  "new_article_count": 11,
+  "latest_article_published_at": "2026-12-31T18:30:18Z",
+  "new_article_count": 4,
   "analysis_mode": "rule_index",
   "window_hours": 168,
   "ai_brief": null,
