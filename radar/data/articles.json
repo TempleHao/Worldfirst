@@ -50,6 +50,192 @@
       }
     },
     {
+      "id": "search-7fde788b4f7074fa7c",
+      "company": "worldfirst",
+      "date": "2026-12-31",
+      "title": "一站式全球企业账户 WorldFirst万里汇助中小企拓展跨境业务 - 国内 - 全国综合 - 市场情报 - Sin Chew",
+      "summary": "一站式全球企业账户 WorldFirst万里汇助中小企拓展…",
+      "category": "市场动态",
+      "priority": "normal",
+      "source": "Sin Chew",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxOOWJ0WWdXeHdpWGNtZWpiVmJoUlBrZDkzNUJIclFBbjFkUXdIelRUOEhXODE3aGF1Wkp3bmNTcm1yWE9TTHNRaTU0MC1wMy12Skl0dW9QQjJWRzdkZi1CVWRMaXJrakNURVNxUGJ4UkxCNUt4NTRaWnQ4cDY2ZkgwT3dIelFuVF9qdm00VHBmLW40UUcyYTk4d1V1TlphQ2YwekV2ZkpOVFZTMmdXSXFGRjl1RVRfR0VhLWhYUXFkbkQtdzBCa3h0R3NpNTNEeWQ5OGVWSXFaRmFsbDdjUWRvVWVxcnBpUExtMTRuLW1sRVFJeWQwX0VJNjBpMklTXzZYX0dlVmF0azcxUEZ2QTg3Q0xvNDVLekk4UDRVM0xidHhmVy1kR0Z1ZWpZXzBxdTlHMWVWQTI4TnlOcUh5N2hDdEtpclh1MUxqVlpoSENxM053dElmWW53ZHBOQjJCaVc4d0ZZLVFtTQ?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-0f44f68dd3aa",
+        "distinct_publishers": 1,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
+      "id": "search-a4a0b24b9b725aa67f",
+      "company": "lianlian",
+      "date": "2026-12-31",
+      "title": "连连数字(02598.HK)：预期连连银通将能于2027年上半年申请恢复许可证审查程序 - TradingView",
+      "summary": "连连数字(02598.HK)：预期连连银通将能于2027年…",
+      "category": "市场动态",
+      "priority": "normal",
+      "source": "TradingView",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yUTR5SWhBZVBMMmtyRDhPN0RrdDFkc1c0OU9ZSElSdWk4TkQzQldiX09Hd1VScGdDa09QWnNxM3U5aFVsSjA5R0xVOXVaMWpsX0FKcEJQa3BZaFc4VGlKSlBCWEZrVE5RRlE?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-53787cbad6ff",
+        "distinct_publishers": 1,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
+      "id": "search-2dc0bd27544986a809",
+      "company": "lianlian",
+      "date": "2026-12-31",
+      "title": "连连数字(02598.HK)：连连银通恢复换领支付业务许可证审查的申请推迟至2026年四季度后 - https://m.capwhale.com/",
+      "summary": "连连数字(02598.HK)：连连银通恢复换领支付业务许可…",
+      "category": "市场动态",
+      "priority": "normal",
+      "source": "https://m.capwhale.com/",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUzRxMnNLVUNOZzRZckRGTmprbzZ5RFUwM080TEFGODVOYVBMUXZOak1UMlNDcG1EdjItVld1ckRDbVBWRzAyeVFyem9DbWpFbTE0V2xsNjc4WVFUSHVXcjJIc3ZhM2ZXZEhfd2dMeml1M1ZtZnVJWjQ5NnRZcU1qcE9hMjNZb1A1dXhaU0pWYkJvUQ?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-6d38fc71002e",
+        "distinct_publishers": 1,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
+      "id": "search-21f859fcd331de14cf",
+      "company": "lianlian",
+      "date": "2026-12-31",
+      "title": "连连数字：附属公司申请暂时中止换领支付业务许可证审查仍在持续 - 东方财富",
+      "summary": "连连数字：附属公司申请暂时中止换领支付业务许可证审查仍在持…",
+      "category": "市场动态",
+      "priority": "normal",
+      "source": "东方财富",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kUjVQVlJZVVBRa09aTWplaTNSYkZ1QTBsQV84YUZRdkxlTGh4dG5Oazl0YkxLdzVmaXlJV0hCTnhOdUVmNFhCRW9Xa194M1FFTEhqTDJPTmNiZXNta3RlcQ?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-22fe55353fad",
+        "distinct_publishers": 1,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
+      "id": "search-6d4056c666df19566c",
+      "company": "lianlian",
+      "date": "2026-12-31",
+      "title": "连连数字：全资附属公司申请恢复许可证审查已推迟至原定预期的2026年第四季度之后 - 东方财富",
+      "summary": "连连数字：全资附属公司申请恢复许可证审查已推迟至原定预期的…",
+      "category": "市场动态",
+      "priority": "normal",
+      "source": "东方财富",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3VnYxQXJ6LTVVOHlONGhhb1lVd1BNT2VQZTgtVkJFOFRGTmlLdFpDbmtPTjRHWDZrOC1nUjVpWFE4S05meW54LVA3RjNicXgxNFVrSVFqT2kxaGFuOEFRNlVVSXBxUQ?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-63019e8559b2",
+        "distinct_publishers": 1,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
+      "id": "search-7da5aa56df84ea899b",
+      "company": "lianlian",
+      "date": "2026-12-31",
+      "title": "连连数字(02598.HK)购回19.8万股H股 涉资41.42万港元 - 财华智库网",
+      "summary": "连连数字(02598.HK)购回19.8万股H股 涉资41…",
+      "category": "市场动态",
+      "priority": "normal",
+      "source": "财华智库网",
+      "source_type": "search",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xSkQzVjdVSmc4MDk1SWJlZWpIcFFlTUZJOXpWdmM2M2lJRHdseU9oTEJUb0FIZkFVTk1zSzhOaUpibEhOdmZPLTRUUjA3bXFUTVBGWTR3akJkQjRNMkxQQ3psMkNRb3FxWGhN?oc=5",
+      "status": "unverified",
+      "sentiment": {
+        "label": "中性",
+        "confidence": 0.25,
+        "basis": "标题/摘要词项初筛，非全文语义模型",
+        "reasons": [
+          "标题未包含足以确认评价方向的明确线索"
+        ],
+        "topic": null,
+        "materiality": 0,
+        "requires_review": false
+      },
+      "crisis": {
+        "level": "一般",
+        "score": 0,
+        "event_id": "event-f130ce05aded",
+        "distinct_publishers": 1,
+        "rationale": "未见标题级负面风险线索"
+      }
+    },
+    {
       "id": "search-61ebc24a78e6ff25ad",
       "company": "payoneer",
       "date": "2026-12-30",
@@ -4480,6 +4666,6 @@
       }
     }
   ],
-  "updated_at": "2026-12-31T06:19:36.319592+00:00",
+  "updated_at": "2026-12-31T19:49:46.357374+00:00",
   "coverage_notice": "已核实的历史样本与实验性公开搜索RSS线索；不包含全量社媒数据"
 }

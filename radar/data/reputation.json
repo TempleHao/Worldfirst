@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "model_version": "reputation-v1.1",
-  "generated_at": "2026-12-31T06:19:39.566143+00:00",
+  "generated_at": "2026-12-31T19:49:50.325951+00:00",
   "scope": "九家跨境支付公司，收录新闻和有限公开社交线索；不是平台全量覆盖",
   "limitations": [
     "当前仅分析标题和摘要，缺少正文、评论、浏览量和真实互动数据",
@@ -12,14 +12,14 @@
     "没有历史完整覆盖基线，不计算可信的同比/暴增百分比"
   ],
   "overview": {
-    "articles": 142,
-    "events": 91,
+    "articles": 148,
+    "events": 97,
     "sentiment": {
-      "中性": 141,
+      "中性": 147,
       "负面": 1
     },
     "crisis": {
-      "一般": 90,
+      "一般": 96,
       "待核验": 1
     },
     "needs_review": 1,
@@ -82,6 +82,180 @@
       ],
       "items": [
         "search-f4b612cc6a32318285"
+      ]
+    },
+    {
+      "id": "event-53787cbad6ff",
+      "company": "lianlian",
+      "headline": "连连数字(02598.HK)：预期连连银通将能于2027年上半年申请恢复许可证审查程序 - TradingView",
+      "date": "2026-12-31",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-a4a0b24b9b725aa67f"
+      ]
+    },
+    {
+      "id": "event-6d38fc71002e",
+      "company": "lianlian",
+      "headline": "连连数字(02598.HK)：连连银通恢复换领支付业务许可证审查的申请推迟至2026年四季度后 - https://m.capwhale.com/",
+      "date": "2026-12-31",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-2dc0bd27544986a809"
+      ]
+    },
+    {
+      "id": "event-22fe55353fad",
+      "company": "lianlian",
+      "headline": "连连数字：附属公司申请暂时中止换领支付业务许可证审查仍在持续 - 东方财富",
+      "date": "2026-12-31",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-21f859fcd331de14cf"
+      ]
+    },
+    {
+      "id": "event-63019e8559b2",
+      "company": "lianlian",
+      "headline": "连连数字：全资附属公司申请恢复许可证审查已推迟至原定预期的2026年第四季度之后 - 东方财富",
+      "date": "2026-12-31",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-6d4056c666df19566c"
+      ]
+    },
+    {
+      "id": "event-f130ce05aded",
+      "company": "lianlian",
+      "headline": "连连数字(02598.HK)购回19.8万股H股 涉资41.42万港元 - 财华智库网",
+      "date": "2026-12-31",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-7da5aa56df84ea899b"
+      ]
+    },
+    {
+      "id": "event-0f44f68dd3aa",
+      "company": "worldfirst",
+      "headline": "一站式全球企业账户 WorldFirst万里汇助中小企拓展跨境业务 - 国内 - 全国综合 - 市场情报 - Sin Chew",
+      "date": "2026-12-31",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-7fde788b4f7074fa7c"
       ]
     },
     {
@@ -1680,6 +1854,35 @@
       ]
     },
     {
+      "id": "event-7b0d155cb920",
+      "company": "worldfirst",
+      "headline": "【券商聚焦】万里汇：中国鞋服出口转向品牌出海与柔性快反-证券之星 - 证券之星",
+      "date": "2026-12-09",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-1a0ba39320e0414028"
+      ]
+    },
+    {
       "id": "event-8c0298de2913",
       "company": "payoneer",
       "headline": "根据美国证券交易委员会近日提交的文件，Payoneer全球内部人士出售了价值455,715美元的股票。 - Moomoo",
@@ -1736,35 +1939,6 @@
       "items": [
         "search-445457343b332ec1de",
         "search-f4a8a63caa25341a31"
-      ]
-    },
-    {
-      "id": "event-7b0d155cb920",
-      "company": "worldfirst",
-      "headline": "【券商聚焦】万里汇：中国鞋服出口转向品牌出海与柔性快反-证券之星 - 证券之星",
-      "date": "2026-12-09",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-1a0ba39320e0414028"
       ]
     },
     {
