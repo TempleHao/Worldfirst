@@ -1,7 +1,7 @@
 {
-  "attempted_at": "2026-12-30T23:32:02.534742Z",
-  "last_successful_at": "2026-12-30T23:32:02.534742Z",
-  "success_count": 7,
+  "attempted_at": "2026-12-31T03:49:15.725452Z",
+  "last_successful_at": "2026-12-31T03:49:15.725452Z",
+  "success_count": 8,
   "total_sources": 8,
   "sources": [
     {
@@ -55,13 +55,13 @@
     },
     {
       "name": "Google新闻·中文外汇聚合",
-      "ok": false,
-      "count": 0,
-      "latest_item_published_at": null,
-      "error": "HTTPError"
+      "ok": true,
+      "count": 82,
+      "latest_item_published_at": "2026-12-31T03:41:02Z",
+      "error": null
     }
   ],
-  "article_count": 180,
-  "latest_article_published_at": "2026-12-30T21:42:35Z",
-  "new_article_count": 2
+  "article_count": 187,
+  "latest_article_published_at": "2026-12-31T03:41:02Z",
+  "new_article_count": 20
 }
