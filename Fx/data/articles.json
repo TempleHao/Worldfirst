@@ -1,8 +1,36 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T15:57:52.721332Z",
-  "attempted_at": "2027-01-01T15:57:52.721332Z",
+  "updated_at": "2027-01-01T19:51:57.909633Z",
+  "attempted_at": "2027-01-01T19:51:57.909633Z",
   "articles": [
+    {
+      "id": "5e375f3470ce290f",
+      "title": "美股連漲四年美元指數強勢- 日報 - 工商時報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Udi0yaEFWNnJZeWtNVUtzSFdrN2E3VnZzN0h1M0xIV0ZNenNxQ3ByTnZyRmgyaWpXMTBWSFU2eTh3SjAzR0V1cXpuWU45RjB5X0JZVkxNM0EwLVZadGRz?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2027-01-01T19:00:00Z",
+      "topic": "外汇市场",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
+    {
+      "id": "4b2fe661e295c2fe",
+      "title": "美元指數2026年漲逾8%創紀錄 分析師示警看空者恐再失算 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxORWh0ZFhUOEs3NHlIZ0dSaHpDdGJTRk9jSjh6Y1g4NzFValBmNEtScnVFZUJDd003Zlc4ZWp2dkVVcV9ieEM4b1luZ0l6cThvTWdPZnc5NF8tQUhrZEY2SWxmWmpubEgtX19GbHdraElLbG5EclpaLU9tLV9ZaVZ2X215MXE1dGNmVkkxRVhhUi1XZXQ4d2dCOVhsRzdpaUZuYWlUZUZGQy1xLXA4Uk5ZQjVJTXd3N0lsYWtjMWxsenhVM0o2VG9ZTnBFTzJuaUR1UUZXUExRSFhORm9WaEh0VzZraXdpZzdLZGR4Q1hBbEY5YkdiYXQtQXB3azlpaHp0NnFXU2VvNGtVWVpjM01yVjlEdlJyM19EUDNhLXFwUjZ6UnRfaVVTM2hfQTZjZnJ4LXZqQXNuRGoyeVVkX2dlbUUyREcwUEVTbmlyTDVWelZfYWlZdzRRTy1YcDNHOEQ1eGFOMGFpOEJxaUhM?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2027-01-01T17:36:29Z",
+      "topic": "外汇市场",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
     {
       "id": "5ba7deb0d0fc99a5",
       "title": "美元指數2026年狂飆9.32％ 展現十年來最凌厲漲勢- 國際 - 工商時報",
@@ -302,6 +330,20 @@
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     },
     {
+      "id": "d1b55b08c3810b32",
+      "title": "黃金走勢分析：美元指數突破107.0，黃金中期多空分界線關注這一水準！ - HK MoneyClub",
+      "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOWFRwSHJZR1FSdDJmZ09Ob0RZejJGTTg0WG9KM0ZVNjhHc1YwVFdPSTNwZVhOemlrT2VCNzhVQU5vNUUtUXhmM2h4bU1LbFJ2SVJjVzVZMjZ3VlJGellwa3Fxa1dERE8wbC1KVnplanh5Skk0LW8xRmtzWFdRUjBvejBjRjNneS1TQndwX0J1ZGJweXBKR2pNU3oyU0xWX0pVMWluTUFZWFZpeFJCYjFGOThFaFdsZ2NaZmRaVzh4WTBkb0FfVmhYS1ZKa2otWl93cXdIa1luQ2wwRFljUDYzWFpTbFhhZ3Z6NFBRbTZMY2ZsLWl0X2ZFWFVYWjFqaEJGaWxHeW13S2xuWlZ1ZmlQT2dMbVhENWhWT1RnTXdhMl9md2lkU09SUG4tdXJCS2h2YlUzc3Z0RkFCdEs2a1ZrbDE3UWJPTDdpMHJ3V1dfN1ZtZkZX?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2026-12-31T08:00:00Z",
+      "topic": "外汇市场",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
+    {
       "id": "b258b81bdac7f255",
       "title": "亚洲货币涨跌互现，美元剑指2015年以来最强年度表现，日元徘徊干预边缘",
       "url": "https://cn.investing.com/news/forex-news/article-3733291",
@@ -436,7 +478,7 @@
     },
     {
       "id": "6da7856e1993aa96",
-      "title": "Fed會議紀錄釋鷹派訊號！美元指數衝破107 新台幣早盤貶破33.1元 - UDN",
+      "title": "Fed會議紀錄釋鷹派訊號！美元指數衝破107 新台幣早盤貶破33.1元 - udn",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBPUVphZmlNWEdBYTdSR3hBNEcyTll1d3F5bzFHbm9zSDB0b2N5UW1tMW1pTFNNWGNrRmRhUFZPY1lhSlZNNzE1Zk14UHY0YWpv0gFWQVVfeXFMTUwzM3UyVlExT3p1MjlzNVIwOENjUVExbjhDWWVOeWtnSDZvMVowY1JXXy1YR1FadU9aWVZKdHJRX1JGWnBJLTlpbU9hVFJiblozRlByS3c?oc=5",
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
@@ -2667,20 +2709,6 @@
       "time_basis": "aggregator_listing",
       "analysis_mode": "rule_index",
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "9aae32813ff7ad82",
-      "title": "MSCI中國A50互聯互通(美元)指數期貨2702 (MCA2702) 期貨 - Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qcUxnSjFHb3BDLWFKZUxhUzJDVXJoQTFYOFEycUhDTFRkTjNVS1FSem95QVg0M3lxUDVwdjdYREwtSXdPMzQ3b1BfZm5ZT3h2Q1gtc0MtMXJOalVYangzMl95QXlTUWVzd2stZ1pTOA?oc=5",
-      "source": "Google新闻·中文外汇聚合",
-      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
-      "published_at": "2026-12-25T19:18:28Z",
-      "topic": "外汇市场",
-      "pairs": [],
-      "verification": "aggregated_unverified",
-      "time_basis": "aggregator_listing",
-      "analysis_mode": "rule_index",
-      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     }
   ],
   "sources": [
@@ -2736,13 +2764,13 @@
     {
       "name": "Google新闻·中文外汇聚合",
       "ok": true,
-      "count": 74,
-      "latest_item_published_at": "2027-01-01T14:10:00Z",
+      "count": 75,
+      "latest_item_published_at": "2027-01-01T19:00:00Z",
       "error": null
     }
   ],
-  "latest_article_published_at": "2027-01-01T14:10:00Z",
-  "new_article_count": 7,
+  "latest_article_published_at": "2027-01-01T19:00:00Z",
+  "new_article_count": 3,
   "analysis_mode": "rule_index",
   "window_hours": 168,
   "ai_brief": null,
