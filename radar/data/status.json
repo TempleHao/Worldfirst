@@ -1,10 +1,10 @@
 {
   "latest_outcome": "ok",
-  "last_attempt_at": "2027-01-01T06:52:53.009360+00:00",
-  "last_success_at": "2027-01-01T06:52:53.009360+00:00",
+  "last_attempt_at": "2027-01-01T19:51:15.404325+00:00",
+  "last_success_at": "2027-01-01T19:51:15.404325+00:00",
   "succeeded_sources": 9,
   "attempted_sources": 9,
-  "new_items": 2,
+  "new_items": 3,
   "sources": {
     "worldfirst": {
       "ok": true,

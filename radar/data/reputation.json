@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "model_version": "reputation-v1.1",
-  "generated_at": "2027-01-01T06:52:56.330562+00:00",
+  "generated_at": "2027-01-01T19:51:18.626671+00:00",
   "scope": "九家跨境支付公司，收录新闻和有限公开社交线索；不是平台全量覆盖",
   "limitations": [
     "当前仅分析标题和摘要，缺少正文、评论、浏览量和真实互动数据",
@@ -12,14 +12,14 @@
     "没有历史完整覆盖基线，不计算可信的同比/暴增百分比"
   ],
   "overview": {
-    "articles": 149,
-    "events": 96,
+    "articles": 152,
+    "events": 97,
     "sentiment": {
-      "中性": 148,
+      "中性": 151,
       "负面": 1
     },
     "crisis": {
-      "一般": 95,
+      "一般": 96,
       "待核验": 1
     },
     "needs_review": 1,
@@ -56,10 +56,10 @@
       ]
     },
     {
-      "id": "event-0f9059a61a0b",
-      "company": "lianlian",
-      "headline": "连连数字(02598)12月31日斥资约41.42万港元回购19.8万股 提供者 智通财经 - 英为财情 Investing.com",
-      "date": "2026-12-31",
+      "id": "event-aa97d5154515",
+      "company": "worldfirst",
+      "headline": "万里汇：2026短剧出海产业深度解析报告 - 搜狐网",
+      "date": "2027-01-01",
       "risk_level": "一般",
       "risk_score": 0,
       "materiality": 0,
@@ -81,7 +81,67 @@
         "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
       ],
       "items": [
-        "search-f4b612cc6a32318285"
+        "search-efa657191d5d338b17"
+      ]
+    },
+    {
+      "id": "event-68b5feb44000",
+      "company": "worldfirst",
+      "headline": "一站式全球企业账户 WorldFirst万里汇助中小企拓展跨境业务 - 国内 - 全国综合 - 市场情报 - Sin Chew",
+      "date": "2026-12-31",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 2,
+      "publisher_count": 2,
+      "official_sources": 0,
+      "mention_count": 2,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-7fde788b4f7074fa7c",
+        "search-269f6f7ca5afcbe8ce"
+      ]
+    },
+    {
+      "id": "event-60b7cccc597f",
+      "company": "lianlian",
+      "headline": "连连数字(02598)12月31日斥资约41.42万港元回购19.8万股 提供者 智通财经 - 英为财情 Investing.com",
+      "date": "2026-12-31",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 2,
+      "publisher_count": 2,
+      "official_sources": 0,
+      "mention_count": 2,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-f4b612cc6a32318285",
+        "search-7e1af4a06725a37cf3"
       ]
     },
     {
@@ -231,10 +291,10 @@
       ]
     },
     {
-      "id": "event-68b5feb44000",
-      "company": "worldfirst",
-      "headline": "一站式全球企业账户 WorldFirst万里汇助中小企拓展跨境业务 - 国内 - 全国综合 - 市场情报 - Sin Chew",
-      "date": "2026-12-31",
+      "id": "event-63489afb9c97",
+      "company": "lianlian",
+      "headline": "连连数字(02598)12月30日斥资9.94万港元回购4.75万股_经济时评 - 证券之星",
+      "date": "2026-12-30",
       "risk_level": "一般",
       "risk_score": 0,
       "materiality": 0,
@@ -256,37 +316,8 @@
         "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
       ],
       "items": [
-        "search-7fde788b4f7074fa7c",
-        "search-269f6f7ca5afcbe8ce"
-      ]
-    },
-    {
-      "id": "event-5a4e83b8e095",
-      "company": "lianlian",
-      "headline": "连连数字(02598)12月30日斥资9.94万港元回购4.75万股_经济时评 - 证券之星",
-      "date": "2026-12-30",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-a86e874d7eff1b3ba3"
+        "search-a86e874d7eff1b3ba3",
+        "search-010503d7d186d41435"
       ]
     },
     {
@@ -880,6 +911,35 @@
       ]
     },
     {
+      "id": "event-6c2201d8c1df",
+      "company": "worldfirst",
+      "headline": "万里汇全球账户在马来西亚如何核对收付款币种 - 全球定制网",
+      "date": "2026-12-22",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-7299b81d6138d1afca"
+      ]
+    },
+    {
       "id": "event-721c45b563ca",
       "company": "lianlian",
       "headline": "连连数字(02598)12月22日斥资约19.96万港元回购9.2万股 提供者 智通财经 - 英为财情 Investing.com",
@@ -913,17 +973,17 @@
       ]
     },
     {
-      "id": "event-6c2201d8c1df",
+      "id": "event-26952cc204fe",
       "company": "worldfirst",
-      "headline": "万里汇全球账户在马来西亚如何核对收付款币种 - 全球定制网",
-      "date": "2026-12-22",
+      "headline": "蚂蚁国际万里汇在马来西亚推出全球账户服务 - 手机新浪网",
+      "date": "2026-12-21",
       "risk_level": "一般",
       "risk_score": 0,
       "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
+      "independent_publishers": 2,
+      "publisher_count": 2,
       "official_sources": 0,
-      "mention_count": 1,
+      "mention_count": 2,
       "source_platforms_observed": [
         "news_web"
       ],
@@ -938,7 +998,8 @@
         "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
       ],
       "items": [
-        "search-7299b81d6138d1afca"
+        "search-85cff558bb89c05729",
+        "search-8958ebe9b3d3db5f40"
       ]
     },
     {
@@ -1032,36 +1093,6 @@
       ]
     },
     {
-      "id": "event-26952cc204fe",
-      "company": "worldfirst",
-      "headline": "蚂蚁国际万里汇在马来西亚推出全球账户服务 - 手机新浪网",
-      "date": "2026-12-21",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 2,
-      "publisher_count": 2,
-      "official_sources": 0,
-      "mention_count": 2,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-85cff558bb89c05729",
-        "search-8958ebe9b3d3db5f40"
-      ]
-    },
-    {
       "id": "event-9cb06c6a8c1d",
       "company": "worldfirst",
       "headline": "手机登录界面背后，是马来西亚96% 中小企业的跨境生意|蚂蚁国际|万里汇|马来西亚_新浪新闻 - 手机新浪网",
@@ -1088,6 +1119,35 @@
       ],
       "items": [
         "search-30c246e603c1e83dfd"
+      ]
+    },
+    {
+      "id": "event-51b55e1d81dc",
+      "company": "worldfirst",
+      "headline": "万里汇在马来西亚发布东南亚首发的全球账户服务 - 移动支付网",
+      "date": "2026-12-18",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-9d278a5e480f7d2926"
       ]
     },
     {
@@ -1176,35 +1236,6 @@
       ],
       "items": [
         "search-03ade1035af98bcc7c"
-      ]
-    },
-    {
-      "id": "event-51b55e1d81dc",
-      "company": "worldfirst",
-      "headline": "万里汇在马来西亚发布东南亚首发的全球账户服务 - 移动支付网",
-      "date": "2026-12-18",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-9d278a5e480f7d2926"
       ]
     },
     {
@@ -1501,6 +1532,37 @@
       ]
     },
     {
+      "id": "event-75767351919a",
+      "company": "worldfirst",
+      "headline": "万里汇成为Shopee官方认证支付伙伴 - 移动支付网",
+      "date": "2026-12-14",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 2,
+      "publisher_count": 2,
+      "official_sources": 0,
+      "mention_count": 3,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-37a9901bb4167cb3e9",
+        "search-ce9365d1c4df48656b",
+        "search-b1a52e31900def36da"
+      ]
+    },
+    {
       "id": "event-9c0bf9cf60d1",
       "company": "lianlian",
       "headline": "连连数字(02598)12月14日斥资约101.96万港元回购46.6万股_经济时评_财经 - 证券之星",
@@ -1560,37 +1622,6 @@
       ]
     },
     {
-      "id": "event-75767351919a",
-      "company": "worldfirst",
-      "headline": "万里汇成为Shopee官方认证支付伙伴 - 移动支付网",
-      "date": "2026-12-14",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 2,
-      "publisher_count": 2,
-      "official_sources": 0,
-      "mention_count": 3,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-37a9901bb4167cb3e9",
-        "search-ce9365d1c4df48656b",
-        "search-b1a52e31900def36da"
-      ]
-    },
-    {
       "id": "event-144485b67a13",
       "company": "airwallex",
       "headline": "代币化金融产品结算网络Metal完成种子轮融资，Airwallex和Capital49联合领投 - TradingView",
@@ -1621,35 +1652,6 @@
       ]
     },
     {
-      "id": "event-7e1aea61a5bb",
-      "company": "lianlian",
-      "headline": "连连数字(02598.HK)：翌日披露报表内容摘要_公告简述_数据解析 - 证券之星",
-      "date": "2026-12-12",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-4b78ca60689494106e"
-      ]
-    },
-    {
       "id": "event-6e645e3de36a",
       "company": "worldfirst",
       "headline": "万里汇提款是属于公转私还是私转私呢？ - 云登指纹浏览器的回答 - 知乎",
@@ -1676,6 +1678,35 @@
       ],
       "items": [
         "social-index-59b0a6d04509627cef11"
+      ]
+    },
+    {
+      "id": "event-7e1aea61a5bb",
+      "company": "lianlian",
+      "headline": "连连数字(02598.HK)：翌日披露报表内容摘要_公告简述_数据解析 - 证券之星",
+      "date": "2026-12-12",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-4b78ca60689494106e"
       ]
     },
     {
@@ -1826,6 +1857,35 @@
       ]
     },
     {
+      "id": "event-7b0d155cb920",
+      "company": "worldfirst",
+      "headline": "【券商聚焦】万里汇：中国鞋服出口转向品牌出海与柔性快反-证券之星 - 证券之星",
+      "date": "2026-12-09",
+      "risk_level": "一般",
+      "risk_score": 0,
+      "materiality": 0,
+      "independent_publishers": 1,
+      "publisher_count": 1,
+      "official_sources": 0,
+      "mention_count": 1,
+      "source_platforms_observed": [
+        "news_web"
+      ],
+      "confirmed_direct_social_platforms": [],
+      "confirmed_cross_platform_bonus": 0,
+      "status": "初筛／人工审核待完成",
+      "reason": "未见标题级负面风险线索",
+      "evidence_notes": [
+        "标题级事件严重性（0至63分）",
+        "不同发布方覆盖（0至20分）",
+        "可定位原文证据（0至15分）",
+        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
+      ],
+      "items": [
+        "search-1a0ba39320e0414028"
+      ]
+    },
+    {
       "id": "event-d53fda8ec7fb",
       "company": "lianlian",
       "headline": "连连数字(02598.HK)12月9日耗资30万港元回购12.5万股 - TradingView",
@@ -1853,35 +1913,6 @@
       "items": [
         "search-82a5940c2873f9ac85",
         "search-3299ef73f3a7183b64"
-      ]
-    },
-    {
-      "id": "event-7b0d155cb920",
-      "company": "worldfirst",
-      "headline": "【券商聚焦】万里汇：中国鞋服出口转向品牌出海与柔性快反-证券之星 - 证券之星",
-      "date": "2026-12-09",
-      "risk_level": "一般",
-      "risk_score": 0,
-      "materiality": 0,
-      "independent_publishers": 1,
-      "publisher_count": 1,
-      "official_sources": 0,
-      "mention_count": 1,
-      "source_platforms_observed": [
-        "news_web"
-      ],
-      "confirmed_direct_social_platforms": [],
-      "confirmed_cross_platform_bonus": 0,
-      "status": "初筛／人工审核待完成",
-      "reason": "未见标题级负面风险线索",
-      "evidence_notes": [
-        "标题级事件严重性（0至63分）",
-        "不同发布方覆盖（0至20分）",
-        "可定位原文证据（0至15分）",
-        "不同社交平台经人工确认后的额外证据（0至8分），搜索索引不计"
-      ],
-      "items": [
-        "search-1a0ba39320e0414028"
       ]
     },
     {
