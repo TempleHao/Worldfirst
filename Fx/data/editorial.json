@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T00:21:24Z",
+  "updated_at": "2027-01-01T06:21:27Z",
   "method": "editorial_context_source_limited",
   "disclaimer": "除明确注明官方原文复核的条目外，当前编辑性解读只依据RSS标题及常识性经济传导机制，不代表已核实报道全文或价格因果。",
   "items": {
@@ -1419,6 +1419,15 @@
       "watch": "关注后续新出口订单、海关实际出口及企业回款周期；若订单恢复或存量订单集中交付，回款压力可能减轻。原报道全文未取得，盘中报价和仓位归因仍属未知。",
       "status": "primary_checked",
       "evidence": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261231_1966220.html"
+    },
+    "7782833224ac0879": {
+      "title_zh": "离岸人民币跨年隔夜拆息急升，长期拆息未同步上涨",
+      "dek": "12月31日财资市场公会定盘显示，离岸人民币隔夜及一周拆息上升，三个月及一年期拆息反而回落。",
+      "insight": "【F/P1】已核对财资市场公会12月30日及31日定盘，短端与长端走势分化。【F/P2】香港电台31日晚报道日间人民币流动性额度接近用尽。【I】期限分化与跨年头寸需求相符，但不能排除其他资金供求变化，亦不能据此确认人民币汇率方向。",
+      "business": "香港主体若需垫付人民币供应商货款，应区分隔夜周转、跨周授信和外汇兑换三类成本；短端拆息上升可能影响临时垫资报价，但不代表长期贷款或换汇点差同比例上升。",
+      "watch": "关注节后首个定盘日隔夜与一周拆息是否回落；若压力持续并扩散至三个月期限，季节性解释将减弱。香港电台独立报道：https://gbcode.rthk.hk/TuniS/news.rthk.hk/rthk/ch/component/k2/1883552-20261231.htm?spTabChangeable=0 。未核实近23个月高点的完整历史，也未取得聚合原报道全文。",
+      "status": "primary_checked",
+      "evidence": "https://benchmark.tma.org.hk/benchmark/history/cnh-hk-interbank-offered-rate"
     }
   }
 }
