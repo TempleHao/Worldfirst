@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-02T06:11:20.647784Z",
-  "attempted_at": "2027-01-02T06:11:20.647784Z",
+  "updated_at": "2027-01-02T09:38:45.487412Z",
+  "attempted_at": "2027-01-02T09:38:45.487412Z",
   "articles": [
+    {
+      "id": "b14ca1535691c35e",
+      "title": "美元指數2026年大漲9.3% 創11年來最大年度漲幅 - 商傳媒 - SUN MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQV2U1cDlubkdnMzNRR3ZpNUh4NjlGcUV5czNfWFR5ckNLQXVkRm5OU25CeVFxeHdLYzh5X3VwQkZPRU1vbzZEU1pTRWhNSXkydzRpMjVfSk9NbHlsektwQUVsMFM3TXkwQXNFbmhOUTB2SWNCV3RoMHJEMGtRZ3gtVXNGTFB1RUp6dmY4NWRPTDJjR3JkaWNSUEUwSnJUR0x6YXNXdlhURVJvNGMzNGhQT1lwSjFUYVV1Ym1Xa1VST1NjanZSRnEwMGZiX1d5WW9nZ1JKV1JlenRNNVBZaDZnSmxVUEdyODdtSXN2QjJSczNhblJJVmwxcDVWdjhPcktJRzhCb3ZuaC0xWXpQaTZqb2N3SGZucVd1bF93UFBxckJpRW81WTBwdzhMaDJYV0xuS1l3?oc=5",
+      "source": "Google新闻·中文外汇聚合",
+      "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
+      "published_at": "2027-01-02T08:34:33Z",
+      "topic": "外汇市场",
+      "pairs": [],
+      "verification": "aggregated_unverified",
+      "time_basis": "aggregator_listing",
+      "analysis_mode": "rule_index",
+      "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
+    },
     {
       "id": "18cf657f85a9560e",
       "title": "美元指數2026年反彈9% 黃金跌17%與比特幣重挫44% - 商傳媒 - SUN MEDIA",
@@ -61,7 +75,7 @@
     },
     {
       "id": "5e375f3470ce290f",
-      "title": "美股連漲四年美元指數強勢- 日報 - 工商時報",
+      "title": "輝達第4季狂瀉41％、費半全年仍漲近32％！美股連4年收紅漲幅卻輸美元- 日報 - 工商時報",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Udi0yaEFWNnJZeWtNVUtzSFdrN2E3VnZzN0h1M0xIV0ZNenNxQ3ByTnZyRmgyaWpXMTBWSFU2eTh3SjAzR0V1cXpuWU45RjB5X0JZVkxNM0EwLVZadGRz?oc=5",
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
@@ -590,7 +604,7 @@
     },
     {
       "id": "daad0840c3682ae4",
-      "title": "2026年12月31日-美元指數創高再度壓制股市行情 - vocus",
+      "title": "2026年12月31日-美元指數創高再度壓制股市行情 - vocus.cc",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LaUgwTlhIUFlqUWlYUzdjdWRyNEFqVXNGWVdjRDFvVDhpZkI5LWRwVU16NmE3RUlhUHhjSWNlb2VvWmlVS2I4S2Y5dGVXMXY4U0l0OXZuMGNLSjM2Z2fSAWNBVV95cUxQSlFJbV9ZdnBiZUdDOTJiTTJpaUtLenQxS1BMbE4xTUxxeDBIZGZMX3R5dGtRUHBWVGRtWXA1aXgyM0txN1prWTZQVm1Xb2I4aDM4UVFqdDlaVXRzMndiZm85Tlk?oc=5",
       "source": "Google新闻·中文外汇聚合",
       "source_url": "https://news.google.com/rss/search?q=%E5%A4%96%E6%B1%87%20OR%20%22%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B0%22%20OR%20%22%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81%22%20OR%20%22%E6%97%A5%E5%85%83%E6%B1%87%E7%8E%87%22%20when%3A3d&hl=zh-CN&gl=HK&ceid=HK%3Azh-Hans",
@@ -1875,9 +1889,9 @@
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     },
     {
-      "id": "002066d2e85b94b0",
+      "id": "b2c6b4f6d4100ab8",
       "title": "Average Contract Interest Rates on Loans and Discounts (Nov.)",
-      "url": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
+      "url": "https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
       "source": "日本央行·官方发布",
       "source_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
       "published_at": "2026-12-28T23:50:00Z",
@@ -2513,9 +2527,9 @@
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
     },
     {
-      "id": "fe8e4656c0f418d1",
+      "id": "a8f9cde5374da7dc",
       "title": "Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026",
-      "url": "http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
       "source": "日本央行·官方发布",
       "source_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
       "published_at": "2026-12-27T23:50:00Z",
@@ -2707,22 +2721,6 @@
       "time_basis": "aggregator_listing",
       "analysis_mode": "rule_index",
       "summary": "涉及汇市动态；仅凭标题无法确定汇率方向与因果关系。"
-    },
-    {
-      "id": "c21ae2fc1b5a639d",
-      "title": "花旗2027年美元/日元预测：利率走势与汇率目标",
-      "url": "https://cn.investing.com/news/forex-news/article-3728494",
-      "source": "英为财情·外汇新闻",
-      "source_url": "https://cn.investing.com/rss/news_1.rss",
-      "published_at": "2026-12-26T07:33:52Z",
-      "topic": "货币政策",
-      "pairs": [
-        "USD/JPY"
-      ],
-      "verification": "single_source",
-      "time_basis": "publisher_rss",
-      "analysis_mode": "rule_index",
-      "summary": "涉及央行政策；请核对官方决议、公布时点和市场原有预期。"
     }
   ],
   "sources": [
@@ -2764,7 +2762,7 @@
     {
       "name": "日本央行·官方发布",
       "ok": true,
-      "count": 15,
+      "count": 14,
       "latest_item_published_at": "2026-12-28T23:50:00Z",
       "error": null
     },
@@ -2778,12 +2776,12 @@
     {
       "name": "Google新闻·中文外汇聚合",
       "ok": true,
-      "count": 63,
-      "latest_item_published_at": "2027-01-02T04:10:16Z",
+      "count": 54,
+      "latest_item_published_at": "2027-01-02T08:34:33Z",
       "error": null
     }
   ],
-  "latest_article_published_at": "2027-01-02T04:10:16Z",
+  "latest_article_published_at": "2027-01-02T08:34:33Z",
   "new_article_count": 3,
   "analysis_mode": "rule_index",
   "window_hours": 168,
